@@ -38,6 +38,48 @@ firmware/
    `OK: real device -> protocol -> HDF5 -> reconstruct.`
 4. **Live GUI** (needs Qt): `python scripts/run_gui.py --port` (auto-detects) or `--port COM5`.
 
+## Compiling the firmware yourself
+
+You only need this to change the firmware (pin map, polarity, clock, etc.). Otherwise flash the
+prebuilt `.uf2` from the quick start.
+
+1. **Install PlatformIO** (needs Python 3 and internet for the first build):
+   ```
+   pip install platformio
+   ```
+2. **Build** (run inside the `firmware` folder; the first build downloads the toolchain and
+   takes a few minutes):
+   ```
+   cd firmware
+   pio run
+   ```
+   The result is `.pio/build/pico/firmware.uf2` (about 45 kB flash, 66 kB RAM).
+3. **Flash.** Hold **BOOTSEL**, plug the Pico into USB, release, then either
+   ```
+   pio run -t upload
+   ```
+   or copy `.pio/build/pico/firmware.uf2` onto the `RPI-RP2` drive. The Pico reboots by itself.
+4. **Check it.** Run `python scripts/record_device.py C:\temp\test.h5 --seconds 5` from the
+   `software` folder. The first line prints the device serial; no `-SIM` suffix means the real
+   ADC was found.
+
+**Build options.** Add `-D` flags to `build_flags` in `platformio.ini` (full list in
+`src/board.h`), then rebuild and re-flash:
+
+| Flag | Use |
+|---|---|
+| `-DEPG_ADC_CLK_FROM_RP2040=0` | an external 8.192 MHz oscillator drives the ADC (Pico leaves GP21 alone) |
+| `-DEPG_VS_POLARITY=-1` | the analog stage inverts Vs |
+| `-DEPG_RI_LEVEL_1G=0` | the Ri driver reads logic 0 as 1 GOhm |
+| `-DEPG_ALLOW_SIM=0` | no simulator fallback: a missing ADC fails instead of streaming fake data |
+| `-DEPG_FORCE_ADC=1` | skip the ADC ID check (bring-up only) |
+
+Pin numbers are edited directly in `src/board.h`.
+
+Verified toolchain: platform raspberrypi 1.20.0, framework-arduinopico 1.60100.0
+(arduino-pico 6.1), GCC 16.1. If the build fails because the PlatformIO registry is blocked
+on your network, try another network or a VPN.
+
 ## Wiring the real board
 
 `src/board.h` is the pin contract (there is no motherboard PCB yet — build it to this or edit it):
@@ -103,10 +145,13 @@ in the data (to ~0.1 mV); that the **true drift is recovered from the event log*
 usually 0.1 %) for servo off / track / acquire; hand-over from acquire to track; and, at every rate, that a known
 3 Hz test tone lands at 3.00 Hz with no lost samples (this catches wrong ODR/decimation).
 
-## Bring-up checklist — what has NOT been verified on silicon
+## Bring-up checklist — real-board checks
 
-The emulator models encode my reading of the datasheets, so they catch firmware bugs but cannot
-prove those readings. On first power-up with the real chips, check (all marked `VERIFY` in code):
+The firmware has been run on a real Raspberry Pi Pico (USB link, protocol and built-in simulator),
+and tested against emulated chips during development. The emulator models encode my reading of
+the datasheets, so they catch firmware bugs but cannot prove those readings. The items below
+need confirming on the finished board with the real chips fitted (all marked `VERIFY` in code).
+Tick them off as you go and note the results in `docs/design-log.md`.
 
 1. **ADC found?** If the device serial still ends in `-SIM` with the ADC wired, the ID check
    failed: confirm SPI mode 1 / wiring / CLKIN present on GP21, or build with `-DEPG_FORCE_ADC=1`
