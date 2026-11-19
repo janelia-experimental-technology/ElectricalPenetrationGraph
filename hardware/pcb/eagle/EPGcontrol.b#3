@@ -4220,8 +4220,8 @@ design rules under a new name.</description>
 <signal name="ADCCLK">
 <contactref element="U3" pad="23"/>
 <contactref element="U$1" pad="27"/>
-<wire x1="109.728" y1="48.895" x2="109.728" y2="61.976" width="0.3048" layer="1"/>
-<wire x1="109.728" y1="61.976" x2="111.379" y2="63.881" width="0.3048" layer="1"/>
+<wire x1="109.728" y1="48.895" x2="109.728" y2="62.23" width="0.3048" layer="1"/>
+<wire x1="109.728" y1="62.23" x2="111.379" y2="63.881" width="0.3048" layer="1"/>
 <via x="111.379" y="63.881" extent="1-16" drill="0.381"/>
 <wire x1="111.379" y1="63.881" x2="113.597" y2="63.881" width="0.3048" layer="16"/>
 <wire x1="113.597" y1="63.881" x2="117.18" y2="65.813" width="0.3048" layer="16"/>
@@ -4810,8 +4810,8 @@ design rules under a new name.</description>
 <contactref element="U5" pad="2"/>
 <wire x1="99.4" y1="73.433" x2="99.795" y2="73.306" width="0.254" layer="1"/>
 <wire x1="99.795" y1="73.306" x2="101.473" y2="71.501" width="0.254" layer="1"/>
-<wire x1="101.473" y1="71.501" x2="101.346" y2="48.133" width="0.254" layer="1"/>
-<wire x1="101.346" y1="48.133" x2="100.584" y2="47.244" width="0.254" layer="1"/>
+<wire x1="101.473" y1="71.501" x2="101.473" y2="48.26" width="0.254" layer="1"/>
+<wire x1="101.473" y1="48.26" x2="100.584" y2="47.244" width="0.254" layer="1"/>
 <wire x1="100.584" y1="47.244" x2="99.949" y2="46.609" width="0.254" layer="1"/>
 <wire x1="99.949" y1="46.609" x2="97.028" y2="46.609" width="0.254" layer="1"/>
 <wire x1="97.028" y1="46.609" x2="95.25" y2="44.831" width="0.254" layer="1"/>
@@ -4851,7 +4851,6 @@ design rules under a new name.</description>
 </signal>
 <signal name="DACRST">
 <contactref element="U5" pad="9"/>
-<contactref element="U$1" pad="14"/>
 <wire x1="100.7" y1="42.367" x2="100.7" y2="43.55" width="0.3048" layer="1"/>
 <wire x1="100.7" y1="43.55" x2="101.092" y2="43.942" width="0.3048" layer="1"/>
 <wire x1="101.092" y1="43.942" x2="105.156" y2="43.942" width="0.3048" layer="1"/>
@@ -4860,11 +4859,15 @@ design rules under a new name.</description>
 <wire x1="105.156" y1="45.72" x2="105.029" y2="45.974" width="0.3048" layer="16"/>
 <via x="105.029" y="45.974" extent="1-16" drill="0.381"/>
 <wire x1="105.029" y1="45.974" x2="104.521" y2="45.974" width="0.3048" layer="1"/>
-<wire x1="104.521" y1="45.974" x2="102.235" y2="48.133" width="0.3048" layer="1"/>
-<wire x1="102.235" y1="48.133" x2="102.235" y2="65.659" width="0.3048" layer="1"/>
-<via x="102.235" y="65.659" extent="1-16" drill="0.381"/>
-<wire x1="102.235" y1="65.659" x2="99.554" y2="65.786" width="0.3048" layer="16"/>
-<wire x1="99.554" y1="65.786" x2="99.4" y2="65.813" width="0.3048" layer="16"/>
+<contactref element="U$1" pad="26"/>
+<wire x1="104.521" y1="45.974" x2="104.394" y2="45.974" width="0.3048" layer="1"/>
+<wire x1="104.394" y1="45.974" x2="103.378" y2="46.99" width="0.3048" layer="1"/>
+<wire x1="103.378" y1="46.99" x2="103.378" y2="59.436" width="0.3048" layer="1"/>
+<wire x1="103.378" y1="59.436" x2="106.172" y2="62.23" width="0.3048" layer="1"/>
+<via x="106.172" y="62.23" extent="1-16" drill="0.6"/>
+<wire x1="106.172" y1="62.23" x2="116.205" y2="62.23" width="0.3048" layer="16"/>
+<wire x1="116.205" y1="62.23" x2="117.094" y2="63.119" width="0.3048" layer="16"/>
+<wire x1="117.094" y1="63.119" x2="117.18" y2="63.273" width="0" layer="19" extent="16-16"/>
 </signal>
 <signal name="2V5REF">
 <contactref element="U5" pad="8"/>
