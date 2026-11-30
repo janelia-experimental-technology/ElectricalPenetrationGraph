@@ -69,7 +69,8 @@ prebuilt `.uf2` from the quick start.
 | Flag | Use |
 |---|---|
 | `-DEPG_ADC_CLK_FROM_RP2040=0` | an external 8.192 MHz oscillator drives the ADC (Pico leaves GP21 alone) |
-| `-DEPG_VS_POLARITY=-1` | the analog stage inverts Vs |
+| `-DEPG_VS_DAC_INVERT=1` | the Vs output stage inverts: mirror the DAC code so the probe voltage follows the commanded Vs (changes the real output) |
+| `-DEPG_VS_POLARITY=-1` | Vs appears with negative sign in the *measured* signal (only changes servo/cal math, not the DAC output) |
 | `-DEPG_RI_LEVEL_1G=0` | the Ri driver reads logic 0 as 1 GOhm |
 | `-DEPG_ALLOW_SIM=0` | no simulator fallback: a missing ADC fails instead of streaming fake data |
 | `-DEPG_FORCE_ADC=1` | skip the ADC ID check (bring-up only) |

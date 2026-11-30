@@ -128,8 +128,11 @@ static void apply_dac(uint8_t ch) {
     if (chs[ch].cal_active)
         code += (int32_t)lroundf(-(EPG_CAL_AMPL_UV * 1e-6f) * EPG_VS_POLARITY * codes_per_vs_volt());
     if (code < 0) code = 0; else if (code > 65535) code = 65535;
+    acq::setVsOut(ch, (uint16_t)code);                       // logical (intended) Vs code
+#if EPG_VS_DAC_INVERT
+    code = 65535 - code;                                     // analog stage inverts: pre-invert the DAC
+#endif
     dac.writeChannel(ch, (uint16_t)code);
-    acq::setVsOut(ch, (uint16_t)code);
 }
 
 // Change the commanded Vs. Emits VS_CHANGE(old,new,reason) and keeps the servo's baseline

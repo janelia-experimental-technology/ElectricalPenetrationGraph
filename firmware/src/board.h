@@ -57,6 +57,13 @@ static const int N_CHANNELS    = 8;
 // Sign of Vs in the measured input:  measured_in = signal + EPG_VS_POLARITY * Vs.
 // The host/mock convention is +1. If your analog stage inverts (the FDA computes S - M, so
 // check on the bench), set -1 and the servo + calibration pulse will push the right way.
+// Set 1 if the Vs output stage inverts (e.g. an inverting gain stage after the DAC): the DAC
+// code is mirrored (65535 - code) so the voltage at the probe follows the commanded Vs.
+// This changes the actual output voltage. EPG_VS_POLARITY (below) does NOT; it only tells the
+// servo/cal math which way Vs appears in the *measured* signal.
+#ifndef EPG_VS_DAC_INVERT
+#define EPG_VS_DAC_INVERT 0
+#endif
 #ifndef EPG_VS_POLARITY
 #define EPG_VS_POLARITY  (+1)
 #endif

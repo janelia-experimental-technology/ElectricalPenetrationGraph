@@ -207,8 +207,8 @@
 <wire x1="7" y1="14.5" x2="72.3" y2="14.5" width="0" layer="20"/>
 <wire x1="72.3" y1="14.5" x2="72.3" y2="-14.5" width="0" layer="20"/>
 <wire x1="28.5" y1="8.5" x2="29.4" y2="-6.9" width="0.01" layer="49"/>
-<text x="33.94" y="-13.08" size="1.5" layer="21" font="vector">EPG Input w/ Relay
-20261017</text>
+<text x="32.36" y="-12.66" size="1.5" layer="21" font="vector">EPG Input w/ Relay 
+revA 20261108</text>
 <wire x1="72.3" y1="-14.5" x2="7.1" y2="-14.5" width="0" layer="20"/>
 <wire x1="86" y1="9.7" x2="86" y2="-13.4" width="0.4064" layer="49"/>
 <wire x1="80.50151875" y1="-17.5" x2="1.5" y2="-17.5" width="0.025" layer="160"/>

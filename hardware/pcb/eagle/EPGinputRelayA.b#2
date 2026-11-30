@@ -804,7 +804,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="62.197" y="-13.763" size="1.016" layer="25" font="vector" ratio="10"/>
 <attribute name="VALUE" x="69.94" y="-6.96" size="0.0254" layer="27" rot="R180"/>
 </element>
-<element name="J1" library="54-00248" package="TENSILITY_54-00248" value="54-00248" x="7" y="0" smashed="yes" rot="R270">
+<element name="J1" library="54-00248" package="TENSILITY_54-00248" value="54-00251" x="7" y="0" smashed="yes" rot="R270">
 <attribute name="NAME" x="10.7" y="5.1" size="1" layer="25" font="vector" rot="R180"/>
 <attribute name="VALUE" x="11" y="10" size="1.27" layer="27" rot="R270"/>
 </element>

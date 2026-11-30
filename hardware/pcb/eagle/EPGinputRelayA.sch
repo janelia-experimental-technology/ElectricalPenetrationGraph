@@ -1313,7 +1313,7 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <part name="R8" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
 <part name="R5" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
 <part name="R6" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="24R0"/>
-<part name="R2" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S"/>
+<part name="R2" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="24R0"/>
 <part name="R3" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="8K06"/>
 <part name="R7" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="8K06"/>
 <part name="R4" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
@@ -1372,8 +1372,14 @@ You are welcome to use this library for commercial purposes. For attribution, we
 </instance>
 <instance part="R8" gate="G$1" x="43.18" y="71.12"/>
 <instance part="R5" gate="G$1" x="43.18" y="60.96"/>
-<instance part="R6" gate="G$1" x="96.52" y="68.58"/>
-<instance part="R2" gate="G$1" x="96.52" y="63.5"/>
+<instance part="R6" gate="G$1" x="96.52" y="68.58" smashed="yes">
+<attribute name="NAME" x="92.71" y="70.0786" size="1.778" layer="95"/>
+<attribute name="VALUE" x="97.79" y="65.278" size="1.778" layer="96"/>
+</instance>
+<instance part="R2" gate="G$1" x="96.52" y="63.5" smashed="yes">
+<attribute name="NAME" x="90.17" y="64.9986" size="1.778" layer="95"/>
+<attribute name="VALUE" x="92.71" y="60.198" size="1.778" layer="96"/>
+</instance>
 <instance part="R3" gate="G$1" x="73.66" y="40.64"/>
 <instance part="R7" gate="G$1" x="76.2" y="88.9"/>
 <instance part="R4" gate="G$1" x="30.48" y="71.12" rot="R90"/>

@@ -8499,10 +8499,10 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <part name="R16" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
 <part name="GND8" library="supply1" deviceset="GND" device=""/>
 <part name="U4" library="adafruit" deviceset="QUAD_OPAMP" device="D" value="TLC2254IDR"/>
-<part name="R10" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
-<part name="R6" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R39" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R34" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K02"/>
+<part name="R10" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="4K02 0.1%"/>
+<part name="R6" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
+<part name="R39" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9 0.1%"/>
+<part name="R34" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
 <part name="U7" library="SparkFun-IC-Amplifiers" deviceset="OPA344" device="" value="LTC2054HV"/>
 <part name="C42" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="R22" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
@@ -8544,13 +8544,15 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <part name="J1" library="STEVES_BU" deviceset="PAD" device="PAD_040"/>
 <part name="GND" library="SparkFun-Connectors" deviceset="CONN_04" device="LOCK"/>
 <part name="J11" library="SparkFun-Connectors" deviceset="CONN_03" device="LOCK"/>
-<part name="LP5907" library="SparkFun-IC-Power" deviceset="V_REG_MIC5219" device="3.3V" value="MIC5219 3.3V"/>
+<part name="U8" library="SparkFun-IC-Power" deviceset="V_REG_MIC5219" device="3.3V" value="LP5907"/>
 <part name="C60" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
 <part name="C59" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="EARTH-GND" library="SparkFun-Connectors" deviceset="CONN_02" device="LOCK"/>
 <part name="GND3" library="supply1" deviceset="GND" device=""/>
 <part name="U1" library="LP2988AIM-5.0" deviceset="LP2988AIM-5.0" device=""/>
 <part name="U2" library="STEVES_BU" deviceset="TPS723" device="" value="ADP7182AUJZ-5.0-R7"/>
+<part name="R3" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R4" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
 </parts>
 <sheets>
 <sheet>
@@ -8558,6 +8560,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <text x="129.54" y="38.1" size="1.778" layer="91">X</text>
 <text x="266.7" y="292.1" size="3.81" layer="91">Fixes:
 - U4 and U6 PS pins were backwards</text>
+<text x="416.56" y="58.42" size="2.54" layer="97">Voff should be +/-500mV</text>
 </plain>
 <instances>
 <instance part="J3" gate="1" x="180.34" y="294.64" rot="MR90"/>
@@ -8858,12 +8861,12 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="VALUE" x="318.77" y="108.458" size="1.778" layer="96"/>
 </instance>
 <instance part="R39" gate="G$1" x="416.56" y="86.36" smashed="yes" rot="MR90">
-<attribute name="NAME" x="415.29" y="85.3186" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="410.21" y="84.582" size="1.778" layer="96" rot="MR180"/>
+<attribute name="NAME" x="417.83" y="89.9414" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="417.83" y="87.122" size="1.778" layer="96" rot="MR180"/>
 </instance>
 <instance part="R34" gate="G$1" x="416.56" y="76.2" smashed="yes" rot="MR90">
-<attribute name="NAME" x="415.29" y="75.1586" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="410.21" y="74.422" size="1.778" layer="96" rot="MR180"/>
+<attribute name="NAME" x="420.37" y="79.7814" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="417.83" y="76.962" size="1.778" layer="96" rot="MR180"/>
 </instance>
 <instance part="U7" gate="G1" x="391.16" y="83.82" rot="MR0"/>
 <instance part="U7" gate="G2" x="391.16" y="60.96" rot="MR90"/>
@@ -9012,7 +9015,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <instance part="J1" gate="G$1" x="73.66" y="147.32" rot="R180"/>
 <instance part="GND" gate="G$1" x="30.48" y="30.48"/>
 <instance part="J11" gate="J$1" x="193.04" y="53.34" rot="R180"/>
-<instance part="LP5907" gate="G$1" x="309.88" y="167.64"/>
+<instance part="U8" gate="G$1" x="309.88" y="167.64"/>
 <instance part="C60" gate="G$1" x="294.64" y="172.72"/>
 <instance part="C59" gate="G$1" x="381" y="50.8" smashed="yes" rot="MR0">
 <attribute name="NAME" x="376.936" y="48.641" size="1.778" layer="95" rot="MR0"/>
@@ -9024,6 +9027,14 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </instance>
 <instance part="U1" gate="A" x="121.92" y="76.2"/>
 <instance part="U2" gate="G$1" x="116.84" y="40.64"/>
+<instance part="R3" gate="G$1" x="314.96" y="106.68" smashed="yes" rot="R180">
+<attribute name="NAME" x="316.23" y="110.2614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="311.15" y="103.378" size="1.778" layer="96"/>
+</instance>
+<instance part="R4" gate="G$1" x="416.56" y="99.06" smashed="yes" rot="MR90">
+<attribute name="NAME" x="420.37" y="100.1014" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="417.83" y="97.282" size="1.778" layer="96" rot="MR180"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -9241,7 +9252,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <wire x1="99.06" y1="35.56" x2="93.98" y2="35.56" width="0.1524" layer="91"/>
 </segment>
 <segment>
-<pinref part="LP5907" gate="G$1" pin="GND"/>
+<pinref part="U8" gate="G$1" pin="GND"/>
 <pinref part="C60" gate="G$1" pin="2"/>
 <wire x1="299.72" y1="162.56" x2="294.64" y2="162.56" width="0.1524" layer="91"/>
 <wire x1="294.64" y1="162.56" x2="294.64" y2="165.1" width="0.1524" layer="91"/>
@@ -9466,13 +9477,13 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="218.44" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="LP5907" gate="G$1" pin="IN"/>
+<pinref part="U8" gate="G$1" pin="IN"/>
 <pinref part="C60" gate="G$1" pin="1"/>
 <wire x1="299.72" y1="172.72" x2="294.64" y2="172.72" width="0.1524" layer="91"/>
 <wire x1="294.64" y1="172.72" x2="284.48" y2="172.72" width="0.1524" layer="91"/>
 <junction x="294.64" y="172.72"/>
 <label x="284.48" y="172.72" size="1.778" layer="95"/>
-<pinref part="LP5907" gate="G$1" pin="EN"/>
+<pinref part="U8" gate="G$1" pin="EN"/>
 <wire x1="299.72" y1="167.64" x2="299.72" y2="172.72" width="0.1524" layer="91"/>
 <junction x="299.72" y="172.72"/>
 </segment>
@@ -10649,11 +10660,10 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <wire x1="419.1" y1="124.46" x2="434.34" y2="124.46" width="0.1524" layer="91"/>
 <label x="421.64" y="124.46" size="1.778" layer="95"/>
 <pinref part="C30" gate="G$1" pin="1"/>
-<wire x1="434.34" y1="124.46" x2="434.34" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="434.34" y1="124.46" x2="434.34" y2="104.14" width="0.1524" layer="91"/>
 <junction x="434.34" y="124.46"/>
-<pinref part="R39" gate="G$1" pin="2"/>
-<wire x1="434.34" y1="99.06" x2="416.56" y2="99.06" width="0.1524" layer="91"/>
-<wire x1="416.56" y1="99.06" x2="416.56" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="434.34" y1="104.14" x2="416.56" y2="104.14" width="0.1524" layer="91"/>
+<pinref part="R4" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$5" class="0">
@@ -10840,11 +10850,6 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="VOFF" class="0">
 <segment>
-<pinref part="U4" gate="A" pin="+IN"/>
-<wire x1="309.88" y1="106.68" x2="317.5" y2="106.68" width="0.1524" layer="91"/>
-<label x="312.42" y="106.68" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U4" gate="B" pin="+IN"/>
 <wire x1="309.88" y1="78.74" x2="317.5" y2="78.74" width="0.1524" layer="91"/>
 <label x="312.42" y="78.74" size="1.778" layer="95"/>
@@ -10891,6 +10896,11 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <wire x1="378.46" y1="93.98" x2="378.46" y2="83.82" width="0.1524" layer="91"/>
 <junction x="378.46" y="83.82"/>
 </segment>
+<segment>
+<pinref part="R3" gate="G$1" pin="1"/>
+<wire x1="320.04" y1="106.68" x2="327.66" y2="106.68" width="0.1524" layer="91"/>
+<label x="322.58" y="106.68" size="2.54" layer="95"/>
+</segment>
 </net>
 <net name="0V05" class="0">
 <segment>
@@ -10908,6 +10918,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <wire x1="381" y1="111.76" x2="327.66" y2="111.76" width="0.1524" layer="91"/>
 <pinref part="R6" gate="G$1" pin="1"/>
 <label x="368.3" y="111.76" size="1.778" layer="95"/>
+<label x="330.2" y="111.76" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$13" class="0">
@@ -10929,17 +10940,18 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pinref part="U5" gate="A" pin="VOUTB"/>
 <wire x1="337.82" y1="114.3" x2="381" y2="114.3" width="0.1524" layer="91"/>
 <label x="368.3" y="114.3" size="1.778" layer="95"/>
+<label x="330.2" y="83.82" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="DAC2" class="0">
 <segment>
 <pinref part="U5" gate="A" pin="VOUTC"/>
 <wire x1="381" y1="116.84" x2="340.36" y2="116.84" width="0.1524" layer="91"/>
-<wire x1="340.36" y1="116.84" x2="340.36" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="340.36" y1="116.84" x2="340.36" y2="53.34" width="0.1524" layer="91"/>
 <pinref part="R21" gate="G$1" pin="1"/>
-<wire x1="340.36" y1="50.8" x2="322.58" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="322.58" y1="50.8" x2="322.58" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="340.36" y1="53.34" x2="322.58" y2="53.34" width="0.1524" layer="91"/>
 <label x="368.3" y="116.84" size="1.778" layer="95"/>
+<label x="327.66" y="53.34" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$20" class="0">
@@ -10972,6 +10984,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pinref part="U5" gate="A" pin="VOUTD"/>
 <wire x1="342.9" y1="119.38" x2="381" y2="119.38" width="0.1524" layer="91"/>
 <label x="368.3" y="119.38" size="1.778" layer="95"/>
+<label x="327.66" y="25.4" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="K0N" class="0">
@@ -11147,7 +11160,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="309.88" y="198.12" size="1.778" layer="95"/>
 <pinref part="C26" gate="G$1" pin="1"/>
 <wire x1="304.8" y1="198.12" x2="317.5" y2="198.12" width="0.1524" layer="91"/>
-<pinref part="LP5907" gate="G$1" pin="OUT"/>
+<pinref part="U8" gate="G$1" pin="OUT"/>
 <wire x1="317.5" y1="172.72" x2="325.12" y2="172.72" width="0.1524" layer="91"/>
 <wire x1="325.12" y1="172.72" x2="325.12" y2="198.12" width="0.1524" layer="91"/>
 <wire x1="325.12" y1="198.12" x2="317.5" y2="198.12" width="0.1524" layer="91"/>
@@ -11159,6 +11172,19 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pinref part="U1" gate="A" pin="BYPASS"/>
 <pinref part="C11" gate="G$1" pin="1"/>
 <wire x1="104.14" y1="81.28" x2="96.52" y2="81.28" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$1" class="0">
+<segment>
+<pinref part="U4" gate="A" pin="+IN"/>
+<pinref part="R3" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$14" class="0">
+<segment>
+<pinref part="R39" gate="G$1" pin="2"/>
+<pinref part="R4" gate="G$1" pin="1"/>
+<wire x1="416.56" y1="93.98" x2="416.56" y2="91.44" width="0.1524" layer="91"/>
 </segment>
 </net>
 </nets>

@@ -8,34 +8,34 @@
 </settings>
 <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
-<layer number="1" name="Top" color="6" fill="1" visible="no" active="no"/>
-<layer number="2" name="Route2" color="1" fill="3" visible="no" active="no"/>
-<layer number="3" name="Route3" color="4" fill="3" visible="no" active="no"/>
-<layer number="4" name="Route4" color="1" fill="4" visible="no" active="no"/>
-<layer number="5" name="Route5" color="4" fill="4" visible="no" active="no"/>
-<layer number="6" name="Route6" color="1" fill="8" visible="no" active="no"/>
-<layer number="7" name="Route7" color="4" fill="8" visible="no" active="no"/>
-<layer number="8" name="Route8" color="1" fill="2" visible="no" active="no"/>
-<layer number="9" name="Route9" color="4" fill="2" visible="no" active="no"/>
-<layer number="10" name="Route10" color="1" fill="7" visible="no" active="no"/>
-<layer number="11" name="Route11" color="4" fill="7" visible="no" active="no"/>
-<layer number="12" name="Route12" color="1" fill="5" visible="no" active="no"/>
-<layer number="13" name="Route13" color="4" fill="5" visible="no" active="no"/>
-<layer number="14" name="Route14" color="1" fill="6" visible="no" active="no"/>
-<layer number="15" name="Route15" color="4" fill="6" visible="no" active="no"/>
-<layer number="16" name="Bottom" color="1" fill="1" visible="no" active="no"/>
-<layer number="17" name="Pads" color="2" fill="1" visible="no" active="no"/>
-<layer number="18" name="Vias" color="2" fill="1" visible="no" active="no"/>
-<layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="no"/>
-<layer number="20" name="Dimension" color="15" fill="1" visible="no" active="no"/>
-<layer number="21" name="tPlace" color="7" fill="1" visible="no" active="no"/>
-<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="no"/>
-<layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="no"/>
-<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="no"/>
-<layer number="25" name="tNames" color="15" fill="1" visible="no" active="no"/>
-<layer number="26" name="bNames" color="7" fill="1" visible="no" active="no"/>
-<layer number="27" name="tValues" color="7" fill="1" visible="no" active="no"/>
-<layer number="28" name="bValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="1" name="Top" color="6" fill="1" visible="yes" active="no"/>
+<layer number="2" name="Route2" color="1" fill="3" visible="yes" active="no"/>
+<layer number="3" name="Route3" color="4" fill="3" visible="yes" active="no"/>
+<layer number="4" name="Route4" color="1" fill="4" visible="yes" active="no"/>
+<layer number="5" name="Route5" color="4" fill="4" visible="yes" active="no"/>
+<layer number="6" name="Route6" color="1" fill="8" visible="yes" active="no"/>
+<layer number="7" name="Route7" color="4" fill="8" visible="yes" active="no"/>
+<layer number="8" name="Route8" color="1" fill="2" visible="yes" active="no"/>
+<layer number="9" name="Route9" color="4" fill="2" visible="yes" active="no"/>
+<layer number="10" name="Route10" color="1" fill="7" visible="yes" active="no"/>
+<layer number="11" name="Route11" color="4" fill="7" visible="yes" active="no"/>
+<layer number="12" name="Route12" color="1" fill="5" visible="yes" active="no"/>
+<layer number="13" name="Route13" color="4" fill="5" visible="yes" active="no"/>
+<layer number="14" name="Route14" color="1" fill="6" visible="yes" active="no"/>
+<layer number="15" name="Route15" color="4" fill="6" visible="yes" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="no"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="no"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="no"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="no"/>
+<layer number="20" name="Dimension" color="15" fill="1" visible="yes" active="no"/>
+<layer number="21" name="tPlace" color="15" fill="1" visible="yes" active="no"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="no"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="no"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="no"/>
+<layer number="25" name="tNames" color="15" fill="1" visible="yes" active="no"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="no"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="no"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="no"/>
 <layer number="29" name="tStop" color="7" fill="3" visible="no" active="no"/>
 <layer number="30" name="bStop" color="7" fill="6" visible="no" active="no"/>
 <layer number="31" name="tCream" color="7" fill="4" visible="no" active="no"/>
@@ -44,8 +44,8 @@
 <layer number="34" name="bFinish" color="6" fill="6" visible="no" active="no"/>
 <layer number="35" name="tGlue" color="7" fill="4" visible="no" active="no"/>
 <layer number="36" name="bGlue" color="7" fill="5" visible="no" active="no"/>
-<layer number="37" name="tTest" color="7" fill="1" visible="no" active="no"/>
-<layer number="38" name="bTest" color="7" fill="1" visible="no" active="no"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="yes" active="no"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="yes" active="no"/>
 <layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="no"/>
 <layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="no"/>
 <layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="no"/>
@@ -53,21 +53,21 @@
 <layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="no"/>
 <layer number="44" name="Drills" color="7" fill="1" visible="no" active="no"/>
 <layer number="45" name="Holes" color="7" fill="1" visible="no" active="no"/>
-<layer number="46" name="Milling" color="3" fill="1" visible="no" active="no"/>
-<layer number="47" name="Measures" color="7" fill="1" visible="no" active="no"/>
-<layer number="48" name="Document" color="7" fill="1" visible="no" active="no"/>
-<layer number="49" name="Reference" color="7" fill="1" visible="no" active="no"/>
-<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
-<layer number="51" name="tDocu" color="7" fill="1" visible="no" active="no"/>
-<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="no"/>
-<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="no" active="no"/>
-<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="no" active="no"/>
-<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
-<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
-<layer number="58" name="b3D" color="7" fill="1" visible="no" active="no"/>
-<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
-<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
-<layer number="61" name="stand" color="7" fill="1" visible="no" active="no"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="yes" active="no"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="yes" active="no"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="no"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="no"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="yes" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="no"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="no"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
+<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="yes" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="yes" active="no"/>
+<layer number="58" name="b3D" color="7" fill="1" visible="yes" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="yes" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="yes" active="no"/>
+<layer number="61" name="stand" color="7" fill="1" visible="yes" active="no"/>
 <layer number="88" name="SimResults" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="89" name="SimProbes" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
@@ -8499,10 +8499,10 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <part name="R16" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
 <part name="GND8" library="supply1" deviceset="GND" device=""/>
 <part name="U4" library="adafruit" deviceset="QUAD_OPAMP" device="D" value="TLC2254IDR"/>
-<part name="R10" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
-<part name="R6" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R39" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R34" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K02"/>
+<part name="R10" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="4K02 0.1%"/>
+<part name="R6" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
+<part name="R39" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9 0.1%"/>
+<part name="R34" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
 <part name="U7" library="SparkFun-IC-Amplifiers" deviceset="OPA344" device="" value="LTC2054HV"/>
 <part name="C42" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="R22" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
@@ -8551,6 +8551,12 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <part name="GND3" library="supply1" deviceset="GND" device=""/>
 <part name="U1" library="LP2988AIM-5.0" deviceset="LP2988AIM-5.0" device=""/>
 <part name="U2" library="STEVES_BU" deviceset="TPS723" device="" value="ADP7182AUJZ-5.0-R7"/>
+<part name="R3" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R4" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
+<part name="R56" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R57" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R58" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R59" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
 </parts>
 <sheets>
 <sheet>
@@ -8558,6 +8564,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <text x="129.54" y="38.1" size="1.778" layer="91">X</text>
 <text x="266.7" y="292.1" size="3.81" layer="91">Fixes:
 - U4 and U6 PS pins were backwards</text>
+<text x="416.56" y="58.42" size="2.54" layer="97">Voff should be +/-500mV</text>
 </plain>
 <instances>
 <instance part="J3" gate="1" x="180.34" y="294.64" rot="MR90"/>
@@ -8858,12 +8865,12 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="VALUE" x="318.77" y="108.458" size="1.778" layer="96"/>
 </instance>
 <instance part="R39" gate="G$1" x="416.56" y="86.36" smashed="yes" rot="MR90">
-<attribute name="NAME" x="415.29" y="85.3186" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="410.21" y="84.582" size="1.778" layer="96" rot="MR180"/>
+<attribute name="NAME" x="417.83" y="89.9414" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="417.83" y="87.122" size="1.778" layer="96" rot="MR180"/>
 </instance>
 <instance part="R34" gate="G$1" x="416.56" y="76.2" smashed="yes" rot="MR90">
-<attribute name="NAME" x="415.29" y="75.1586" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="410.21" y="74.422" size="1.778" layer="96" rot="MR180"/>
+<attribute name="NAME" x="420.37" y="79.7814" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="417.83" y="76.962" size="1.778" layer="96" rot="MR180"/>
 </instance>
 <instance part="U7" gate="G1" x="391.16" y="83.82" rot="MR0"/>
 <instance part="U7" gate="G2" x="391.16" y="60.96" rot="MR90"/>
@@ -9024,6 +9031,30 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </instance>
 <instance part="U1" gate="A" x="121.92" y="76.2"/>
 <instance part="U2" gate="G$1" x="116.84" y="40.64"/>
+<instance part="R3" gate="G$1" x="314.96" y="106.68" smashed="yes" rot="R180">
+<attribute name="NAME" x="316.23" y="110.2614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="311.15" y="103.378" size="1.778" layer="96"/>
+</instance>
+<instance part="R4" gate="G$1" x="416.56" y="99.06" smashed="yes" rot="MR90">
+<attribute name="NAME" x="420.37" y="100.1014" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="417.83" y="97.282" size="1.778" layer="96" rot="MR180"/>
+</instance>
+<instance part="R56" gate="G$1" x="259.08" y="106.68" smashed="yes" rot="R180">
+<attribute name="NAME" x="260.35" y="110.2614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="255.27" y="103.378" size="1.778" layer="96"/>
+</instance>
+<instance part="R57" gate="G$1" x="314.96" y="78.74" smashed="yes" rot="R180">
+<attribute name="NAME" x="316.23" y="82.3214" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="311.15" y="75.438" size="1.778" layer="96"/>
+</instance>
+<instance part="R58" gate="G$1" x="314.96" y="48.26" smashed="yes" rot="R180">
+<attribute name="NAME" x="316.23" y="51.8414" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="311.15" y="44.958" size="1.778" layer="96"/>
+</instance>
+<instance part="R59" gate="G$1" x="317.5" y="20.32" smashed="yes" rot="R180">
+<attribute name="NAME" x="318.77" y="23.9014" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="313.69" y="17.018" size="1.778" layer="96"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -10649,11 +10680,10 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <wire x1="419.1" y1="124.46" x2="434.34" y2="124.46" width="0.1524" layer="91"/>
 <label x="421.64" y="124.46" size="1.778" layer="95"/>
 <pinref part="C30" gate="G$1" pin="1"/>
-<wire x1="434.34" y1="124.46" x2="434.34" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="434.34" y1="124.46" x2="434.34" y2="104.14" width="0.1524" layer="91"/>
 <junction x="434.34" y="124.46"/>
-<pinref part="R39" gate="G$1" pin="2"/>
-<wire x1="434.34" y1="99.06" x2="416.56" y2="99.06" width="0.1524" layer="91"/>
-<wire x1="416.56" y1="99.06" x2="416.56" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="434.34" y1="104.14" x2="416.56" y2="104.14" width="0.1524" layer="91"/>
+<pinref part="R4" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$5" class="0">
@@ -10840,31 +10870,6 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="VOFF" class="0">
 <segment>
-<pinref part="U4" gate="A" pin="+IN"/>
-<wire x1="309.88" y1="106.68" x2="317.5" y2="106.68" width="0.1524" layer="91"/>
-<label x="312.42" y="106.68" size="1.778" layer="95"/>
-</segment>
-<segment>
-<pinref part="U4" gate="B" pin="+IN"/>
-<wire x1="309.88" y1="78.74" x2="317.5" y2="78.74" width="0.1524" layer="91"/>
-<label x="312.42" y="78.74" size="1.778" layer="95"/>
-</segment>
-<segment>
-<pinref part="U4" gate="C" pin="+IN"/>
-<wire x1="309.88" y1="48.26" x2="317.5" y2="48.26" width="0.1524" layer="91"/>
-<label x="309.88" y="48.26" size="1.778" layer="95"/>
-</segment>
-<segment>
-<pinref part="U4" gate="D" pin="+IN"/>
-<wire x1="309.88" y1="20.32" x2="322.58" y2="20.32" width="0.1524" layer="91"/>
-<label x="312.42" y="20.32" size="1.778" layer="95"/>
-</segment>
-<segment>
-<pinref part="U6" gate="C" pin="+IN"/>
-<wire x1="254" y1="106.68" x2="261.62" y2="106.68" width="0.1524" layer="91"/>
-<label x="256.54" y="106.68" size="1.778" layer="95"/>
-</segment>
-<segment>
 <pinref part="U6" gate="A" pin="+IN"/>
 <wire x1="254" y1="78.74" x2="261.62" y2="78.74" width="0.1524" layer="91"/>
 <label x="256.54" y="78.74" size="1.778" layer="95"/>
@@ -10890,6 +10895,26 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <wire x1="401.32" y1="93.98" x2="378.46" y2="93.98" width="0.1524" layer="91"/>
 <wire x1="378.46" y1="93.98" x2="378.46" y2="83.82" width="0.1524" layer="91"/>
 <junction x="378.46" y="83.82"/>
+</segment>
+<segment>
+<pinref part="R3" gate="G$1" pin="1"/>
+<wire x1="320.04" y1="106.68" x2="327.66" y2="106.68" width="0.1524" layer="91"/>
+<label x="322.58" y="106.68" size="2.54" layer="95"/>
+</segment>
+<segment>
+<wire x1="320.04" y1="78.74" x2="327.66" y2="78.74" width="0.1524" layer="91"/>
+<label x="320.04" y="78.74" size="1.778" layer="95"/>
+<pinref part="R57" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<wire x1="320.04" y1="48.26" x2="327.66" y2="48.26" width="0.1524" layer="91"/>
+<label x="320.04" y="48.26" size="1.778" layer="95"/>
+<pinref part="R58" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<wire x1="322.58" y1="20.32" x2="330.2" y2="20.32" width="0.1524" layer="91"/>
+<label x="322.58" y="20.32" size="1.778" layer="95"/>
+<pinref part="R59" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="0V05" class="0">
@@ -11162,6 +11187,44 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pinref part="U1" gate="A" pin="BYPASS"/>
 <pinref part="C11" gate="G$1" pin="1"/>
 <wire x1="104.14" y1="81.28" x2="96.52" y2="81.28" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$1" class="0">
+<segment>
+<pinref part="U4" gate="A" pin="+IN"/>
+<pinref part="R3" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$14" class="0">
+<segment>
+<pinref part="R39" gate="G$1" pin="2"/>
+<pinref part="R4" gate="G$1" pin="1"/>
+<wire x1="416.56" y1="93.98" x2="416.56" y2="91.44" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$16" class="0">
+<segment>
+<pinref part="U6" gate="C" pin="+IN"/>
+<pinref part="R56" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$17" class="0">
+<segment>
+<pinref part="U4" gate="B" pin="+IN"/>
+<pinref part="R57" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$18" class="0">
+<segment>
+<pinref part="U4" gate="C" pin="+IN"/>
+<pinref part="R58" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$23" class="0">
+<segment>
+<pinref part="U4" gate="D" pin="+IN"/>
+<pinref part="R59" gate="G$1" pin="2"/>
+<wire x1="312.42" y1="20.32" x2="309.88" y2="20.32" width="0.1524" layer="91"/>
 </segment>
 </net>
 </nets>

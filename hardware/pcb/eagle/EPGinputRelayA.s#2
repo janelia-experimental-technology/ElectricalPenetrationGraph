@@ -1334,7 +1334,7 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <part name="GND7" library="SparkFun-PowerSymbols" deviceset="GND" device=""/>
 <part name="GND9" library="SparkFun-PowerSymbols" deviceset="GND" device=""/>
 <part name="GD" library="wirepad" deviceset="2,15/1,0" device=""/>
-<part name="J1" library="54-00248" deviceset="54-00248" device=""/>
+<part name="J1" library="54-00248" deviceset="54-00248" device="" value="54-00251"/>
 <part name="SHIELD" library="wirepad" deviceset="2,15/1,0" device=""/>
 <part name="C4" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
 <part name="C8" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
