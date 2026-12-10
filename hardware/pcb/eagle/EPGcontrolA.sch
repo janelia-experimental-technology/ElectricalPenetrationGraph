@@ -8,34 +8,34 @@
 </settings>
 <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
-<layer number="1" name="Top" color="6" fill="1" visible="yes" active="no"/>
-<layer number="2" name="Route2" color="1" fill="3" visible="yes" active="no"/>
-<layer number="3" name="Route3" color="4" fill="3" visible="yes" active="no"/>
-<layer number="4" name="Route4" color="1" fill="4" visible="yes" active="no"/>
-<layer number="5" name="Route5" color="4" fill="4" visible="yes" active="no"/>
-<layer number="6" name="Route6" color="1" fill="8" visible="yes" active="no"/>
-<layer number="7" name="Route7" color="4" fill="8" visible="yes" active="no"/>
-<layer number="8" name="Route8" color="1" fill="2" visible="yes" active="no"/>
-<layer number="9" name="Route9" color="4" fill="2" visible="yes" active="no"/>
-<layer number="10" name="Route10" color="1" fill="7" visible="yes" active="no"/>
-<layer number="11" name="Route11" color="4" fill="7" visible="yes" active="no"/>
-<layer number="12" name="Route12" color="1" fill="5" visible="yes" active="no"/>
-<layer number="13" name="Route13" color="4" fill="5" visible="yes" active="no"/>
-<layer number="14" name="Route14" color="1" fill="6" visible="yes" active="no"/>
-<layer number="15" name="Route15" color="4" fill="6" visible="yes" active="no"/>
-<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="no"/>
-<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="no"/>
-<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="no"/>
-<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="no"/>
-<layer number="20" name="Dimension" color="15" fill="1" visible="yes" active="no"/>
-<layer number="21" name="tPlace" color="15" fill="1" visible="yes" active="no"/>
-<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="no"/>
-<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="no"/>
-<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="no"/>
-<layer number="25" name="tNames" color="15" fill="1" visible="yes" active="no"/>
-<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="no"/>
-<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="no"/>
-<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="no"/>
+<layer number="1" name="Top" color="6" fill="1" visible="no" active="no"/>
+<layer number="2" name="Route2" color="1" fill="3" visible="no" active="no"/>
+<layer number="3" name="Route3" color="4" fill="3" visible="no" active="no"/>
+<layer number="4" name="Route4" color="1" fill="4" visible="no" active="no"/>
+<layer number="5" name="Route5" color="4" fill="4" visible="no" active="no"/>
+<layer number="6" name="Route6" color="1" fill="8" visible="no" active="no"/>
+<layer number="7" name="Route7" color="4" fill="8" visible="no" active="no"/>
+<layer number="8" name="Route8" color="1" fill="2" visible="no" active="no"/>
+<layer number="9" name="Route9" color="4" fill="2" visible="no" active="no"/>
+<layer number="10" name="Route10" color="1" fill="7" visible="no" active="no"/>
+<layer number="11" name="Route11" color="4" fill="7" visible="no" active="no"/>
+<layer number="12" name="Route12" color="1" fill="5" visible="no" active="no"/>
+<layer number="13" name="Route13" color="4" fill="5" visible="no" active="no"/>
+<layer number="14" name="Route14" color="1" fill="6" visible="no" active="no"/>
+<layer number="15" name="Route15" color="4" fill="6" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="no" active="no"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="no" active="no"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="no" active="no"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="no"/>
+<layer number="20" name="Dimension" color="15" fill="1" visible="no" active="no"/>
+<layer number="21" name="tPlace" color="15" fill="1" visible="no" active="no"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="no"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="no"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="no"/>
+<layer number="25" name="tNames" color="15" fill="1" visible="no" active="no"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="no" active="no"/>
 <layer number="29" name="tStop" color="7" fill="3" visible="no" active="no"/>
 <layer number="30" name="bStop" color="7" fill="6" visible="no" active="no"/>
 <layer number="31" name="tCream" color="7" fill="4" visible="no" active="no"/>
@@ -44,8 +44,8 @@
 <layer number="34" name="bFinish" color="6" fill="6" visible="no" active="no"/>
 <layer number="35" name="tGlue" color="7" fill="4" visible="no" active="no"/>
 <layer number="36" name="bGlue" color="7" fill="5" visible="no" active="no"/>
-<layer number="37" name="tTest" color="7" fill="1" visible="yes" active="no"/>
-<layer number="38" name="bTest" color="7" fill="1" visible="yes" active="no"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="no"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="no"/>
 <layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="no"/>
 <layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="no"/>
 <layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="no"/>
@@ -53,21 +53,21 @@
 <layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="no"/>
 <layer number="44" name="Drills" color="7" fill="1" visible="no" active="no"/>
 <layer number="45" name="Holes" color="7" fill="1" visible="no" active="no"/>
-<layer number="46" name="Milling" color="3" fill="1" visible="yes" active="no"/>
-<layer number="47" name="Measures" color="7" fill="1" visible="yes" active="no"/>
-<layer number="48" name="Document" color="7" fill="1" visible="yes" active="no"/>
-<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="no"/>
-<layer number="50" name="dxf" color="7" fill="1" visible="yes" active="no"/>
-<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="no"/>
-<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="no"/>
-<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
-<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
-<layer number="56" name="wert" color="7" fill="1" visible="yes" active="no"/>
-<layer number="57" name="tCAD" color="7" fill="1" visible="yes" active="no"/>
-<layer number="58" name="b3D" color="7" fill="1" visible="yes" active="no"/>
-<layer number="59" name="tCarbon" color="7" fill="1" visible="yes" active="no"/>
-<layer number="60" name="bCarbon" color="7" fill="1" visible="yes" active="no"/>
-<layer number="61" name="stand" color="7" fill="1" visible="yes" active="no"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="no"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="no"/>
+<layer number="48" name="Document" color="7" fill="1" visible="no" active="no"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="no" active="no"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="no" active="no"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="no"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="no" active="no"/>
+<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="no" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="58" name="b3D" color="7" fill="1" visible="no" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="61" name="stand" color="7" fill="1" visible="no" active="no"/>
 <layer number="88" name="SimResults" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="89" name="SimProbes" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
@@ -599,36 +599,6 @@ chip</description>
 <text x="-4.417" y="-5.212" size="1.016" layer="27" ratio="10">&gt;VALUE</text>
 <text x="-3.147" y="4.242" size="1.016" layer="25" ratio="10">&gt;NAME</text>
 </package>
-<package name="PDS1-DUAL">
-<smd name="1" x="-5.08" y="-5.08" dx="0.9906" dy="2.54" layer="1"/>
-<smd name="2" x="-2.54" y="-5.08" dx="0.9906" dy="2.54" layer="1"/>
-<smd name="4" x="2.54" y="-5.08" dx="0.9906" dy="2.54" layer="1"/>
-<smd name="5" x="5.08" y="-5.08" dx="0.9906" dy="2.54" layer="1"/>
-<smd name="7" x="2.54" y="5.08" dx="0.9906" dy="2.54" layer="1"/>
-<smd name="10" x="-5.08" y="5.08" dx="0.9906" dy="2.54" layer="1"/>
-<wire x1="-7.62" y1="3.556" x2="7.62" y2="3.556" width="0.254" layer="21"/>
-<wire x1="7.62" y1="3.556" x2="7.62" y2="-3.556" width="0.254" layer="21"/>
-<wire x1="7.62" y1="-3.556" x2="-7.62" y2="-3.556" width="0.254" layer="21"/>
-<wire x1="-7.62" y1="-3.556" x2="-7.62" y2="3.556" width="0.254" layer="21"/>
-<text x="-7.366" y="-5.588" size="1.27" layer="21">1</text>
-<text x="-7.406" y="8.636" size="1.27" layer="25">&gt;NAME</text>
-<text x="-7.406" y="6.604" size="1.27" layer="27">&gt;VALUE</text>
-</package>
-<package name="PDM2">
-<pad name="1" x="-7.62" y="-3.81" drill="1.5"/>
-<pad name="7" x="7.62" y="-3.81" drill="1.5"/>
-<pad name="8" x="7.62" y="3.81" drill="1.5"/>
-<pad name="9" x="5.08" y="3.81" drill="1.5"/>
-<pad name="11" x="0" y="3.81" drill="1.5"/>
-<pad name="14" x="-7.62" y="3.81" drill="1.5"/>
-<wire x1="-10.16" y1="5.08" x2="-10.16" y2="-5.08" width="0.254" layer="21"/>
-<wire x1="-10.16" y1="5.08" x2="10.16" y2="5.08" width="0.254" layer="21"/>
-<circle x="-11.43" y="-5.08" radius="0.508" width="0.254" layer="21"/>
-<wire x1="10.16" y1="5.08" x2="10.16" y2="-5.08" width="0.254" layer="21"/>
-<wire x1="-10.16" y1="-5.08" x2="10.16" y2="-5.08" width="0.254" layer="21"/>
-<text x="-5.08" y="12.7" size="1.27" layer="25">&gt;NAME</text>
-<text x="-5.08" y="10.16" size="1.27" layer="27">&gt;VALUE</text>
-</package>
 <package name="0508">
 <smd name="1" x="-0.65" y="0" dx="0.7" dy="2.4" layer="1"/>
 <smd name="2" x="0.65" y="0" dx="0.7" dy="2.4" layer="1"/>
@@ -724,20 +694,6 @@ chip</description>
 <text x="2.54" y="-5.08" size="1.778" layer="96">&gt;VALUE</text>
 <pin name="1" x="0" y="7.62" visible="off" length="short" direction="pas" swaplevel="1" rot="R270"/>
 <pin name="2" x="0" y="-7.62" visible="off" length="short" direction="pas" swaplevel="1" rot="R90"/>
-</symbol>
-<symbol name="PDS1-DUAL">
-<pin name="VIN" x="-12.7" y="5.08" length="middle"/>
-<pin name="NC" x="-12.7" y="0" length="middle"/>
-<pin name="GND" x="-12.7" y="-5.08" length="middle"/>
-<pin name="0V" x="12.7" y="0" length="middle" rot="R180"/>
-<pin name="+VO" x="12.7" y="5.08" length="middle" rot="R180"/>
-<wire x1="-7.62" y1="7.62" x2="-7.62" y2="-7.62" width="0.254" layer="94"/>
-<wire x1="-7.62" y1="-7.62" x2="7.62" y2="-7.62" width="0.254" layer="94"/>
-<wire x1="7.62" y1="-7.62" x2="7.62" y2="7.62" width="0.254" layer="94"/>
-<wire x1="7.62" y1="7.62" x2="-7.62" y2="7.62" width="0.254" layer="94"/>
-<text x="-8.89" y="9.525" size="1.778" layer="96">&gt;VALUE</text>
-<text x="-8.89" y="11.43" size="1.778" layer="95">&gt;NAME</text>
-<pin name="-VO" x="12.7" y="-5.08" length="middle" rot="R180"/>
 </symbol>
 <symbol name="PIN">
 <wire x1="0" y1="0.254" x2="0" y2="-0.254" width="0.1524" layer="94"/>
@@ -992,39 +948,6 @@ chip</description>
 <connects>
 <connect gate="G$1" pin="1" pad="1"/>
 <connect gate="G$1" pin="2" pad="2"/>
-</connects>
-<technologies>
-<technology name=""/>
-</technologies>
-</device>
-</devices>
-</deviceset>
-<deviceset name="DC-DC-PDS1-DUAL" prefix="PS">
-<gates>
-<gate name="G$1" symbol="PDS1-DUAL" x="0" y="0"/>
-</gates>
-<devices>
-<device name="" package="PDS1-DUAL">
-<connects>
-<connect gate="G$1" pin="+VO" pad="7"/>
-<connect gate="G$1" pin="-VO" pad="5"/>
-<connect gate="G$1" pin="0V" pad="4"/>
-<connect gate="G$1" pin="GND" pad="1"/>
-<connect gate="G$1" pin="NC" pad="10"/>
-<connect gate="G$1" pin="VIN" pad="2"/>
-</connects>
-<technologies>
-<technology name=""/>
-</technologies>
-</device>
-<device name="PDM2" package="PDM2">
-<connects>
-<connect gate="G$1" pin="+VO" pad="9"/>
-<connect gate="G$1" pin="-VO" pad="11"/>
-<connect gate="G$1" pin="0V" pad="8"/>
-<connect gate="G$1" pin="GND" pad="1"/>
-<connect gate="G$1" pin="NC" pad="7"/>
-<connect gate="G$1" pin="VIN" pad="14"/>
 </connects>
 <technologies>
 <technology name=""/>
@@ -8335,11 +8258,11 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <symbols>
 <symbol name="LP2988AIM-5.0">
 <wire x1="-12.7" y1="12.7" x2="12.7" y2="12.7" width="0.41" layer="94"/>
-<wire x1="12.7" y1="12.7" x2="12.7" y2="-12.7" width="0.41" layer="94"/>
-<wire x1="12.7" y1="-12.7" x2="-12.7" y2="-12.7" width="0.41" layer="94"/>
-<wire x1="-12.7" y1="-12.7" x2="-12.7" y2="12.7" width="0.41" layer="94"/>
+<wire x1="12.7" y1="12.7" x2="12.7" y2="-5.08" width="0.41" layer="94"/>
+<wire x1="12.7" y1="-5.08" x2="-12.7" y2="-5.08" width="0.41" layer="94"/>
+<wire x1="-12.7" y1="-5.08" x2="-12.7" y2="12.7" width="0.41" layer="94"/>
 <text x="-12.7" y="13.7" size="2.0828" layer="95" ratio="10" rot="SR0">&gt;NAME</text>
-<text x="-12.7" y="-16.7" size="2.0828" layer="96" ratio="10" rot="SR0">&gt;VALUE</text>
+<text x="-10.16" y="-9.08" size="2.0828" layer="96" ratio="10" rot="SR0">&gt;VALUE</text>
 <pin name="!ERROR" x="-17.78" y="10.16" length="middle" direction="in"/>
 <pin name="!SHUTDOWN" x="-17.78" y="7.62" length="middle" direction="in"/>
 <pin name="BYPASS" x="-17.78" y="5.08" length="middle" direction="in"/>
@@ -8347,7 +8270,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pin name="INPUT" x="-17.78" y="0" length="middle" direction="in"/>
 <pin name="SENSE" x="-17.78" y="-2.54" length="middle" direction="in"/>
 <pin name="OUTPUT" x="17.78" y="10.16" length="middle" direction="out" rot="R180"/>
-<pin name="GND" x="17.78" y="-10.16" length="middle" direction="pwr" rot="R180"/>
+<pin name="GND" x="17.78" y="-2.54" length="middle" direction="pwr" rot="R180"/>
 </symbol>
 </symbols>
 <devicesets>
@@ -8381,6 +8304,197 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </deviceset>
 </devicesets>
 </library>
+<library name="R2D-0509_P-R">
+<packages>
+<package name="CONV_R2D-0509/P-R">
+<wire x1="-5.35" y1="7.62" x2="5.35" y2="7.62" width="0.127" layer="51"/>
+<wire x1="5.35" y1="7.62" x2="5.35" y2="-7.62" width="0.127" layer="51"/>
+<wire x1="5.35" y1="-7.62" x2="-5.35" y2="-7.62" width="0.127" layer="51"/>
+<wire x1="-5.35" y1="-7.62" x2="-5.35" y2="7.62" width="0.127" layer="51"/>
+<wire x1="-5.35" y1="6" x2="-5.35" y2="7.62" width="0.127" layer="21"/>
+<wire x1="-5.35" y1="7.62" x2="5.35" y2="7.62" width="0.127" layer="21"/>
+<wire x1="5.35" y1="7.62" x2="5.35" y2="6" width="0.127" layer="21"/>
+<wire x1="-5.35" y1="-6" x2="-5.35" y2="-7.62" width="0.127" layer="21"/>
+<wire x1="-5.35" y1="-7.62" x2="5.35" y2="-7.62" width="0.127" layer="21"/>
+<wire x1="5.35" y1="-7.62" x2="5.35" y2="-3.47" width="0.127" layer="21"/>
+<wire x1="-6.25" y1="7.87" x2="6.25" y2="7.87" width="0.05" layer="39"/>
+<wire x1="6.25" y1="7.87" x2="6.25" y2="-7.87" width="0.05" layer="39"/>
+<wire x1="6.25" y1="-7.87" x2="-6.25" y2="-7.87" width="0.05" layer="39"/>
+<wire x1="-6.25" y1="-7.87" x2="-6.25" y2="7.87" width="0.05" layer="39"/>
+<text x="-6.25" y="8.2" size="1.27" layer="25">&gt;NAME</text>
+<text x="-6.25" y="-9.5" size="1.27" layer="27">&gt;VALUE</text>
+<circle x="-6.65" y="5.15" radius="0.1" width="0.2" layer="21"/>
+<circle x="-6.65" y="5.15" radius="0.1" width="0.2" layer="51"/>
+<smd name="1" x="-5.1" y="5.08" dx="1.8" dy="1.2" layer="1"/>
+<smd name="2" x="-5.1" y="2.54" dx="1.8" dy="1.2" layer="1"/>
+<smd name="4" x="-5.1" y="-2.54" dx="1.8" dy="1.2" layer="1"/>
+<smd name="5" x="-5.1" y="-5.08" dx="1.8" dy="1.2" layer="1"/>
+<smd name="7" x="5.1" y="-2.54" dx="1.8" dy="1.2" layer="1"/>
+<smd name="10" x="5.1" y="5.08" dx="1.8" dy="1.2" layer="1"/>
+</package>
+</packages>
+<symbols>
+<symbol name="R2D-0509/P-R">
+<wire x1="10.16" y1="10.16" x2="10.16" y2="-10.16" width="0.254" layer="94"/>
+<wire x1="10.16" y1="-10.16" x2="-10.16" y2="-10.16" width="0.254" layer="94"/>
+<wire x1="-10.16" y1="-10.16" x2="-10.16" y2="10.16" width="0.254" layer="94"/>
+<wire x1="-10.16" y1="10.16" x2="10.16" y2="10.16" width="0.254" layer="94"/>
+<text x="-10.16" y="10.668" size="2.1844" layer="95">&gt;NAME</text>
+<text x="-10.16" y="-12.7" size="2.1844" layer="96">&gt;VALUE</text>
+<pin name="+VIN" x="-15.24" y="7.62" length="middle" direction="in"/>
+<pin name="+VOUT" x="15.24" y="7.62" length="middle" direction="out" rot="R180"/>
+<pin name="NC" x="15.24" y="-7.62" length="middle" direction="nc" rot="R180"/>
+<pin name="-VIN" x="-15.24" y="-2.54" length="middle" direction="in"/>
+<pin name="-VOUT" x="15.24" y="-2.54" length="middle" direction="out" rot="R180"/>
+<pin name="COM" x="15.24" y="2.54" length="middle" direction="pwr" rot="R180"/>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="R2D-0509/P-R" prefix="PS">
+<gates>
+<gate name="G$1" symbol="R2D-0509/P-R" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="CONV_R2D-0509/P-R">
+<connects>
+<connect gate="G$1" pin="+VIN" pad="2"/>
+<connect gate="G$1" pin="+VOUT" pad="7"/>
+<connect gate="G$1" pin="-VIN" pad="1"/>
+<connect gate="G$1" pin="-VOUT" pad="5"/>
+<connect gate="G$1" pin="COM" pad="4"/>
+<connect gate="G$1" pin="NC" pad="10"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="DATASHEET_URL" value="https://s3.amazonaws.com/snapeda/datasheet/R2D-0509/P-R_Recom_Power.pdf"/>
+<attribute name="DESCRIPTION" value="2W DC/DC-Converter 'ECONOLINE' SMD 1kV unreg"/>
+<attribute name="MANUFACTURER" value="Recom Power"/>
+<attribute name="MAXIMUM_PACKAGE_HEIGHT" value="9.0mm"/>
+<attribute name="MPN" value="R2D-0509/P-R"/>
+<attribute name="PARTREV" value="0"/>
+<attribute name="SOURCE_URL" value="https://www.snapeda.com/parts/R2D-0509/P-R/Recom+Power/view-part/"/>
+<attribute name="STANDARD" value="Manufacturer Recommendations"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
+<library name="RLS-126">
+<packages>
+<package name="IND_RLS-126">
+<wire x1="-2.25" y1="1.854" x2="2.25" y2="1.854" width="0.127" layer="21"/>
+<wire x1="2.25" y1="1.6" x2="2.25" y2="-1.854" width="0.127" layer="51"/>
+<wire x1="2.25" y1="-1.854" x2="-2.25" y2="-1.854" width="0.127" layer="21"/>
+<wire x1="-2.25" y1="-1.854" x2="-2.25" y2="1.6" width="0.127" layer="51"/>
+<wire x1="-2.66" y1="2.01" x2="2.66" y2="2.01" width="0.05" layer="39"/>
+<wire x1="2.66" y1="2.01" x2="2.66" y2="-2.01" width="0.05" layer="39"/>
+<wire x1="2.66" y1="-2.01" x2="-2.66" y2="-2.01" width="0.05" layer="39"/>
+<wire x1="-2.66" y1="-2.01" x2="-2.66" y2="2.01" width="0.05" layer="39"/>
+<text x="-2.8" y="-3.3" size="1.016" layer="27">&gt;VALUE</text>
+<text x="-2.8" y="2.3" size="1.016" layer="25" font="vector">&gt;NAME</text>
+<smd name="1" x="-1.375" y="0" dx="2.05" dy="3.5" layer="1"/>
+<smd name="2" x="1.375" y="0" dx="2.05" dy="3.5" layer="1"/>
+</package>
+</packages>
+<symbols>
+<symbol name="RLS-126">
+<wire x1="-5.08" y1="0" x2="-7.62" y2="0" width="0.254" layer="94"/>
+<wire x1="5.08" y1="0" x2="7.62" y2="0" width="0.254" layer="94"/>
+<text x="-10.16" y="7.62" size="1.778" layer="95">&gt;NAME</text>
+<text x="-10.16" y="5.08" size="1.778" layer="96">&gt;VALUE</text>
+<wire x1="-5.08" y1="0" x2="-2.54" y2="0" width="0.254" layer="94" curve="-180"/>
+<wire x1="-2.54" y1="0" x2="0" y2="0" width="0.254" layer="94" curve="-180"/>
+<wire x1="0" y1="0" x2="2.54" y2="0" width="0.254" layer="94" curve="-180"/>
+<wire x1="2.54" y1="0" x2="5.08" y2="0" width="0.254" layer="94" curve="-180"/>
+<pin name="1" x="-10.16" y="0" visible="off" length="short" direction="pas"/>
+<pin name="2" x="10.16" y="0" visible="off" length="short" direction="pas" rot="R180"/>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="RLS-126" prefix="L" uservalue="yes">
+<gates>
+<gate name="G$1" symbol="RLS-126" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="IND_RLS-126">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="DATASHEET_URL" value="https://s3.amazonaws.com/snapeda/datasheet/RLS-126_Recom_Power.pdf"/>
+<attribute name="DESCRIPTION" value="Line Inductors for RECOM Power Supply"/>
+<attribute name="MANUFACTURER" value="Recom Power"/>
+<attribute name="MAXIMUM_PACKAGE_HEIGHT" value="2.6mm"/>
+<attribute name="MPN" value="RLS-126"/>
+<attribute name="PARTREV" value="1"/>
+<attribute name="SOURCE_URL" value="https://www.snapeda.com/parts/RLS-126/Recom+Power/view-part/"/>
+<attribute name="STANDARD" value="Manufacturer Recommendations"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
+<library name="frames">
+<description>&lt;b&gt;Frames for Sheet and Layout&lt;/b&gt;</description>
+<packages>
+</packages>
+<symbols>
+<symbol name="FRAME_C_L">
+<frame x1="0" y1="0" x2="558.8" y2="431.8" columns="11" rows="9" layer="94" border-bottom="no"/>
+</symbol>
+<symbol name="DOCFIELD">
+<wire x1="0" y1="0" x2="71.12" y2="0" width="0.1016" layer="94"/>
+<wire x1="101.6" y1="15.24" x2="87.63" y2="15.24" width="0.1016" layer="94"/>
+<wire x1="0" y1="0" x2="0" y2="5.08" width="0.1016" layer="94"/>
+<wire x1="0" y1="5.08" x2="71.12" y2="5.08" width="0.1016" layer="94"/>
+<wire x1="0" y1="5.08" x2="0" y2="15.24" width="0.1016" layer="94"/>
+<wire x1="101.6" y1="15.24" x2="101.6" y2="5.08" width="0.1016" layer="94"/>
+<wire x1="71.12" y1="5.08" x2="71.12" y2="0" width="0.1016" layer="94"/>
+<wire x1="71.12" y1="5.08" x2="87.63" y2="5.08" width="0.1016" layer="94"/>
+<wire x1="71.12" y1="0" x2="101.6" y2="0" width="0.1016" layer="94"/>
+<wire x1="87.63" y1="15.24" x2="87.63" y2="5.08" width="0.1016" layer="94"/>
+<wire x1="87.63" y1="15.24" x2="0" y2="15.24" width="0.1016" layer="94"/>
+<wire x1="87.63" y1="5.08" x2="101.6" y2="5.08" width="0.1016" layer="94"/>
+<wire x1="101.6" y1="5.08" x2="101.6" y2="0" width="0.1016" layer="94"/>
+<wire x1="0" y1="15.24" x2="0" y2="22.86" width="0.1016" layer="94"/>
+<wire x1="101.6" y1="35.56" x2="0" y2="35.56" width="0.1016" layer="94"/>
+<wire x1="101.6" y1="35.56" x2="101.6" y2="22.86" width="0.1016" layer="94"/>
+<wire x1="0" y1="22.86" x2="101.6" y2="22.86" width="0.1016" layer="94"/>
+<wire x1="0" y1="22.86" x2="0" y2="35.56" width="0.1016" layer="94"/>
+<wire x1="101.6" y1="22.86" x2="101.6" y2="15.24" width="0.1016" layer="94"/>
+<text x="1.27" y="1.27" size="2.54" layer="94">Date:</text>
+<text x="12.7" y="1.27" size="2.54" layer="94">&gt;LAST_DATE_TIME</text>
+<text x="72.39" y="1.27" size="2.54" layer="94">Sheet:</text>
+<text x="86.36" y="1.27" size="2.54" layer="94">&gt;SHEET</text>
+<text x="88.9" y="11.43" size="2.54" layer="94">REV:</text>
+<text x="1.27" y="19.05" size="2.54" layer="94">TITLE:</text>
+<text x="1.27" y="11.43" size="2.54" layer="94">Document Number:</text>
+<text x="17.78" y="19.05" size="2.54" layer="94">&gt;DRAWING_NAME</text>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="FRAME_C_L" prefix="FRAME" uservalue="yes">
+<description>&lt;b&gt;FRAME&lt;/b&gt; C Size , 17 x 22 INCH, Landscape&lt;p&gt;</description>
+<gates>
+<gate name="G$1" symbol="FRAME_C_L" x="0" y="0" addlevel="always"/>
+<gate name="G$2" symbol="DOCFIELD" x="452.12" y="0" addlevel="always"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
 </libraries>
 <attributes>
 </attributes>
@@ -8391,57 +8505,56 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </class>
 </classes>
 <parts>
-<part name="J3" library="54-00248" deviceset="54-00248" device=""/>
 <part name="J4" library="54-00248" deviceset="54-00248" device=""/>
 <part name="J5" library="54-00248" deviceset="54-00248" device=""/>
 <part name="J6" library="54-00248" deviceset="54-00248" device=""/>
 <part name="J7" library="54-00248" deviceset="54-00248" device=""/>
 <part name="J8" library="54-00248" deviceset="54-00248" device=""/>
-<part name="U3" library="SamacSys_Parts" deviceset="ADS131M08QPBSRQ1" device=""/>
-<part name="R43" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R44" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C46" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
-<part name="R48" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R47" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C47" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
-<part name="R42" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R49" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C45" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
-<part name="R54" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R55" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C50" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
-<part name="R40" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R41" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C43" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
-<part name="R51" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R50" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C48" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
-<part name="R46" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R45" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C44" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
-<part name="R52" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="R53" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49R9"/>
-<part name="C49" library="STEVES_BU" deviceset="CAPS" device="0805S" value="4.7n"/>
+<part name="J9" library="54-00248" deviceset="54-00248" device=""/>
+<part name="U4" library="SamacSys_Parts" deviceset="ADS131M08QPBSRQ1" device=""/>
+<part name="R57" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R58" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C48" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
+<part name="R64" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R63" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C51" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
+<part name="R56" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R55" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C47" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
+<part name="R53" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R54" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C46" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
+<part name="R61" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R62" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C50" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
+<part name="R52" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R51" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C45" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
+<part name="R60" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R59" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C49" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
+<part name="R49" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="R50" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="33R2"/>
+<part name="C44" library="STEVES_BU" deviceset="CAPS" device="0805S" value="2.2n"/>
 <part name="U$1" library="pipico" deviceset="RASPBERRY-PI-PICO_TH" device="" value="RASPBERRY PI PICO H RP2040"/>
 <part name="C2" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
 <part name="L1" library="STEVES_BU" deviceset="INDUCTOR_SM" device="0805S" value="FERRITE BEAD"/>
-<part name="L2" library="STEVES_BU" deviceset="INDUCTOR_SM" device="0805S" value="FERRITE BEAD"/>
+<part name="L3" library="STEVES_BU" deviceset="INDUCTOR_SM" device="0805S" value="FERRITE BEAD"/>
 <part name="C1" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C6" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C5" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
-<part name="PS1" library="STEVES_BU" deviceset="DC-DC-PDS1-DUAL" device="PDM2" value="NMH0509DC"/>
+<part name="C10" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C11" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C12" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
-<part name="C13" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C8" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
 <part name="C4" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
 <part name="C9" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
 <part name="C3" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C7" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
+<part name="C13" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
 <part name="C14" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
-<part name="C15" library="rcl" deviceset="C-EU" device="C1206" value="10"/>
-<part name="D2" library="SparkFun" deviceset="DIODE" device="SMA" value="LSM115JE3/TR13 "/>
 <part name="D1" library="SparkFun" deviceset="DIODE" device="SMA" value="LSM115JE3/TR13 "/>
+<part name="D2" library="SparkFun" deviceset="DIODE" device="SMA" value="LSM115JE3/TR13 "/>
 <part name="GND1" library="supply1" deviceset="GND" device=""/>
 <part name="GND2" library="supply1" deviceset="GND" device=""/>
 <part name="GND4" library="supply1" deviceset="GND" device=""/>
@@ -8455,220 +8568,240 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <part name="C24" library="STEVES_BU" deviceset="CAPS" device="0603S" value="220n"/>
 <part name="GND5" library="supply1" deviceset="GND" device=""/>
 <part name="Q8" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
-<part name="R36" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="C39" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="Q7" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
-<part name="R38" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="C37" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="R29" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="R27" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="C32" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C56" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="U5" library="DAC8568IBPW" deviceset="DAC8568IBPW" device=""/>
-<part name="C30" library="STEVES_BU" deviceset="CAPS" device="0603S" value="150n"/>
-<part name="C55" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C58" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C57" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C52" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C53" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C54" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C51" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="Q1" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
-<part name="R24" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="C29" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="R18" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="Q6" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
-<part name="R37" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="R43" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
 <part name="C38" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="R30" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="Q5" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
-<part name="R35" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="C36" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="R28" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="Q4" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
-<part name="R33" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="C35" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="R15" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="Q2" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="Q7" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R44" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="C37" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
 <part name="R32" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="C33" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="R14" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
-<part name="Q3" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R30" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="C31" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C66" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="U6" library="DAC8568IBPW" deviceset="DAC8568IBPW" device=""/>
+<part name="C29" library="STEVES_BU" deviceset="CAPS" device="0603S" value="150n"/>
+<part name="C62" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C64" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C67" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C60" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C61" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C63" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C65" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="Q1" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R28" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="C28" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="R23" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="Q6" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R42" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="C36" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
 <part name="R31" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="Q5" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R41" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="C35" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="R29" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="Q4" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R39" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
 <part name="C34" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="R17" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="Q2" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R34" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="C32" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
 <part name="R16" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="Q3" library="SparkFun-DiscreteSemi" deviceset="TRANS_NPN" device="-MMBT2222AL" value="600mA/40V"/>
+<part name="R33" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
+<part name="C33" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="R18" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1K00"/>
 <part name="GND8" library="supply1" deviceset="GND" device=""/>
-<part name="U4" library="adafruit" deviceset="QUAD_OPAMP" device="D" value="TLC2254IDR"/>
-<part name="R10" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="4K02 0.1%"/>
-<part name="R6" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
-<part name="R39" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9 0.1%"/>
-<part name="R34" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
-<part name="U7" library="SparkFun-IC-Amplifiers" deviceset="OPA344" device="" value="LTC2054HV"/>
+<part name="U5" library="adafruit" deviceset="QUAD_OPAMP" device="D" value="TLC2254IDR"/>
+<part name="R8" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="4K02 0.1%"/>
+<part name="R4" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
+<part name="R45" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9 0.1%"/>
+<part name="R40" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
+<part name="U8" library="SparkFun-IC-Amplifiers" deviceset="OPA344" device="" value="LTC2054HV"/>
 <part name="C42" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
-<part name="R22" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
-<part name="R25" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
+<part name="R35" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
+<part name="R36" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
+<part name="R5" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
+<part name="R9" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
+<part name="R25" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
+<part name="R24" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
+<part name="J10" library="54-00248" deviceset="54-00248" device=""/>
+<part name="J3" library="54-00248" deviceset="54-00248" device=""/>
+<part name="U7" library="adafruit" deviceset="QUAD_OPAMP" device="D" value="TLC2254IDR"/>
+<part name="R38" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
+<part name="R27" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
+<part name="R6" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
+<part name="R37" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
 <part name="R7" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
 <part name="R11" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R21" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R17" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="J9" library="54-00248" deviceset="54-00248" device=""/>
-<part name="J2" library="54-00248" deviceset="54-00248" device=""/>
-<part name="U6" library="adafruit" deviceset="QUAD_OPAMP" device="D" value="TLC2254IDR"/>
-<part name="R26" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
-<part name="R20" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R9" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
-<part name="R23" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
-<part name="R8" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K00"/>
-<part name="R12" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R19" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
-<part name="R13" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
+<part name="R26" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
+<part name="R10" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="49K9"/>
 <part name="C41" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C40" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
-<part name="C27" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
-<part name="C28" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
+<part name="C39" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
+<part name="C26" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="R1" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="0"/>
 <part name="R2" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="0"/>
 <part name="GND9" library="supply1" deviceset="GND" device=""/>
-<part name="C31" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
+<part name="C30" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="C25" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C26" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C17" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="C18" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="C16" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="C27" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C15" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
 <part name="C22" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="C21" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="C16" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="C17" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
 <part name="C20" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="C23" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
 <part name="C19" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
-<part name="R5" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="0"/>
-<part name="J1" library="STEVES_BU" deviceset="PAD" device="PAD_040"/>
+<part name="C21" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="C18" library="STEVES_BU" deviceset="CAPS" device="1206S" value="10"/>
+<part name="R3" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="0"/>
+<part name="J2" library="STEVES_BU" deviceset="PAD" device="PAD_040"/>
 <part name="GND" library="SparkFun-Connectors" deviceset="CONN_04" device="LOCK"/>
-<part name="J11" library="SparkFun-Connectors" deviceset="CONN_03" device="LOCK"/>
-<part name="U8" library="SparkFun-IC-Power" deviceset="V_REG_MIC5219" device="3.3V" value="LP5907"/>
-<part name="C60" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
-<part name="C59" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
+<part name="J1" library="SparkFun-Connectors" deviceset="CONN_03" device="LOCK"/>
+<part name="U3" library="SparkFun-IC-Power" deviceset="V_REG_MIC5219" device="3.3V" value="LP5907"/>
+<part name="C23" library="STEVES_BU" deviceset="CAPS" device="0805S" value="1"/>
+<part name="C43" library="STEVES_BU" deviceset="CAPS" device="0603S" value="0.1"/>
 <part name="EARTH-GND" library="SparkFun-Connectors" deviceset="CONN_02" device="LOCK"/>
 <part name="GND3" library="supply1" deviceset="GND" device=""/>
 <part name="U1" library="LP2988AIM-5.0" deviceset="LP2988AIM-5.0" device=""/>
 <part name="U2" library="STEVES_BU" deviceset="TPS723" device="" value="ADP7182AUJZ-5.0-R7"/>
-<part name="R3" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
-<part name="R4" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
-<part name="R56" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
-<part name="R57" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
-<part name="R58" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
-<part name="R59" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R12" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R46" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="10K0 0.1%"/>
+<part name="R22" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R19" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R20" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R13" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R67" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C56" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="R68" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C57" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="R69" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C58" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="R70" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C59" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="R47" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C52" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="R48" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C53" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="R66" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C55" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="R65" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="34K0"/>
+<part name="C54" library="STEVES_BU" deviceset="CAPS" device="1210S" value="0.47"/>
+<part name="PS1" library="R2D-0509_P-R" deviceset="R2D-0509/P-R" device=""/>
+<part name="L2" library="RLS-126" deviceset="RLS-126" device="" value="RLS-126"/>
+<part name="R14" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R21" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R15" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="2K87"/>
+<part name="R71" library="STEVES_BU" deviceset="RESISTOR_SM" device="0805S" value="1R00"/>
+<part name="FRAME1" library="frames" deviceset="FRAME_C_L" device=""/>
 </parts>
 <sheets>
 <sheet>
 <plain>
-<text x="129.54" y="38.1" size="1.778" layer="91">X</text>
-<text x="266.7" y="292.1" size="3.81" layer="91">Fixes:
+<text x="106.68" y="48.26" size="1.778" layer="91">X</text>
+<text x="259.08" y="271.78" size="3.81" layer="91">Fixes:
 - U4 and U6 PS pins were backwards</text>
-<text x="416.56" y="58.42" size="2.54" layer="97">Voff should be +/-500mV</text>
+<text x="231.14" y="-7.62" size="2.54" layer="97">Voff should be +/-500mV</text>
+<text x="228.6" y="-2.54" size="2.54" layer="97">GAIN = 2000/49900 = 0.04</text>
 </plain>
 <instances>
-<instance part="J3" gate="1" x="180.34" y="294.64" rot="MR90"/>
-<instance part="J4" gate="1" x="134.62" y="294.64" rot="MR90"/>
-<instance part="J5" gate="1" x="88.9" y="294.64" rot="MR90"/>
-<instance part="J6" gate="1" x="220.98" y="134.62" rot="R270"/>
-<instance part="J7" gate="1" x="175.26" y="134.62" rot="R270"/>
-<instance part="J8" gate="1" x="132.08" y="134.62" rot="R270"/>
-<instance part="U3" gate="G$1" x="287.02" y="213.36"/>
-<instance part="R43" gate="G$1" x="241.3" y="195.58"/>
-<instance part="R44" gate="G$1" x="241.3" y="187.96"/>
-<instance part="C46" gate="G$1" x="248.92" y="195.58"/>
-<instance part="R48" gate="G$1" x="111.76" y="203.2"/>
-<instance part="R47" gate="G$1" x="111.76" y="195.58"/>
-<instance part="C47" gate="G$1" x="121.92" y="203.2"/>
-<instance part="R42" gate="G$1" x="114.3" y="223.52"/>
-<instance part="R49" gate="G$1" x="114.3" y="215.9"/>
-<instance part="C45" gate="G$1" x="121.92" y="223.52"/>
-<instance part="R54" gate="G$1" x="154.94" y="233.68"/>
-<instance part="R55" gate="G$1" x="154.94" y="226.06"/>
-<instance part="C50" gate="G$1" x="162.56" y="233.68"/>
-<instance part="R40" gate="G$1" x="154.94" y="213.36"/>
-<instance part="R41" gate="G$1" x="154.94" y="205.74"/>
-<instance part="C43" gate="G$1" x="162.56" y="213.36"/>
-<instance part="R51" gate="G$1" x="200.66" y="238.76"/>
-<instance part="R50" gate="G$1" x="200.66" y="231.14"/>
-<instance part="C48" gate="G$1" x="208.28" y="238.76"/>
-<instance part="R46" gate="G$1" x="200.66" y="215.9"/>
-<instance part="R45" gate="G$1" x="200.66" y="208.28"/>
-<instance part="C44" gate="G$1" x="208.28" y="215.9"/>
-<instance part="R52" gate="G$1" x="251.46" y="243.84"/>
-<instance part="R53" gate="G$1" x="251.46" y="236.22"/>
-<instance part="C49" gate="G$1" x="256.54" y="243.84"/>
+<instance part="J4" gate="1" x="180.34" y="294.64" rot="MR90"/>
+<instance part="J5" gate="1" x="134.62" y="294.64" rot="MR90"/>
+<instance part="J6" gate="1" x="88.9" y="294.64" rot="MR90"/>
+<instance part="J7" gate="1" x="220.98" y="134.62" rot="R270"/>
+<instance part="J8" gate="1" x="175.26" y="134.62" rot="R270"/>
+<instance part="J9" gate="1" x="132.08" y="134.62" rot="R270"/>
+<instance part="U4" gate="G$1" x="287.02" y="213.36"/>
+<instance part="R57" gate="G$1" x="241.3" y="195.58"/>
+<instance part="R58" gate="G$1" x="241.3" y="187.96"/>
+<instance part="C48" gate="G$1" x="248.92" y="195.58"/>
+<instance part="R64" gate="G$1" x="121.92" y="203.2"/>
+<instance part="R63" gate="G$1" x="121.92" y="195.58"/>
+<instance part="C51" gate="G$1" x="132.08" y="203.2"/>
+<instance part="R56" gate="G$1" x="124.46" y="223.52"/>
+<instance part="R55" gate="G$1" x="124.46" y="215.9"/>
+<instance part="C47" gate="G$1" x="132.08" y="223.52"/>
+<instance part="R53" gate="G$1" x="154.94" y="233.68"/>
+<instance part="R54" gate="G$1" x="154.94" y="226.06"/>
+<instance part="C46" gate="G$1" x="162.56" y="233.68"/>
+<instance part="R61" gate="G$1" x="154.94" y="213.36"/>
+<instance part="R62" gate="G$1" x="154.94" y="205.74"/>
+<instance part="C50" gate="G$1" x="162.56" y="213.36"/>
+<instance part="R52" gate="G$1" x="208.28" y="238.76"/>
+<instance part="R51" gate="G$1" x="208.28" y="231.14"/>
+<instance part="C45" gate="G$1" x="215.9" y="238.76"/>
+<instance part="R60" gate="G$1" x="200.66" y="215.9"/>
+<instance part="R59" gate="G$1" x="200.66" y="208.28"/>
+<instance part="C49" gate="G$1" x="208.28" y="215.9"/>
+<instance part="R49" gate="G$1" x="251.46" y="243.84"/>
+<instance part="R50" gate="G$1" x="251.46" y="236.22"/>
+<instance part="C44" gate="G$1" x="256.54" y="243.84"/>
 <instance part="U$1" gate="G$1" x="368.3" y="205.74"/>
-<instance part="C2" gate="G$1" x="93.98" y="71.12" smashed="yes">
-<attribute name="NAME" x="95.504" y="71.501" size="1.778" layer="95"/>
-<attribute name="VALUE" x="95.504" y="66.421" size="1.778" layer="96"/>
+<instance part="C2" gate="G$1" x="71.12" y="81.28" smashed="yes">
+<attribute name="NAME" x="72.644" y="81.661" size="1.778" layer="95"/>
+<attribute name="VALUE" x="72.644" y="76.581" size="1.778" layer="96"/>
 </instance>
-<instance part="L1" gate="G$1" x="76.2" y="76.2" smashed="yes" rot="R90">
-<attribute name="NAME" x="73.66" y="81.28" size="1.778" layer="95"/>
-<attribute name="VALUE" x="68.58" y="78.74" size="1.778" layer="96"/>
+<instance part="L1" gate="G$1" x="53.34" y="86.36" smashed="yes" rot="R90">
+<attribute name="NAME" x="50.8" y="91.44" size="1.778" layer="95"/>
+<attribute name="VALUE" x="45.72" y="88.9" size="1.778" layer="96"/>
 </instance>
-<instance part="L2" gate="G$1" x="76.2" y="48.26" smashed="yes" rot="R90">
-<attribute name="NAME" x="73.66" y="50.8" size="1.778" layer="95"/>
-<attribute name="VALUE" x="81.28" y="45.72" size="1.778" layer="96" rot="R180"/>
+<instance part="L3" gate="G$1" x="53.34" y="58.42" smashed="yes" rot="R90">
+<attribute name="NAME" x="50.8" y="60.96" size="1.778" layer="95"/>
+<attribute name="VALUE" x="58.42" y="55.88" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C1" gate="G$1" x="86.36" y="73.66" smashed="yes">
-<attribute name="NAME" x="87.884" y="71.501" size="1.778" layer="95"/>
-<attribute name="VALUE" x="87.884" y="66.421" size="1.778" layer="96"/>
+<instance part="C1" gate="G$1" x="63.5" y="83.82" smashed="yes">
+<attribute name="NAME" x="65.024" y="81.661" size="1.778" layer="95"/>
+<attribute name="VALUE" x="65.024" y="76.581" size="1.778" layer="96"/>
 </instance>
-<instance part="C6" gate="G$1" x="86.36" y="45.72" smashed="yes">
-<attribute name="NAME" x="87.884" y="43.561" size="1.778" layer="95"/>
-<attribute name="VALUE" x="87.884" y="38.481" size="1.778" layer="96"/>
+<instance part="C6" gate="G$1" x="63.5" y="55.88" smashed="yes">
+<attribute name="NAME" x="65.024" y="53.721" size="1.778" layer="95"/>
+<attribute name="VALUE" x="65.024" y="48.641" size="1.778" layer="96"/>
 </instance>
-<instance part="C5" gate="G$1" x="15.24" y="63.5" smashed="yes">
-<attribute name="NAME" x="16.764" y="63.881" size="1.778" layer="95"/>
-<attribute name="VALUE" x="16.764" y="58.801" size="1.778" layer="96"/>
+<instance part="C5" gate="G$1" x="-27.94" y="73.66" smashed="yes">
+<attribute name="NAME" x="-26.416" y="74.041" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-26.416" y="68.961" size="1.778" layer="96"/>
 </instance>
-<instance part="PS1" gate="G$1" x="35.56" y="63.5" smashed="yes">
-<attribute name="VALUE" x="26.67" y="73.025" size="1.778" layer="96"/>
-<attribute name="NAME" x="26.67" y="74.93" size="1.778" layer="95"/>
+<instance part="C10" gate="G$1" x="73.66" y="91.44" smashed="yes" rot="R270">
+<attribute name="NAME" x="67.564" y="96.901" size="1.778" layer="95"/>
+<attribute name="VALUE" x="67.564" y="94.361" size="1.778" layer="96"/>
 </instance>
-<instance part="C11" gate="G$1" x="96.52" y="81.28" smashed="yes" rot="R270">
-<attribute name="NAME" x="90.424" y="86.741" size="1.778" layer="95"/>
-<attribute name="VALUE" x="90.424" y="84.201" size="1.778" layer="96"/>
+<instance part="C11" gate="G$1" x="129.54" y="96.52" smashed="yes">
+<attribute name="NAME" x="131.064" y="94.361" size="1.778" layer="95"/>
+<attribute name="VALUE" x="131.064" y="89.281" size="1.778" layer="96"/>
 </instance>
-<instance part="C12" gate="G$1" x="152.4" y="86.36" smashed="yes">
-<attribute name="NAME" x="153.924" y="84.201" size="1.778" layer="95"/>
-<attribute name="VALUE" x="153.924" y="79.121" size="1.778" layer="96"/>
+<instance part="C12" gate="G$1" x="121.92" y="53.34" smashed="yes">
+<attribute name="NAME" x="123.444" y="51.181" size="1.778" layer="95"/>
+<attribute name="VALUE" x="123.444" y="46.101" size="1.778" layer="96"/>
 </instance>
-<instance part="C13" gate="G$1" x="144.78" y="43.18" smashed="yes">
-<attribute name="NAME" x="146.304" y="41.021" size="1.778" layer="95"/>
-<attribute name="VALUE" x="146.304" y="35.941" size="1.778" layer="96"/>
+<instance part="C8" gate="G$1" x="71.12" y="55.88" smashed="yes">
+<attribute name="NAME" x="72.644" y="56.261" size="1.778" layer="95"/>
+<attribute name="VALUE" x="72.644" y="51.181" size="1.778" layer="96"/>
 </instance>
-<instance part="C8" gate="G$1" x="93.98" y="45.72" smashed="yes">
-<attribute name="NAME" x="95.504" y="46.101" size="1.778" layer="95"/>
-<attribute name="VALUE" x="95.504" y="41.021" size="1.778" layer="96"/>
+<instance part="C4" gate="G$1" x="43.18" y="81.28" smashed="yes">
+<attribute name="NAME" x="44.704" y="81.661" size="1.778" layer="95"/>
+<attribute name="VALUE" x="44.704" y="76.581" size="1.778" layer="96"/>
 </instance>
-<instance part="C4" gate="G$1" x="66.04" y="71.12" smashed="yes">
-<attribute name="NAME" x="67.564" y="71.501" size="1.778" layer="95"/>
-<attribute name="VALUE" x="67.564" y="66.421" size="1.778" layer="96"/>
+<instance part="C9" gate="G$1" x="43.18" y="66.04" smashed="yes">
+<attribute name="NAME" x="44.704" y="66.421" size="1.778" layer="95"/>
+<attribute name="VALUE" x="44.704" y="61.341" size="1.778" layer="96"/>
 </instance>
-<instance part="C9" gate="G$1" x="66.04" y="55.88" smashed="yes">
-<attribute name="NAME" x="67.564" y="56.261" size="1.778" layer="95"/>
-<attribute name="VALUE" x="67.564" y="51.181" size="1.778" layer="96"/>
+<instance part="C3" gate="G$1" x="33.02" y="83.82" smashed="yes">
+<attribute name="NAME" x="34.544" y="81.661" size="1.778" layer="95"/>
+<attribute name="VALUE" x="34.544" y="76.581" size="1.778" layer="96"/>
 </instance>
-<instance part="C3" gate="G$1" x="55.88" y="73.66" smashed="yes">
-<attribute name="NAME" x="57.404" y="71.501" size="1.778" layer="95"/>
-<attribute name="VALUE" x="57.404" y="66.421" size="1.778" layer="96"/>
+<instance part="C7" gate="G$1" x="33.02" y="68.58" smashed="yes">
+<attribute name="NAME" x="34.544" y="66.421" size="1.778" layer="95"/>
+<attribute name="VALUE" x="34.544" y="61.341" size="1.778" layer="96"/>
 </instance>
-<instance part="C7" gate="G$1" x="55.88" y="58.42" smashed="yes">
-<attribute name="NAME" x="57.404" y="56.261" size="1.778" layer="95"/>
-<attribute name="VALUE" x="57.404" y="51.181" size="1.778" layer="96"/>
+<instance part="C13" gate="G$1" x="139.7" y="91.44" smashed="yes">
+<attribute name="NAME" x="141.224" y="91.821" size="1.778" layer="95"/>
+<attribute name="VALUE" x="141.224" y="86.741" size="1.778" layer="96"/>
 </instance>
-<instance part="C14" gate="G$1" x="167.64" y="81.28" smashed="yes">
-<attribute name="NAME" x="169.164" y="81.661" size="1.778" layer="95"/>
-<attribute name="VALUE" x="169.164" y="76.581" size="1.778" layer="96"/>
+<instance part="C14" gate="G$1" x="139.7" y="48.26" smashed="yes">
+<attribute name="NAME" x="141.224" y="48.641" size="1.778" layer="95"/>
+<attribute name="VALUE" x="141.224" y="43.561" size="1.778" layer="96"/>
 </instance>
-<instance part="C15" gate="G$1" x="167.64" y="38.1" smashed="yes">
-<attribute name="NAME" x="169.164" y="38.481" size="1.778" layer="95"/>
-<attribute name="VALUE" x="169.164" y="33.401" size="1.778" layer="96"/>
-</instance>
-<instance part="D2" gate="G$1" x="177.8" y="78.74" rot="R90"/>
-<instance part="D1" gate="G$1" x="177.8" y="38.1" rot="R270"/>
+<instance part="D1" gate="G$1" x="149.86" y="88.9" rot="R90"/>
+<instance part="D2" gate="G$1" x="149.86" y="48.26" rot="R270"/>
 <instance part="GND1" gate="1" x="368.3" y="162.56" smashed="yes">
 <attribute name="VALUE" x="365.76" y="160.02" size="1.778" layer="96"/>
 </instance>
@@ -8710,11 +8843,11 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="76.2" y="167.64" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="76.2" y="165.354" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R36" gate="G$1" x="76.2" y="182.88" smashed="yes" rot="R90">
+<instance part="R43" gate="G$1" x="76.2" y="182.88" smashed="yes" rot="R90">
 <attribute name="NAME" x="77.47" y="181.8386" size="1.778" layer="95"/>
 <attribute name="VALUE" x="82.55" y="181.102" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C39" gate="G$1" x="68.58" y="185.42" smashed="yes">
+<instance part="C38" gate="G$1" x="68.58" y="185.42" smashed="yes">
 <attribute name="NAME" x="62.484" y="183.261" size="1.778" layer="95"/>
 <attribute name="VALUE" x="62.484" y="180.721" size="1.778" layer="96"/>
 </instance>
@@ -8722,7 +8855,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="121.92" y="167.64" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="121.92" y="165.354" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R38" gate="G$1" x="121.92" y="182.88" smashed="yes" rot="R90">
+<instance part="R44" gate="G$1" x="121.92" y="182.88" smashed="yes" rot="R90">
 <attribute name="NAME" x="123.19" y="181.8386" size="1.778" layer="95"/>
 <attribute name="VALUE" x="128.27" y="181.102" size="1.778" layer="96" rot="R180"/>
 </instance>
@@ -8730,41 +8863,41 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="108.204" y="183.261" size="1.778" layer="95"/>
 <attribute name="VALUE" x="108.204" y="180.721" size="1.778" layer="96"/>
 </instance>
-<instance part="R29" gate="G$1" x="111.76" y="167.64" smashed="yes" rot="R180">
+<instance part="R32" gate="G$1" x="111.76" y="167.64" smashed="yes" rot="R180">
 <attribute name="NAME" x="113.03" y="171.2214" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="107.95" y="164.338" size="1.778" layer="96"/>
 </instance>
-<instance part="R27" gate="G$1" x="66.04" y="167.64" smashed="yes" rot="R180">
+<instance part="R30" gate="G$1" x="66.04" y="167.64" smashed="yes" rot="R180">
 <attribute name="NAME" x="67.31" y="171.2214" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="62.23" y="164.338" size="1.778" layer="96"/>
 </instance>
-<instance part="C32" gate="G$1" x="284.48" y="137.16"/>
-<instance part="C56" gate="G$1" x="292.1" y="137.16"/>
-<instance part="U5" gate="A" x="401.32" y="119.38" smashed="yes" rot="R180">
-<attribute name="NAME" x="391.16" y="138.16" size="2.0828" layer="95" ratio="10" rot="SR0"/>
-<attribute name="VALUE" x="391.16" y="100.14" size="2.0828" layer="96" ratio="10" rot="SR0"/>
+<instance part="C31" gate="G$1" x="284.48" y="137.16"/>
+<instance part="C66" gate="G$1" x="292.1" y="137.16"/>
+<instance part="U6" gate="A" x="386.08" y="119.38" smashed="yes" rot="R180">
+<attribute name="NAME" x="375.92" y="138.16" size="2.0828" layer="95" ratio="10" rot="SR0"/>
+<attribute name="VALUE" x="375.92" y="100.14" size="2.0828" layer="96" ratio="10" rot="SR0"/>
 </instance>
-<instance part="C30" gate="G$1" x="434.34" y="124.46" rot="R90"/>
-<instance part="C55" gate="G$1" x="302.26" y="137.16"/>
-<instance part="C58" gate="G$1" x="309.88" y="137.16"/>
-<instance part="C57" gate="G$1" x="317.5" y="137.16"/>
-<instance part="C52" gate="G$1" x="276.86" y="137.16"/>
-<instance part="C53" gate="G$1" x="269.24" y="137.16"/>
-<instance part="C54" gate="G$1" x="261.62" y="137.16"/>
-<instance part="C51" gate="G$1" x="251.46" y="137.16"/>
+<instance part="C29" gate="G$1" x="419.1" y="124.46" rot="R90"/>
+<instance part="C62" gate="G$1" x="302.26" y="137.16"/>
+<instance part="C64" gate="G$1" x="309.88" y="137.16"/>
+<instance part="C67" gate="G$1" x="317.5" y="137.16"/>
+<instance part="C60" gate="G$1" x="276.86" y="137.16"/>
+<instance part="C61" gate="G$1" x="269.24" y="137.16"/>
+<instance part="C63" gate="G$1" x="261.62" y="137.16"/>
+<instance part="C65" gate="G$1" x="251.46" y="137.16"/>
 <instance part="Q1" gate="G$1" x="73.66" y="251.46" smashed="yes">
 <attribute name="NAME" x="76.2" y="251.46" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="76.2" y="249.174" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R24" gate="G$1" x="76.2" y="266.7" smashed="yes" rot="R90">
+<instance part="R28" gate="G$1" x="76.2" y="266.7" smashed="yes" rot="R90">
 <attribute name="NAME" x="77.47" y="265.6586" size="1.778" layer="95"/>
 <attribute name="VALUE" x="82.55" y="264.922" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C29" gate="G$1" x="68.58" y="269.24" smashed="yes">
+<instance part="C28" gate="G$1" x="68.58" y="269.24" smashed="yes">
 <attribute name="NAME" x="62.484" y="267.081" size="1.778" layer="95"/>
 <attribute name="VALUE" x="62.484" y="264.541" size="1.778" layer="96"/>
 </instance>
-<instance part="R18" gate="G$1" x="66.04" y="251.46" smashed="yes" rot="R180">
+<instance part="R23" gate="G$1" x="66.04" y="251.46" smashed="yes" rot="R180">
 <attribute name="NAME" x="67.31" y="255.0414" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="62.23" y="248.158" size="1.778" layer="96"/>
 </instance>
@@ -8772,15 +8905,15 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="167.64" y="167.64" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="167.64" y="165.354" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R37" gate="G$1" x="167.64" y="182.88" smashed="yes" rot="R90">
+<instance part="R42" gate="G$1" x="167.64" y="182.88" smashed="yes" rot="R90">
 <attribute name="NAME" x="168.91" y="181.8386" size="1.778" layer="95"/>
 <attribute name="VALUE" x="173.99" y="181.102" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C38" gate="G$1" x="160.02" y="185.42" smashed="yes">
+<instance part="C36" gate="G$1" x="160.02" y="185.42" smashed="yes">
 <attribute name="NAME" x="153.924" y="183.261" size="1.778" layer="95"/>
 <attribute name="VALUE" x="153.924" y="180.721" size="1.778" layer="96"/>
 </instance>
-<instance part="R30" gate="G$1" x="157.48" y="167.64" smashed="yes" rot="R180">
+<instance part="R31" gate="G$1" x="157.48" y="167.64" smashed="yes" rot="R180">
 <attribute name="NAME" x="158.75" y="171.2214" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="153.67" y="164.338" size="1.778" layer="96"/>
 </instance>
@@ -8788,15 +8921,15 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="213.36" y="165.1" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="213.36" y="162.814" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R35" gate="G$1" x="213.36" y="180.34" smashed="yes" rot="R90">
+<instance part="R41" gate="G$1" x="213.36" y="180.34" smashed="yes" rot="R90">
 <attribute name="NAME" x="214.63" y="179.2986" size="1.778" layer="95"/>
 <attribute name="VALUE" x="219.71" y="178.562" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C36" gate="G$1" x="205.74" y="182.88" smashed="yes">
+<instance part="C35" gate="G$1" x="205.74" y="182.88" smashed="yes">
 <attribute name="NAME" x="199.644" y="180.721" size="1.778" layer="95"/>
 <attribute name="VALUE" x="199.644" y="178.181" size="1.778" layer="96"/>
 </instance>
-<instance part="R28" gate="G$1" x="203.2" y="165.1" smashed="yes" rot="R180">
+<instance part="R29" gate="G$1" x="203.2" y="165.1" smashed="yes" rot="R180">
 <attribute name="NAME" x="204.47" y="168.6814" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="199.39" y="161.798" size="1.778" layer="96"/>
 </instance>
@@ -8804,15 +8937,15 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="215.9" y="251.46" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="215.9" y="249.174" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R33" gate="G$1" x="215.9" y="266.7" smashed="yes" rot="R90">
+<instance part="R39" gate="G$1" x="215.9" y="266.7" smashed="yes" rot="R90">
 <attribute name="NAME" x="217.17" y="265.6586" size="1.778" layer="95"/>
 <attribute name="VALUE" x="222.25" y="264.922" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C35" gate="G$1" x="208.28" y="269.24" smashed="yes">
+<instance part="C34" gate="G$1" x="208.28" y="269.24" smashed="yes">
 <attribute name="NAME" x="202.184" y="267.081" size="1.778" layer="95"/>
 <attribute name="VALUE" x="202.184" y="264.541" size="1.778" layer="96"/>
 </instance>
-<instance part="R15" gate="G$1" x="205.74" y="251.46" smashed="yes" rot="R180">
+<instance part="R17" gate="G$1" x="205.74" y="251.46" smashed="yes" rot="R180">
 <attribute name="NAME" x="207.01" y="255.0414" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="201.93" y="248.158" size="1.778" layer="96"/>
 </instance>
@@ -8820,15 +8953,15 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="172.72" y="248.92" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="172.72" y="246.634" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R32" gate="G$1" x="172.72" y="264.16" smashed="yes" rot="R90">
+<instance part="R34" gate="G$1" x="172.72" y="264.16" smashed="yes" rot="R90">
 <attribute name="NAME" x="173.99" y="263.1186" size="1.778" layer="95"/>
 <attribute name="VALUE" x="179.07" y="262.382" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C33" gate="G$1" x="165.1" y="266.7" smashed="yes">
+<instance part="C32" gate="G$1" x="165.1" y="266.7" smashed="yes">
 <attribute name="NAME" x="159.004" y="264.541" size="1.778" layer="95"/>
 <attribute name="VALUE" x="159.004" y="262.001" size="1.778" layer="96"/>
 </instance>
-<instance part="R14" gate="G$1" x="162.56" y="248.92" smashed="yes" rot="R180">
+<instance part="R16" gate="G$1" x="162.56" y="248.92" smashed="yes" rot="R180">
 <attribute name="NAME" x="163.83" y="252.5014" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="158.75" y="245.618" size="1.778" layer="96"/>
 </instance>
@@ -8836,110 +8969,110 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="124.46" y="248.92" size="1.778" layer="95" font="vector"/>
 <attribute name="VALUE" x="124.46" y="246.634" size="1.778" layer="96" font="vector"/>
 </instance>
-<instance part="R31" gate="G$1" x="124.46" y="264.16" smashed="yes" rot="R90">
+<instance part="R33" gate="G$1" x="124.46" y="264.16" smashed="yes" rot="R90">
 <attribute name="NAME" x="125.73" y="263.1186" size="1.778" layer="95"/>
 <attribute name="VALUE" x="130.81" y="262.382" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C34" gate="G$1" x="116.84" y="266.7" smashed="yes">
+<instance part="C33" gate="G$1" x="116.84" y="266.7" smashed="yes">
 <attribute name="NAME" x="110.744" y="264.541" size="1.778" layer="95"/>
 <attribute name="VALUE" x="110.744" y="262.001" size="1.778" layer="96"/>
 </instance>
-<instance part="R16" gate="G$1" x="114.3" y="248.92" smashed="yes" rot="R180">
+<instance part="R18" gate="G$1" x="114.3" y="248.92" smashed="yes" rot="R180">
 <attribute name="NAME" x="115.57" y="252.5014" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="110.49" y="245.618" size="1.778" layer="96"/>
 </instance>
-<instance part="GND8" gate="1" x="15.24" y="55.88" smashed="yes">
-<attribute name="VALUE" x="12.7" y="53.34" size="1.778" layer="96"/>
+<instance part="GND8" gate="1" x="-27.94" y="66.04" smashed="yes">
+<attribute name="VALUE" x="-30.48" y="63.5" size="1.778" layer="96"/>
 </instance>
-<instance part="U4" gate="A" x="302.26" y="109.22" rot="R180"/>
-<instance part="U4" gate="B" x="302.26" y="81.28" rot="R180"/>
-<instance part="U4" gate="C" x="302.26" y="50.8" rot="R180"/>
-<instance part="U4" gate="D" x="302.26" y="22.86" rot="R180"/>
-<instance part="U4" gate="P" x="302.26" y="2.54" rot="R90"/>
-<instance part="R10" gate="G$1" x="302.26" y="119.38" smashed="yes" rot="R180">
+<instance part="U5" gate="A" x="302.26" y="109.22" rot="R180"/>
+<instance part="U5" gate="B" x="302.26" y="81.28" rot="R180"/>
+<instance part="U5" gate="C" x="302.26" y="50.8" rot="R180"/>
+<instance part="U5" gate="D" x="302.26" y="22.86" rot="R180"/>
+<instance part="U5" gate="P" x="302.26" y="2.54" rot="R90"/>
+<instance part="R8" gate="G$1" x="302.26" y="119.38" smashed="yes" rot="R180">
 <attribute name="NAME" x="303.53" y="122.9614" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="298.45" y="116.078" size="1.778" layer="96"/>
 </instance>
-<instance part="R6" gate="G$1" x="322.58" y="111.76" smashed="yes" rot="R180">
+<instance part="R4" gate="G$1" x="322.58" y="111.76" smashed="yes" rot="R180">
 <attribute name="NAME" x="323.85" y="115.3414" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="318.77" y="108.458" size="1.778" layer="96"/>
 </instance>
-<instance part="R39" gate="G$1" x="416.56" y="86.36" smashed="yes" rot="MR90">
-<attribute name="NAME" x="417.83" y="89.9414" size="1.778" layer="95" rot="MR180"/>
-<attribute name="VALUE" x="417.83" y="87.122" size="1.778" layer="96" rot="MR180"/>
+<instance part="R45" gate="G$1" x="401.32" y="86.36" smashed="yes" rot="MR90">
+<attribute name="NAME" x="402.59" y="89.9414" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="402.59" y="87.122" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="R34" gate="G$1" x="416.56" y="76.2" smashed="yes" rot="MR90">
-<attribute name="NAME" x="420.37" y="79.7814" size="1.778" layer="95" rot="MR180"/>
-<attribute name="VALUE" x="417.83" y="76.962" size="1.778" layer="96" rot="MR180"/>
+<instance part="R40" gate="G$1" x="401.32" y="76.2" smashed="yes" rot="MR90">
+<attribute name="NAME" x="405.13" y="79.7814" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="402.59" y="76.962" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="U7" gate="G1" x="391.16" y="83.82" rot="MR0"/>
-<instance part="U7" gate="G2" x="391.16" y="60.96" rot="MR90"/>
-<instance part="C42" gate="G$1" x="398.78" y="50.8" smashed="yes" rot="MR0">
-<attribute name="NAME" x="394.716" y="48.641" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="397.256" y="43.561" size="1.778" layer="96" rot="MR0"/>
+<instance part="U8" gate="G1" x="375.92" y="83.82" rot="MR0"/>
+<instance part="U8" gate="G2" x="375.92" y="60.96" rot="MR90"/>
+<instance part="C42" gate="G$1" x="383.54" y="50.8" smashed="yes" rot="MR0">
+<attribute name="NAME" x="379.476" y="48.641" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="382.016" y="43.561" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="R22" gate="G$1" x="302.26" y="91.44" smashed="yes" rot="R180">
+<instance part="R35" gate="G$1" x="302.26" y="91.44" smashed="yes" rot="R180">
 <attribute name="NAME" x="303.53" y="95.0214" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="298.45" y="88.138" size="1.778" layer="96"/>
 </instance>
-<instance part="R25" gate="G$1" x="302.26" y="60.96" smashed="yes" rot="R180">
+<instance part="R36" gate="G$1" x="302.26" y="60.96" smashed="yes" rot="R180">
 <attribute name="NAME" x="303.53" y="64.5414" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="298.45" y="57.658" size="1.778" layer="96"/>
 </instance>
-<instance part="R7" gate="G$1" x="302.26" y="35.56" smashed="yes" rot="R180">
+<instance part="R5" gate="G$1" x="302.26" y="35.56" smashed="yes" rot="R180">
 <attribute name="NAME" x="303.53" y="39.1414" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="298.45" y="32.258" size="1.778" layer="96"/>
 </instance>
-<instance part="R11" gate="G$1" x="320.04" y="25.4" smashed="yes" rot="R180">
+<instance part="R9" gate="G$1" x="320.04" y="25.4" smashed="yes" rot="R180">
 <attribute name="NAME" x="321.31" y="28.9814" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="316.23" y="22.098" size="1.778" layer="96"/>
 </instance>
-<instance part="R21" gate="G$1" x="317.5" y="53.34" smashed="yes" rot="R180">
+<instance part="R25" gate="G$1" x="317.5" y="53.34" smashed="yes" rot="R180">
 <attribute name="NAME" x="318.77" y="56.9214" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="313.69" y="50.038" size="1.778" layer="96"/>
 </instance>
-<instance part="R17" gate="G$1" x="325.12" y="83.82" smashed="yes" rot="R180">
+<instance part="R24" gate="G$1" x="325.12" y="83.82" smashed="yes" rot="R180">
 <attribute name="NAME" x="326.39" y="87.4014" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="321.31" y="80.518" size="1.778" layer="96"/>
 </instance>
-<instance part="J9" gate="1" x="86.36" y="134.62" rot="R270"/>
-<instance part="J2" gate="1" x="220.98" y="294.64" rot="MR90"/>
-<instance part="U6" gate="C" x="246.38" y="109.22" rot="R180"/>
-<instance part="U6" gate="A" x="246.38" y="81.28" rot="R180"/>
-<instance part="U6" gate="B" x="246.38" y="50.8" rot="R180"/>
-<instance part="U6" gate="D" x="246.38" y="22.86" rot="R180"/>
-<instance part="U6" gate="P" x="246.38" y="2.54" rot="R90"/>
-<instance part="R26" gate="G$1" x="246.38" y="119.38" smashed="yes" rot="R180">
-<attribute name="NAME" x="247.65" y="122.9614" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="242.57" y="116.078" size="1.778" layer="96"/>
+<instance part="J10" gate="1" x="86.36" y="134.62" rot="R270"/>
+<instance part="J3" gate="1" x="220.98" y="294.64" rot="MR90"/>
+<instance part="U7" gate="C" x="223.52" y="109.22" rot="R180"/>
+<instance part="U7" gate="A" x="223.52" y="81.28" rot="R180"/>
+<instance part="U7" gate="B" x="223.52" y="50.8" rot="R180"/>
+<instance part="U7" gate="D" x="223.52" y="22.86" rot="R180"/>
+<instance part="U7" gate="P" x="203.2" y="2.54" rot="R90"/>
+<instance part="R38" gate="G$1" x="223.52" y="119.38" smashed="yes" rot="R180">
+<attribute name="NAME" x="224.79" y="122.9614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="219.71" y="116.078" size="1.778" layer="96"/>
 </instance>
-<instance part="R20" gate="G$1" x="266.7" y="111.76" smashed="yes" rot="R180">
-<attribute name="NAME" x="267.97" y="115.3414" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="262.89" y="108.458" size="1.778" layer="96"/>
+<instance part="R27" gate="G$1" x="243.84" y="111.76" smashed="yes" rot="R180">
+<attribute name="NAME" x="245.11" y="115.3414" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="240.03" y="108.458" size="1.778" layer="96"/>
 </instance>
-<instance part="R9" gate="G$1" x="246.38" y="91.44" smashed="yes" rot="R180">
-<attribute name="NAME" x="247.65" y="95.0214" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="242.57" y="88.138" size="1.778" layer="96"/>
+<instance part="R6" gate="G$1" x="223.52" y="91.44" smashed="yes" rot="R180">
+<attribute name="NAME" x="224.79" y="95.0214" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="219.71" y="88.138" size="1.778" layer="96"/>
 </instance>
-<instance part="R23" gate="G$1" x="246.38" y="60.96" smashed="yes" rot="R180">
-<attribute name="NAME" x="247.65" y="64.5414" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="242.57" y="57.658" size="1.778" layer="96"/>
+<instance part="R37" gate="G$1" x="223.52" y="60.96" smashed="yes" rot="R180">
+<attribute name="NAME" x="224.79" y="64.5414" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="219.71" y="57.658" size="1.778" layer="96"/>
 </instance>
-<instance part="R8" gate="G$1" x="246.38" y="35.56" smashed="yes" rot="R180">
-<attribute name="NAME" x="247.65" y="39.1414" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="242.57" y="32.258" size="1.778" layer="96"/>
+<instance part="R7" gate="G$1" x="223.52" y="35.56" smashed="yes" rot="R180">
+<attribute name="NAME" x="224.79" y="39.1414" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="219.71" y="32.258" size="1.778" layer="96"/>
 </instance>
-<instance part="R12" gate="G$1" x="264.16" y="25.4" smashed="yes" rot="R180">
-<attribute name="NAME" x="265.43" y="28.9814" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="260.35" y="22.098" size="1.778" layer="96"/>
+<instance part="R11" gate="G$1" x="241.3" y="25.4" smashed="yes" rot="R180">
+<attribute name="NAME" x="242.57" y="28.9814" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="237.49" y="22.098" size="1.778" layer="96"/>
 </instance>
-<instance part="R19" gate="G$1" x="261.62" y="53.34" smashed="yes" rot="R180">
-<attribute name="NAME" x="262.89" y="56.9214" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="257.81" y="50.038" size="1.778" layer="96"/>
+<instance part="R26" gate="G$1" x="238.76" y="53.34" smashed="yes" rot="R180">
+<attribute name="NAME" x="240.03" y="56.9214" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="234.95" y="50.038" size="1.778" layer="96"/>
 </instance>
-<instance part="R13" gate="G$1" x="264.16" y="83.82" smashed="yes" rot="R180">
-<attribute name="NAME" x="265.43" y="87.4014" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="260.35" y="80.518" size="1.778" layer="96"/>
+<instance part="R10" gate="G$1" x="241.3" y="83.82" smashed="yes" rot="R180">
+<attribute name="NAME" x="242.57" y="87.4014" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="237.49" y="80.518" size="1.778" layer="96"/>
 </instance>
 <instance part="C41" gate="G$1" x="320.04" y="-2.54" smashed="yes" rot="R270">
 <attribute name="NAME" x="317.881" y="-4.064" size="1.778" layer="95" rot="R270"/>
@@ -8949,42 +9082,42 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="289.941" y="-4.064" size="1.778" layer="95" rot="R270"/>
 <attribute name="VALUE" x="284.861" y="-4.064" size="1.778" layer="96" rot="R270"/>
 </instance>
-<instance part="C27" gate="G$1" x="264.16" y="-2.54" smashed="yes" rot="R270">
-<attribute name="NAME" x="262.001" y="-4.064" size="1.778" layer="95" rot="R270"/>
-<attribute name="VALUE" x="256.921" y="-4.064" size="1.778" layer="96" rot="R270"/>
+<instance part="C39" gate="G$1" x="220.98" y="-2.54" smashed="yes" rot="R270">
+<attribute name="NAME" x="218.821" y="-4.064" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="213.741" y="-4.064" size="1.778" layer="96" rot="R270"/>
 </instance>
-<instance part="C28" gate="G$1" x="236.22" y="-2.54" smashed="yes" rot="R270">
-<attribute name="NAME" x="234.061" y="-4.064" size="1.778" layer="95" rot="R270"/>
-<attribute name="VALUE" x="228.981" y="-4.064" size="1.778" layer="96" rot="R270"/>
+<instance part="C26" gate="G$1" x="193.04" y="-2.54" smashed="yes" rot="R270">
+<attribute name="NAME" x="190.881" y="-4.064" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="185.801" y="-4.064" size="1.778" layer="96" rot="R270"/>
 </instance>
 <instance part="R1" gate="G$1" x="401.32" y="231.14" smashed="yes" rot="R180">
 <attribute name="NAME" x="402.59" y="234.7214" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="397.51" y="227.838" size="1.778" layer="96"/>
 </instance>
-<instance part="R2" gate="G$1" x="401.32" y="238.76" smashed="yes" rot="R180">
-<attribute name="NAME" x="402.59" y="242.3414" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="397.51" y="235.458" size="1.778" layer="96"/>
+<instance part="R2" gate="G$1" x="393.7" y="152.4" smashed="yes" rot="R180">
+<attribute name="NAME" x="394.97" y="155.9814" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="394.97" y="149.098" size="1.778" layer="96"/>
 </instance>
-<instance part="GND9" gate="1" x="396.24" y="236.22" smashed="yes" rot="MR0">
-<attribute name="VALUE" x="398.78" y="233.68" size="1.778" layer="96" rot="MR0"/>
+<instance part="GND9" gate="1" x="388.62" y="149.86" smashed="yes" rot="MR0">
+<attribute name="VALUE" x="391.16" y="147.32" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C31" gate="G$1" x="370.84" y="106.68" smashed="yes">
-<attribute name="NAME" x="372.364" y="104.521" size="1.778" layer="95"/>
-<attribute name="VALUE" x="372.364" y="99.441" size="1.778" layer="96"/>
+<instance part="C30" gate="G$1" x="355.6" y="106.68" smashed="yes">
+<attribute name="NAME" x="357.124" y="104.521" size="1.778" layer="95"/>
+<attribute name="VALUE" x="357.124" y="99.441" size="1.778" layer="96"/>
 </instance>
 <instance part="C25" gate="G$1" x="327.66" y="238.76" smashed="yes">
 <attribute name="NAME" x="329.184" y="236.601" size="1.778" layer="95"/>
 <attribute name="VALUE" x="329.184" y="231.521" size="1.778" layer="96"/>
 </instance>
-<instance part="C26" gate="G$1" x="317.5" y="198.12" smashed="yes">
+<instance part="C27" gate="G$1" x="317.5" y="198.12" smashed="yes">
 <attribute name="NAME" x="319.024" y="195.961" size="1.778" layer="95"/>
 <attribute name="VALUE" x="319.024" y="190.881" size="1.778" layer="96"/>
 </instance>
-<instance part="C17" gate="G$1" x="48.26" y="177.8" smashed="yes">
+<instance part="C15" gate="G$1" x="48.26" y="177.8" smashed="yes">
 <attribute name="NAME" x="42.164" y="175.641" size="1.778" layer="95"/>
 <attribute name="VALUE" x="42.164" y="173.101" size="1.778" layer="96"/>
 </instance>
-<instance part="C18" gate="G$1" x="38.1" y="177.8" smashed="yes">
+<instance part="C22" gate="G$1" x="38.1" y="177.8" smashed="yes">
 <attribute name="NAME" x="32.004" y="175.641" size="1.778" layer="95"/>
 <attribute name="VALUE" x="32.004" y="173.101" size="1.778" layer="96"/>
 </instance>
@@ -8992,164 +9125,249 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <attribute name="NAME" x="19.304" y="175.641" size="1.778" layer="95"/>
 <attribute name="VALUE" x="19.304" y="173.101" size="1.778" layer="96"/>
 </instance>
-<instance part="C22" gate="G$1" x="15.24" y="177.8" smashed="yes">
+<instance part="C17" gate="G$1" x="15.24" y="177.8" smashed="yes">
 <attribute name="NAME" x="9.144" y="175.641" size="1.778" layer="95"/>
 <attribute name="VALUE" x="9.144" y="173.101" size="1.778" layer="96"/>
 </instance>
-<instance part="C21" gate="G$1" x="48.26" y="266.7" smashed="yes">
+<instance part="C20" gate="G$1" x="48.26" y="266.7" smashed="yes">
 <attribute name="NAME" x="42.164" y="264.541" size="1.778" layer="95"/>
 <attribute name="VALUE" x="42.164" y="262.001" size="1.778" layer="96"/>
 </instance>
-<instance part="C20" gate="G$1" x="38.1" y="266.7" smashed="yes">
+<instance part="C19" gate="G$1" x="38.1" y="266.7" smashed="yes">
 <attribute name="NAME" x="32.004" y="264.541" size="1.778" layer="95"/>
 <attribute name="VALUE" x="32.004" y="262.001" size="1.778" layer="96"/>
 </instance>
-<instance part="C23" gate="G$1" x="25.4" y="266.7" smashed="yes">
+<instance part="C21" gate="G$1" x="25.4" y="266.7" smashed="yes">
 <attribute name="NAME" x="19.304" y="264.541" size="1.778" layer="95"/>
 <attribute name="VALUE" x="19.304" y="262.001" size="1.778" layer="96"/>
 </instance>
-<instance part="C19" gate="G$1" x="15.24" y="266.7" smashed="yes">
+<instance part="C18" gate="G$1" x="15.24" y="266.7" smashed="yes">
 <attribute name="NAME" x="9.144" y="264.541" size="1.778" layer="95"/>
 <attribute name="VALUE" x="9.144" y="262.001" size="1.778" layer="96"/>
 </instance>
-<instance part="R5" gate="G$1" x="401.32" y="246.38" smashed="yes" rot="R180">
-<attribute name="NAME" x="402.59" y="249.9614" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="397.51" y="243.078" size="1.778" layer="96"/>
+<instance part="R3" gate="G$1" x="393.7" y="160.02" smashed="yes" rot="R180">
+<attribute name="NAME" x="394.97" y="163.6014" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="394.97" y="156.718" size="1.778" layer="96"/>
 </instance>
-<instance part="J1" gate="G$1" x="73.66" y="147.32" rot="R180"/>
-<instance part="GND" gate="G$1" x="30.48" y="30.48"/>
-<instance part="J11" gate="J$1" x="193.04" y="53.34" rot="R180"/>
-<instance part="U8" gate="G$1" x="309.88" y="167.64"/>
-<instance part="C60" gate="G$1" x="294.64" y="172.72"/>
-<instance part="C59" gate="G$1" x="381" y="50.8" smashed="yes" rot="MR0">
-<attribute name="NAME" x="376.936" y="48.641" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="379.476" y="43.561" size="1.778" layer="96" rot="MR0"/>
+<instance part="J2" gate="G$1" x="73.66" y="147.32" rot="R180"/>
+<instance part="GND" gate="G$1" x="7.62" y="40.64"/>
+<instance part="J1" gate="J$1" x="165.1" y="63.5" rot="R180"/>
+<instance part="U3" gate="G$1" x="309.88" y="167.64"/>
+<instance part="C23" gate="G$1" x="294.64" y="172.72"/>
+<instance part="C43" gate="G$1" x="365.76" y="50.8" smashed="yes" rot="MR0">
+<attribute name="NAME" x="361.696" y="48.641" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="364.236" y="43.561" size="1.778" layer="96" rot="MR0"/>
 </instance>
 <instance part="EARTH-GND" gate="J1" x="55.88" y="149.86"/>
 <instance part="GND3" gate="1" x="68.58" y="152.4" smashed="yes" rot="R90">
 <attribute name="VALUE" x="71.12" y="149.86" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="U1" gate="A" x="121.92" y="76.2"/>
-<instance part="U2" gate="G$1" x="116.84" y="40.64"/>
-<instance part="R3" gate="G$1" x="314.96" y="106.68" smashed="yes" rot="R180">
+<instance part="U1" gate="A" x="99.06" y="86.36"/>
+<instance part="U2" gate="G$1" x="93.98" y="50.8"/>
+<instance part="R12" gate="G$1" x="314.96" y="106.68" smashed="yes" rot="R180">
 <attribute name="NAME" x="316.23" y="110.2614" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="311.15" y="103.378" size="1.778" layer="96"/>
 </instance>
-<instance part="R4" gate="G$1" x="416.56" y="99.06" smashed="yes" rot="MR90">
-<attribute name="NAME" x="420.37" y="100.1014" size="1.778" layer="95" rot="MR180"/>
-<attribute name="VALUE" x="417.83" y="97.282" size="1.778" layer="96" rot="MR180"/>
+<instance part="R46" gate="G$1" x="401.32" y="99.06" smashed="yes" rot="MR90">
+<attribute name="NAME" x="405.13" y="100.1014" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="402.59" y="97.282" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="R56" gate="G$1" x="259.08" y="106.68" smashed="yes" rot="R180">
-<attribute name="NAME" x="260.35" y="110.2614" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="255.27" y="103.378" size="1.778" layer="96"/>
+<instance part="R22" gate="G$1" x="236.22" y="106.68" smashed="yes" rot="R180">
+<attribute name="NAME" x="237.49" y="110.2614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="232.41" y="103.378" size="1.778" layer="96"/>
 </instance>
-<instance part="R57" gate="G$1" x="314.96" y="78.74" smashed="yes" rot="R180">
+<instance part="R19" gate="G$1" x="314.96" y="78.74" smashed="yes" rot="R180">
 <attribute name="NAME" x="316.23" y="82.3214" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="311.15" y="75.438" size="1.778" layer="96"/>
 </instance>
-<instance part="R58" gate="G$1" x="314.96" y="48.26" smashed="yes" rot="R180">
+<instance part="R20" gate="G$1" x="314.96" y="48.26" smashed="yes" rot="R180">
 <attribute name="NAME" x="316.23" y="51.8414" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="311.15" y="44.958" size="1.778" layer="96"/>
 </instance>
-<instance part="R59" gate="G$1" x="317.5" y="20.32" smashed="yes" rot="R180">
+<instance part="R13" gate="G$1" x="317.5" y="20.32" smashed="yes" rot="R180">
 <attribute name="NAME" x="318.77" y="23.9014" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="313.69" y="17.018" size="1.778" layer="96"/>
 </instance>
+<instance part="R67" gate="G$1" x="279.4" y="109.22" smashed="yes" rot="R180">
+<attribute name="NAME" x="280.67" y="112.8014" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="275.59" y="105.918" size="1.778" layer="96"/>
+</instance>
+<instance part="C56" gate="G$1" x="269.24" y="106.68" smashed="yes" rot="MR0">
+<attribute name="NAME" x="265.176" y="104.521" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="267.716" y="99.441" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="R68" gate="G$1" x="279.4" y="81.28" smashed="yes" rot="R180">
+<attribute name="NAME" x="280.67" y="84.8614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="275.59" y="77.978" size="1.778" layer="96"/>
+</instance>
+<instance part="C57" gate="G$1" x="269.24" y="78.74" smashed="yes" rot="MR0">
+<attribute name="NAME" x="265.176" y="76.581" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="267.716" y="71.501" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="R69" gate="G$1" x="276.86" y="50.8" smashed="yes" rot="R180">
+<attribute name="NAME" x="278.13" y="54.3814" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="273.05" y="47.498" size="1.778" layer="96"/>
+</instance>
+<instance part="C58" gate="G$1" x="266.7" y="48.26" smashed="yes" rot="MR0">
+<attribute name="NAME" x="262.636" y="46.101" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="265.176" y="41.021" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="R70" gate="G$1" x="276.86" y="22.86" smashed="yes" rot="R180">
+<attribute name="NAME" x="278.13" y="26.4414" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="273.05" y="19.558" size="1.778" layer="96"/>
+</instance>
+<instance part="C59" gate="G$1" x="266.7" y="20.32" smashed="yes" rot="MR0">
+<attribute name="NAME" x="262.636" y="18.161" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="265.176" y="13.081" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="R47" gate="G$1" x="195.58" y="109.22" smashed="yes" rot="R180">
+<attribute name="NAME" x="196.85" y="112.8014" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="191.77" y="105.918" size="1.778" layer="96"/>
+</instance>
+<instance part="C52" gate="G$1" x="185.42" y="106.68" smashed="yes" rot="MR0">
+<attribute name="NAME" x="181.356" y="104.521" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="183.896" y="99.441" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="R48" gate="G$1" x="193.04" y="81.28" smashed="yes" rot="R180">
+<attribute name="NAME" x="194.31" y="84.8614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="189.23" y="77.978" size="1.778" layer="96"/>
+</instance>
+<instance part="C53" gate="G$1" x="182.88" y="78.74" smashed="yes" rot="MR0">
+<attribute name="NAME" x="178.816" y="76.581" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="181.356" y="71.501" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="R66" gate="G$1" x="193.04" y="50.8" smashed="yes" rot="R180">
+<attribute name="NAME" x="194.31" y="54.3814" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="189.23" y="47.498" size="1.778" layer="96"/>
+</instance>
+<instance part="C55" gate="G$1" x="182.88" y="48.26" smashed="yes" rot="MR0">
+<attribute name="NAME" x="178.816" y="46.101" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="181.356" y="41.021" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="R65" gate="G$1" x="190.5" y="22.86" smashed="yes" rot="R180">
+<attribute name="NAME" x="191.77" y="26.4414" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="186.69" y="19.558" size="1.778" layer="96"/>
+</instance>
+<instance part="C54" gate="G$1" x="180.34" y="20.32" smashed="yes" rot="MR0">
+<attribute name="NAME" x="176.276" y="18.161" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="178.816" y="13.081" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="PS1" gate="G$1" x="10.16" y="71.12"/>
+<instance part="L2" gate="G$1" x="-15.24" y="78.74" smashed="yes">
+<attribute name="NAME" x="-17.78" y="81.28" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-20.32" y="76.2" size="1.778" layer="96"/>
+</instance>
+<instance part="R14" gate="G$1" x="236.22" y="78.74" smashed="yes" rot="R180">
+<attribute name="NAME" x="237.49" y="77.2414" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="232.41" y="72.898" size="1.778" layer="96"/>
+</instance>
+<instance part="R21" gate="G$1" x="236.22" y="48.26" smashed="yes" rot="R180">
+<attribute name="NAME" x="237.49" y="46.7614" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="232.41" y="42.418" size="1.778" layer="96"/>
+</instance>
+<instance part="R15" gate="G$1" x="236.22" y="20.32" smashed="yes" rot="R180">
+<attribute name="NAME" x="237.49" y="18.8214" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="232.41" y="14.478" size="1.778" layer="96"/>
+</instance>
+<instance part="R71" gate="G$1" x="121.92" y="96.52" smashed="yes" rot="R180">
+<attribute name="NAME" x="123.19" y="100.1014" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="118.11" y="93.218" size="1.778" layer="96"/>
+</instance>
+<instance part="FRAME1" gate="G$1" x="-66.04" y="-55.88"/>
+<instance part="FRAME1" gate="G$2" x="386.08" y="-55.88"/>
 </instances>
 <busses>
 </busses>
 <nets>
 <net name="AGND" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AGND_1"/>
-<pinref part="U3" gate="G$1" pin="AGND_2"/>
+<pinref part="U4" gate="G$1" pin="AGND_1"/>
+<pinref part="U4" gate="G$1" pin="AGND_2"/>
 <wire x1="266.7" y1="190.5" x2="266.7" y2="187.96" width="0.1524" layer="91"/>
 <wire x1="266.7" y1="190.5" x2="259.08" y2="190.5" width="0.1524" layer="91"/>
 <junction x="266.7" y="190.5"/>
 <label x="259.08" y="190.5" size="1.778" layer="95"/>
 </segment>
 <segment>
-<wire x1="144.78" y1="60.96" x2="152.4" y2="60.96" width="0.1524" layer="91"/>
-<pinref part="C14" gate="G$1" pin="2"/>
-<wire x1="152.4" y1="60.96" x2="167.64" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="167.64" y1="60.96" x2="167.64" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="167.64" y1="60.96" x2="177.8" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="177.8" y1="60.96" x2="177.8" y2="76.2" width="0.1524" layer="91"/>
-<junction x="167.64" y="60.96"/>
-<pinref part="C12" gate="G$1" pin="2"/>
-<wire x1="152.4" y1="78.74" x2="152.4" y2="60.96" width="0.1524" layer="91"/>
-<junction x="152.4" y="60.96"/>
-<label x="170.18" y="60.96" size="1.778" layer="95"/>
-<pinref part="D2" gate="G$1" pin="A"/>
-<pinref part="J11" gate="J$1" pin="2"/>
-<wire x1="185.42" y1="53.34" x2="177.8" y2="53.34" width="0.1524" layer="91"/>
-<wire x1="177.8" y1="53.34" x2="177.8" y2="60.96" width="0.1524" layer="91"/>
-<junction x="177.8" y="60.96"/>
-<pinref part="U1" gate="A" pin="GND"/>
-<wire x1="139.7" y1="66.04" x2="139.7" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="139.7" y1="60.96" x2="144.78" y2="60.96" width="0.1524" layer="91"/>
-</segment>
-<segment>
-<wire x1="144.78" y1="17.78" x2="157.48" y2="17.78" width="0.1524" layer="91"/>
-<wire x1="142.24" y1="17.78" x2="144.78" y2="17.78" width="0.1524" layer="91"/>
-<label x="149.86" y="17.78" size="1.778" layer="95"/>
-<pinref part="C15" gate="G$1" pin="2"/>
-<wire x1="157.48" y1="17.78" x2="167.64" y2="17.78" width="0.1524" layer="91"/>
-<wire x1="167.64" y1="17.78" x2="167.64" y2="33.02" width="0.1524" layer="91"/>
-<pinref part="D1" gate="G$1" pin="C"/>
-<wire x1="167.64" y1="17.78" x2="177.8" y2="17.78" width="0.1524" layer="91"/>
-<wire x1="177.8" y1="17.78" x2="177.8" y2="35.56" width="0.1524" layer="91"/>
-<junction x="167.64" y="17.78"/>
 <pinref part="C13" gate="G$1" pin="2"/>
-<wire x1="144.78" y1="35.56" x2="144.78" y2="33.02" width="0.1524" layer="91"/>
-<wire x1="144.78" y1="33.02" x2="144.78" y2="17.78" width="0.1524" layer="91"/>
-<junction x="144.78" y="17.78"/>
+<wire x1="129.54" y1="83.82" x2="139.7" y2="83.82" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="83.82" x2="139.7" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="83.82" x2="149.86" y2="83.82" width="0.1524" layer="91"/>
+<wire x1="149.86" y1="83.82" x2="149.86" y2="86.36" width="0.1524" layer="91"/>
+<junction x="139.7" y="83.82"/>
+<pinref part="C11" gate="G$1" pin="2"/>
+<wire x1="129.54" y1="88.9" x2="129.54" y2="83.82" width="0.1524" layer="91"/>
+<label x="142.24" y="71.12" size="1.778" layer="95"/>
+<pinref part="D1" gate="G$1" pin="A"/>
+<pinref part="J1" gate="J$1" pin="2"/>
+<wire x1="157.48" y1="63.5" x2="149.86" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="149.86" y1="63.5" x2="149.86" y2="83.82" width="0.1524" layer="91"/>
+<junction x="149.86" y="83.82"/>
+<pinref part="U1" gate="A" pin="GND"/>
+<wire x1="116.84" y1="83.82" x2="129.54" y2="83.82" width="0.1524" layer="91"/>
+<junction x="129.54" y="83.82"/>
 </segment>
 <segment>
-<label x="81.28" y="63.5" size="1.778" layer="95"/>
-<wire x1="48.26" y1="63.5" x2="55.88" y2="63.5" width="0.1524" layer="91"/>
-<pinref part="PS1" gate="G$1" pin="0V"/>
+<wire x1="121.92" y1="27.94" x2="134.62" y2="27.94" width="0.1524" layer="91"/>
+<wire x1="119.38" y1="27.94" x2="121.92" y2="27.94" width="0.1524" layer="91"/>
+<label x="127" y="27.94" size="1.778" layer="95"/>
+<pinref part="C14" gate="G$1" pin="2"/>
+<wire x1="134.62" y1="27.94" x2="139.7" y2="27.94" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="27.94" x2="139.7" y2="43.18" width="0.1524" layer="91"/>
+<pinref part="D2" gate="G$1" pin="C"/>
+<wire x1="139.7" y1="27.94" x2="149.86" y2="27.94" width="0.1524" layer="91"/>
+<wire x1="149.86" y1="27.94" x2="149.86" y2="45.72" width="0.1524" layer="91"/>
+<junction x="139.7" y="27.94"/>
+<pinref part="C12" gate="G$1" pin="2"/>
+<wire x1="121.92" y1="45.72" x2="121.92" y2="43.18" width="0.1524" layer="91"/>
+<wire x1="121.92" y1="43.18" x2="121.92" y2="27.94" width="0.1524" layer="91"/>
+<junction x="121.92" y="27.94"/>
+</segment>
+<segment>
+<label x="58.42" y="73.66" size="1.778" layer="95"/>
+<wire x1="25.4" y1="73.66" x2="33.02" y2="73.66" width="0.1524" layer="91"/>
 <pinref part="C4" gate="G$1" pin="2"/>
-<wire x1="55.88" y1="63.5" x2="66.04" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="66.04" y1="66.04" x2="66.04" y2="63.5" width="0.1524" layer="91"/>
-<junction x="66.04" y="63.5"/>
+<wire x1="33.02" y1="73.66" x2="43.18" y2="73.66" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="76.2" x2="43.18" y2="73.66" width="0.1524" layer="91"/>
+<junction x="43.18" y="73.66"/>
 <pinref part="C3" gate="G$1" pin="2"/>
-<wire x1="55.88" y1="66.04" x2="55.88" y2="63.5" width="0.1524" layer="91"/>
-<junction x="55.88" y="63.5"/>
+<wire x1="33.02" y1="76.2" x2="33.02" y2="73.66" width="0.1524" layer="91"/>
+<junction x="33.02" y="73.66"/>
 <pinref part="C7" gate="G$1" pin="1"/>
-<wire x1="55.88" y1="63.5" x2="55.88" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="33.02" y1="73.66" x2="33.02" y2="68.58" width="0.1524" layer="91"/>
 <pinref part="C9" gate="G$1" pin="1"/>
-<wire x1="66.04" y1="63.5" x2="66.04" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="73.66" x2="43.18" y2="68.58" width="0.1524" layer="91"/>
 <pinref part="C2" gate="G$1" pin="2"/>
 <pinref part="C1" gate="G$1" pin="2"/>
-<wire x1="86.36" y1="63.5" x2="66.04" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="93.98" y1="66.04" x2="86.36" y2="66.04" width="0.1524" layer="91"/>
-<wire x1="86.36" y1="66.04" x2="86.36" y2="63.5" width="0.1524" layer="91"/>
-<junction x="86.36" y="66.04"/>
+<wire x1="63.5" y1="73.66" x2="43.18" y2="73.66" width="0.1524" layer="91"/>
+<wire x1="71.12" y1="76.2" x2="63.5" y2="76.2" width="0.1524" layer="91"/>
+<wire x1="63.5" y1="76.2" x2="63.5" y2="73.66" width="0.1524" layer="91"/>
+<junction x="63.5" y="76.2"/>
+<pinref part="PS1" gate="G$1" pin="COM"/>
 </segment>
 <segment>
 <wire x1="320.04" y1="129.54" x2="317.5" y2="129.54" width="0.1524" layer="91"/>
 <label x="299.72" y="129.54" size="1.778" layer="95"/>
-<pinref part="C56" gate="G$1" pin="2"/>
+<pinref part="C66" gate="G$1" pin="2"/>
 <wire x1="317.5" y1="129.54" x2="309.88" y2="129.54" width="0.1524" layer="91"/>
 <wire x1="309.88" y1="129.54" x2="302.26" y2="129.54" width="0.1524" layer="91"/>
 <wire x1="302.26" y1="129.54" x2="292.1" y2="129.54" width="0.1524" layer="91"/>
-<pinref part="C32" gate="G$1" pin="2"/>
+<pinref part="C31" gate="G$1" pin="2"/>
 <wire x1="284.48" y1="129.54" x2="292.1" y2="129.54" width="0.1524" layer="91"/>
 <junction x="292.1" y="129.54"/>
-<pinref part="C55" gate="G$1" pin="2"/>
+<pinref part="C62" gate="G$1" pin="2"/>
 <junction x="302.26" y="129.54"/>
-<pinref part="C58" gate="G$1" pin="2"/>
+<pinref part="C64" gate="G$1" pin="2"/>
 <junction x="309.88" y="129.54"/>
-<pinref part="C57" gate="G$1" pin="2"/>
+<pinref part="C67" gate="G$1" pin="2"/>
 <junction x="317.5" y="129.54"/>
-<pinref part="C51" gate="G$1" pin="2"/>
-<pinref part="C54" gate="G$1" pin="2"/>
+<pinref part="C65" gate="G$1" pin="2"/>
+<pinref part="C63" gate="G$1" pin="2"/>
 <wire x1="251.46" y1="129.54" x2="261.62" y2="129.54" width="0.1524" layer="91"/>
-<pinref part="C53" gate="G$1" pin="2"/>
+<pinref part="C61" gate="G$1" pin="2"/>
 <wire x1="261.62" y1="129.54" x2="269.24" y2="129.54" width="0.1524" layer="91"/>
 <junction x="261.62" y="129.54"/>
-<pinref part="C52" gate="G$1" pin="2"/>
+<pinref part="C60" gate="G$1" pin="2"/>
 <wire x1="269.24" y1="129.54" x2="276.86" y2="129.54" width="0.1524" layer="91"/>
 <junction x="269.24" y="129.54"/>
 <wire x1="276.86" y1="129.54" x2="284.48" y2="129.54" width="0.1524" layer="91"/>
@@ -9157,57 +9375,57 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <junction x="284.48" y="129.54"/>
 </segment>
 <segment>
-<wire x1="381" y1="134.62" x2="368.3" y2="134.62" width="0.1524" layer="91"/>
-<label x="368.3" y="134.62" size="1.778" layer="95"/>
-<pinref part="U5" gate="A" pin="GND"/>
+<wire x1="365.76" y1="134.62" x2="353.06" y2="134.62" width="0.1524" layer="91"/>
+<label x="353.06" y="134.62" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="GND"/>
 </segment>
 <segment>
-<pinref part="C30" gate="G$1" pin="2"/>
-<wire x1="441.96" y1="124.46" x2="444.5" y2="124.46" width="0.1524" layer="91"/>
-<label x="441.96" y="124.46" size="1.778" layer="95"/>
+<pinref part="C29" gate="G$1" pin="2"/>
+<wire x1="426.72" y1="124.46" x2="429.26" y2="124.46" width="0.1524" layer="91"/>
+<label x="426.72" y="124.46" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="R34" gate="G$1" pin="1"/>
-<wire x1="416.56" y1="71.12" x2="424.18" y2="71.12" width="0.1524" layer="91"/>
-<label x="424.18" y="71.12" size="1.778" layer="95" rot="MR0"/>
+<pinref part="R40" gate="G$1" pin="1"/>
+<wire x1="401.32" y1="71.12" x2="408.94" y2="71.12" width="0.1524" layer="91"/>
+<label x="408.94" y="71.12" size="1.778" layer="95" rot="MR0"/>
 </segment>
 <segment>
-<pinref part="J2" gate="1" pin="8"/>
+<pinref part="J3" gate="1" pin="8"/>
 <wire x1="215.9" y1="284.48" x2="215.9" y2="279.4" width="0.1524" layer="91"/>
 <label x="215.9" y="284.48" size="1.778" layer="95" rot="MR270"/>
 </segment>
 <segment>
-<pinref part="J9" gate="1" pin="8"/>
+<pinref part="J10" gate="1" pin="8"/>
 <wire x1="81.28" y1="144.78" x2="81.28" y2="152.4" width="0.1524" layer="91"/>
 <label x="81.28" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J3" gate="1" pin="8"/>
+<pinref part="J4" gate="1" pin="8"/>
 <wire x1="175.26" y1="284.48" x2="175.26" y2="279.4" width="0.1524" layer="91"/>
 <label x="175.26" y="279.4" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J4" gate="1" pin="8"/>
+<pinref part="J5" gate="1" pin="8"/>
 <wire x1="129.54" y1="274.32" x2="129.54" y2="284.48" width="0.1524" layer="91"/>
 <label x="129.54" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J5" gate="1" pin="8"/>
+<pinref part="J6" gate="1" pin="8"/>
 <wire x1="83.82" y1="284.48" x2="83.82" y2="276.86" width="0.1524" layer="91"/>
 <label x="83.82" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J8" gate="1" pin="8"/>
+<pinref part="J9" gate="1" pin="8"/>
 <wire x1="127" y1="144.78" x2="127" y2="149.86" width="0.1524" layer="91"/>
 <label x="127" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J7" gate="1" pin="8"/>
+<pinref part="J8" gate="1" pin="8"/>
 <wire x1="170.18" y1="144.78" x2="170.18" y2="152.4" width="0.1524" layer="91"/>
 <label x="170.18" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J6" gate="1" pin="8"/>
+<pinref part="J7" gate="1" pin="8"/>
 <wire x1="215.9" y1="144.78" x2="215.9" y2="152.4" width="0.1524" layer="91"/>
 <label x="215.9" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -9218,62 +9436,62 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="299.72" y="-2.54" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C27" gate="G$1" pin="2"/>
-<pinref part="C28" gate="G$1" pin="1"/>
-<wire x1="256.54" y1="-2.54" x2="236.22" y2="-2.54" width="0.1524" layer="91"/>
-<label x="243.84" y="-2.54" size="1.778" layer="95"/>
+<pinref part="C39" gate="G$1" pin="2"/>
+<pinref part="C26" gate="G$1" pin="1"/>
+<wire x1="213.36" y1="-2.54" x2="193.04" y2="-2.54" width="0.1524" layer="91"/>
+<label x="200.66" y="-2.54" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C26" gate="G$1" pin="2"/>
+<pinref part="C27" gate="G$1" pin="2"/>
 <wire x1="317.5" y1="190.5" x2="307.34" y2="190.5" width="0.1524" layer="91"/>
 <label x="309.88" y="190.5" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C31" gate="G$1" pin="2"/>
-<wire x1="370.84" y1="99.06" x2="363.22" y2="99.06" width="0.1524" layer="91"/>
-<label x="363.22" y="99.06" size="1.778" layer="95"/>
+<pinref part="C30" gate="G$1" pin="2"/>
+<wire x1="355.6" y1="99.06" x2="347.98" y2="99.06" width="0.1524" layer="91"/>
+<label x="347.98" y="99.06" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="R5" gate="G$1" pin="1"/>
-<wire x1="406.4" y1="246.38" x2="414.02" y2="246.38" width="0.1524" layer="91"/>
-<label x="408.94" y="246.38" size="1.778" layer="95"/>
+<pinref part="R3" gate="G$1" pin="1"/>
+<wire x1="398.78" y1="160.02" x2="406.4" y2="160.02" width="0.1524" layer="91"/>
+<label x="401.32" y="160.02" size="1.778" layer="95"/>
 </segment>
 <segment>
 <pinref part="GND" gate="G$1" pin="4"/>
-<wire x1="35.56" y1="35.56" x2="38.1" y2="35.56" width="0.1524" layer="91"/>
+<wire x1="12.7" y1="45.72" x2="15.24" y2="45.72" width="0.1524" layer="91"/>
 <pinref part="GND" gate="G$1" pin="3"/>
-<wire x1="38.1" y1="35.56" x2="45.72" y2="35.56" width="0.1524" layer="91"/>
-<wire x1="35.56" y1="33.02" x2="38.1" y2="33.02" width="0.1524" layer="91"/>
-<wire x1="38.1" y1="33.02" x2="38.1" y2="35.56" width="0.1524" layer="91"/>
-<junction x="38.1" y="35.56"/>
+<wire x1="15.24" y1="45.72" x2="22.86" y2="45.72" width="0.1524" layer="91"/>
+<wire x1="12.7" y1="43.18" x2="15.24" y2="43.18" width="0.1524" layer="91"/>
+<wire x1="15.24" y1="43.18" x2="15.24" y2="45.72" width="0.1524" layer="91"/>
+<junction x="15.24" y="45.72"/>
 <pinref part="GND" gate="G$1" pin="2"/>
-<wire x1="35.56" y1="30.48" x2="38.1" y2="30.48" width="0.1524" layer="91"/>
-<wire x1="38.1" y1="30.48" x2="38.1" y2="33.02" width="0.1524" layer="91"/>
-<junction x="38.1" y="33.02"/>
+<wire x1="12.7" y1="40.64" x2="15.24" y2="40.64" width="0.1524" layer="91"/>
+<wire x1="15.24" y1="40.64" x2="15.24" y2="43.18" width="0.1524" layer="91"/>
+<junction x="15.24" y="43.18"/>
 <pinref part="GND" gate="G$1" pin="1"/>
-<wire x1="35.56" y1="27.94" x2="38.1" y2="27.94" width="0.1524" layer="91"/>
-<wire x1="38.1" y1="27.94" x2="38.1" y2="30.48" width="0.1524" layer="91"/>
-<junction x="38.1" y="30.48"/>
-<label x="40.64" y="35.56" size="1.778" layer="95"/>
+<wire x1="12.7" y1="38.1" x2="15.24" y2="38.1" width="0.1524" layer="91"/>
+<wire x1="15.24" y1="38.1" x2="15.24" y2="40.64" width="0.1524" layer="91"/>
+<junction x="15.24" y="40.64"/>
+<label x="17.78" y="45.72" size="1.778" layer="95"/>
 </segment>
 <segment>
 <pinref part="C8" gate="G$1" pin="2"/>
-<wire x1="93.98" y1="40.64" x2="93.98" y2="35.56" width="0.1524" layer="91"/>
+<wire x1="71.12" y1="50.8" x2="71.12" y2="45.72" width="0.1524" layer="91"/>
 <pinref part="C6" gate="G$1" pin="2"/>
-<wire x1="93.98" y1="35.56" x2="86.36" y2="35.56" width="0.1524" layer="91"/>
-<wire x1="86.36" y1="35.56" x2="86.36" y2="38.1" width="0.1524" layer="91"/>
-<label x="76.2" y="35.56" size="1.778" layer="95"/>
-<wire x1="86.36" y1="35.56" x2="76.2" y2="35.56" width="0.1524" layer="91"/>
-<junction x="86.36" y="35.56"/>
-<junction x="93.98" y="35.56"/>
+<wire x1="71.12" y1="45.72" x2="63.5" y2="45.72" width="0.1524" layer="91"/>
+<wire x1="63.5" y1="45.72" x2="63.5" y2="48.26" width="0.1524" layer="91"/>
+<label x="53.34" y="45.72" size="1.778" layer="95"/>
+<wire x1="63.5" y1="45.72" x2="53.34" y2="45.72" width="0.1524" layer="91"/>
+<junction x="63.5" y="45.72"/>
+<junction x="71.12" y="45.72"/>
 <pinref part="U2" gate="G$1" pin="GND"/>
-<wire x1="104.14" y1="43.18" x2="99.06" y2="43.18" width="0.1524" layer="91"/>
-<wire x1="99.06" y1="43.18" x2="99.06" y2="35.56" width="0.1524" layer="91"/>
-<wire x1="99.06" y1="35.56" x2="93.98" y2="35.56" width="0.1524" layer="91"/>
+<wire x1="81.28" y1="53.34" x2="76.2" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="53.34" x2="76.2" y2="45.72" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="45.72" x2="71.12" y2="45.72" width="0.1524" layer="91"/>
 </segment>
 <segment>
-<pinref part="U8" gate="G$1" pin="GND"/>
-<pinref part="C60" gate="G$1" pin="2"/>
+<pinref part="U3" gate="G$1" pin="GND"/>
+<pinref part="C23" gate="G$1" pin="2"/>
 <wire x1="299.72" y1="162.56" x2="294.64" y2="162.56" width="0.1524" layer="91"/>
 <wire x1="294.64" y1="162.56" x2="294.64" y2="165.1" width="0.1524" layer="91"/>
 <wire x1="294.64" y1="162.56" x2="294.64" y2="157.48" width="0.1524" layer="91"/>
@@ -9282,114 +9500,162 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="284.48" y="157.48" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C59" gate="G$1" pin="2"/>
+<pinref part="C43" gate="G$1" pin="2"/>
 <pinref part="C42" gate="G$1" pin="2"/>
-<wire x1="381" y1="43.18" x2="398.78" y2="43.18" width="0.1524" layer="91"/>
-<label x="386.08" y="43.18" size="1.778" layer="95"/>
+<wire x1="365.76" y1="43.18" x2="383.54" y2="43.18" width="0.1524" layer="91"/>
+<label x="370.84" y="43.18" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C11" gate="G$1" pin="2"/>
-<wire x1="88.9" y1="81.28" x2="78.74" y2="81.28" width="0.1524" layer="91"/>
-<label x="81.28" y="81.28" size="1.778" layer="95"/>
+<pinref part="C10" gate="G$1" pin="2"/>
+<wire x1="66.04" y1="91.44" x2="55.88" y2="91.44" width="0.1524" layer="91"/>
+<label x="58.42" y="91.44" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C56" gate="G$1" pin="2"/>
+<wire x1="269.24" y1="99.06" x2="269.24" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="269.24" y1="96.52" x2="276.86" y2="96.52" width="0.1524" layer="91"/>
+<label x="271.78" y="96.52" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C57" gate="G$1" pin="2"/>
+<wire x1="269.24" y1="71.12" x2="269.24" y2="68.58" width="0.1524" layer="91"/>
+<wire x1="269.24" y1="68.58" x2="276.86" y2="68.58" width="0.1524" layer="91"/>
+<label x="271.78" y="68.58" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C58" gate="G$1" pin="2"/>
+<wire x1="266.7" y1="40.64" x2="266.7" y2="38.1" width="0.1524" layer="91"/>
+<wire x1="266.7" y1="38.1" x2="274.32" y2="38.1" width="0.1524" layer="91"/>
+<label x="269.24" y="38.1" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C59" gate="G$1" pin="2"/>
+<wire x1="266.7" y1="12.7" x2="266.7" y2="10.16" width="0.1524" layer="91"/>
+<wire x1="266.7" y1="10.16" x2="274.32" y2="10.16" width="0.1524" layer="91"/>
+<label x="269.24" y="10.16" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C52" gate="G$1" pin="2"/>
+<wire x1="185.42" y1="99.06" x2="185.42" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="185.42" y1="96.52" x2="193.04" y2="96.52" width="0.1524" layer="91"/>
+<label x="187.96" y="96.52" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C53" gate="G$1" pin="2"/>
+<wire x1="182.88" y1="71.12" x2="182.88" y2="68.58" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="68.58" x2="190.5" y2="68.58" width="0.1524" layer="91"/>
+<label x="185.42" y="68.58" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C55" gate="G$1" pin="2"/>
+<wire x1="182.88" y1="40.64" x2="182.88" y2="38.1" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="38.1" x2="190.5" y2="38.1" width="0.1524" layer="91"/>
+<label x="185.42" y="38.1" size="1.778" layer="95"/>
+</segment>
+<segment>
+<pinref part="C54" gate="G$1" pin="2"/>
+<wire x1="180.34" y1="12.7" x2="180.34" y2="10.16" width="0.1524" layer="91"/>
+<wire x1="180.34" y1="10.16" x2="187.96" y2="10.16" width="0.1524" layer="91"/>
+<label x="182.88" y="10.16" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="-5V0" class="0">
 <segment>
-<pinref part="C13" gate="G$1" pin="1"/>
-<wire x1="137.16" y1="43.18" x2="139.7" y2="43.18" width="0.1524" layer="91"/>
-<wire x1="139.7" y1="43.18" x2="144.78" y2="43.18" width="0.1524" layer="91"/>
-<wire x1="144.78" y1="43.18" x2="157.48" y2="43.18" width="0.1524" layer="91"/>
-<junction x="144.78" y="43.18"/>
-<wire x1="157.48" y1="43.18" x2="167.64" y2="43.18" width="0.1524" layer="91"/>
-<label x="160.02" y="43.18" size="1.778" layer="95"/>
-<wire x1="167.64" y1="43.18" x2="177.8" y2="43.18" width="0.1524" layer="91"/>
-<pinref part="C15" gate="G$1" pin="1"/>
-<wire x1="167.64" y1="40.64" x2="167.64" y2="43.18" width="0.1524" layer="91"/>
-<junction x="167.64" y="43.18"/>
-<pinref part="D1" gate="G$1" pin="A"/>
-<wire x1="177.8" y1="43.18" x2="177.8" y2="40.64" width="0.1524" layer="91"/>
-<wire x1="177.8" y1="43.18" x2="182.88" y2="43.18" width="0.1524" layer="91"/>
-<wire x1="182.88" y1="43.18" x2="182.88" y2="50.8" width="0.1524" layer="91"/>
-<junction x="177.8" y="43.18"/>
-<pinref part="J11" gate="J$1" pin="3"/>
-<wire x1="182.88" y1="50.8" x2="185.42" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="43.18" x2="137.16" y2="43.18" width="0.1524" layer="91"/>
+<pinref part="C12" gate="G$1" pin="1"/>
+<wire x1="114.3" y1="53.34" x2="116.84" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="116.84" y1="53.34" x2="121.92" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="121.92" y1="53.34" x2="134.62" y2="53.34" width="0.1524" layer="91"/>
+<junction x="121.92" y="53.34"/>
+<wire x1="134.62" y1="53.34" x2="139.7" y2="53.34" width="0.1524" layer="91"/>
+<label x="137.16" y="53.34" size="1.778" layer="95"/>
+<wire x1="139.7" y1="53.34" x2="149.86" y2="53.34" width="0.1524" layer="91"/>
+<pinref part="C14" gate="G$1" pin="1"/>
+<wire x1="139.7" y1="50.8" x2="139.7" y2="53.34" width="0.1524" layer="91"/>
+<junction x="139.7" y="53.34"/>
+<pinref part="D2" gate="G$1" pin="A"/>
+<wire x1="149.86" y1="53.34" x2="149.86" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="149.86" y1="53.34" x2="154.94" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="154.94" y1="53.34" x2="154.94" y2="60.96" width="0.1524" layer="91"/>
+<junction x="149.86" y="53.34"/>
+<pinref part="J1" gate="J$1" pin="3"/>
+<wire x1="154.94" y1="60.96" x2="157.48" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="106.68" y1="53.34" x2="114.3" y2="53.34" width="0.1524" layer="91"/>
 <pinref part="U2" gate="G$1" pin="OUT"/>
 </segment>
 <segment>
 <wire x1="320.04" y1="137.16" x2="317.5" y2="137.16" width="0.1524" layer="91"/>
 <label x="297.18" y="137.16" size="1.778" layer="95"/>
-<pinref part="C56" gate="G$1" pin="1"/>
+<pinref part="C66" gate="G$1" pin="1"/>
 <wire x1="317.5" y1="137.16" x2="309.88" y2="137.16" width="0.1524" layer="91"/>
 <wire x1="309.88" y1="137.16" x2="302.26" y2="137.16" width="0.1524" layer="91"/>
 <wire x1="302.26" y1="137.16" x2="292.1" y2="137.16" width="0.1524" layer="91"/>
-<pinref part="C55" gate="G$1" pin="1"/>
+<pinref part="C62" gate="G$1" pin="1"/>
 <junction x="302.26" y="137.16"/>
-<pinref part="C58" gate="G$1" pin="1"/>
+<pinref part="C64" gate="G$1" pin="1"/>
 <junction x="309.88" y="137.16"/>
-<pinref part="C57" gate="G$1" pin="1"/>
+<pinref part="C67" gate="G$1" pin="1"/>
 <junction x="317.5" y="137.16"/>
 </segment>
 <segment>
-<pinref part="J2" gate="1" pin="6"/>
+<pinref part="J3" gate="1" pin="6"/>
 <wire x1="220.98" y1="284.48" x2="220.98" y2="276.86" width="0.1524" layer="91"/>
 <label x="220.98" y="284.48" size="1.778" layer="95" rot="MR270"/>
 </segment>
 <segment>
 <wire x1="180.34" y1="279.4" x2="180.34" y2="284.48" width="0.1524" layer="91"/>
 <label x="180.34" y="279.4" size="1.778" layer="95" rot="R90"/>
-<pinref part="J3" gate="1" pin="6"/>
+<pinref part="J4" gate="1" pin="6"/>
 </segment>
 <segment>
 <wire x1="134.62" y1="274.32" x2="134.62" y2="284.48" width="0.1524" layer="91"/>
 <label x="134.62" y="276.86" size="1.778" layer="95" rot="R90"/>
-<pinref part="J4" gate="1" pin="6"/>
+<pinref part="J5" gate="1" pin="6"/>
 </segment>
 <segment>
 <wire x1="88.9" y1="276.86" x2="88.9" y2="284.48" width="0.1524" layer="91"/>
 <label x="88.9" y="276.86" size="1.778" layer="95" rot="R90"/>
-<pinref part="J5" gate="1" pin="6"/>
+<pinref part="J6" gate="1" pin="6"/>
 </segment>
 <segment>
-<pinref part="J9" gate="1" pin="6"/>
+<pinref part="J10" gate="1" pin="6"/>
 <wire x1="86.36" y1="144.78" x2="86.36" y2="152.4" width="0.1524" layer="91"/>
 <label x="86.36" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
 <wire x1="132.08" y1="144.78" x2="132.08" y2="152.4" width="0.1524" layer="91"/>
 <label x="132.08" y="144.78" size="1.778" layer="95" rot="R90"/>
-<pinref part="J8" gate="1" pin="6"/>
+<pinref part="J9" gate="1" pin="6"/>
 </segment>
 <segment>
 <wire x1="175.26" y1="144.78" x2="175.26" y2="152.4" width="0.1524" layer="91"/>
 <label x="175.26" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J7" gate="1" pin="6"/>
+<pinref part="J8" gate="1" pin="6"/>
 </segment>
 <segment>
 <wire x1="220.98" y1="144.78" x2="220.98" y2="152.4" width="0.1524" layer="91"/>
 <label x="220.98" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J6" gate="1" pin="6"/>
+<pinref part="J7" gate="1" pin="6"/>
 </segment>
 <segment>
-<pinref part="U7" gate="G2" pin="P$V-"/>
-<wire x1="383.54" y1="60.96" x2="381" y2="60.96" width="0.1524" layer="91"/>
-<label x="381" y="60.96" size="1.778" layer="95" rot="MR0"/>
-<wire x1="381" y1="60.96" x2="375.92" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="381" y1="60.96" x2="381" y2="50.8" width="0.1524" layer="91"/>
-<junction x="381" y="60.96"/>
-<pinref part="C59" gate="G$1" pin="1"/>
+<pinref part="U8" gate="G2" pin="P$V-"/>
+<wire x1="368.3" y1="60.96" x2="365.76" y2="60.96" width="0.1524" layer="91"/>
+<label x="365.76" y="60.96" size="1.778" layer="95" rot="MR0"/>
+<wire x1="365.76" y1="60.96" x2="360.68" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="365.76" y1="60.96" x2="365.76" y2="50.8" width="0.1524" layer="91"/>
+<junction x="365.76" y="60.96"/>
+<pinref part="C43" gate="G$1" pin="1"/>
 </segment>
 <segment>
-<pinref part="U6" gate="P" pin="V-"/>
-<wire x1="254" y1="2.54" x2="264.16" y2="2.54" width="0.1524" layer="91"/>
-<label x="266.7" y="2.54" size="1.778" layer="95"/>
-<pinref part="C27" gate="G$1" pin="1"/>
-<wire x1="264.16" y1="2.54" x2="269.24" y2="2.54" width="0.1524" layer="91"/>
-<wire x1="264.16" y1="-2.54" x2="264.16" y2="2.54" width="0.1524" layer="91"/>
-<junction x="264.16" y="2.54"/>
+<pinref part="U7" gate="P" pin="V-"/>
+<wire x1="210.82" y1="2.54" x2="220.98" y2="2.54" width="0.1524" layer="91"/>
+<label x="223.52" y="2.54" size="1.778" layer="95"/>
+<pinref part="C39" gate="G$1" pin="1"/>
+<wire x1="220.98" y1="2.54" x2="226.06" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="220.98" y1="-2.54" x2="220.98" y2="2.54" width="0.1524" layer="91"/>
+<junction x="220.98" y="2.54"/>
 </segment>
 <segment>
-<pinref part="U4" gate="P" pin="V-"/>
+<pinref part="U5" gate="P" pin="V-"/>
 <wire x1="309.88" y1="2.54" x2="320.04" y2="2.54" width="0.1524" layer="91"/>
 <label x="322.58" y="2.54" size="1.778" layer="95"/>
 <pinref part="C41" gate="G$1" pin="1"/>
@@ -9400,124 +9666,123 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="5V0" class="0">
 <segment>
-<pinref part="C12" gate="G$1" pin="1"/>
-<label x="154.94" y="86.36" size="1.778" layer="95"/>
-<pinref part="C14" gate="G$1" pin="1"/>
-<wire x1="152.4" y1="86.36" x2="167.64" y2="86.36" width="0.1524" layer="91"/>
-<wire x1="167.64" y1="86.36" x2="167.64" y2="83.82" width="0.1524" layer="91"/>
-<junction x="167.64" y="86.36"/>
-<pinref part="D2" gate="G$1" pin="C"/>
-<wire x1="167.64" y1="86.36" x2="177.8" y2="86.36" width="0.1524" layer="91"/>
-<wire x1="177.8" y1="86.36" x2="177.8" y2="81.28" width="0.1524" layer="91"/>
-<wire x1="177.8" y1="86.36" x2="182.88" y2="86.36" width="0.1524" layer="91"/>
-<wire x1="182.88" y1="86.36" x2="182.88" y2="55.88" width="0.1524" layer="91"/>
-<junction x="177.8" y="86.36"/>
-<pinref part="J11" gate="J$1" pin="1"/>
-<wire x1="182.88" y1="55.88" x2="185.42" y2="55.88" width="0.1524" layer="91"/>
-<pinref part="U1" gate="A" pin="OUTPUT"/>
-<wire x1="152.4" y1="86.36" x2="142.24" y2="86.36" width="0.1524" layer="91"/>
-<junction x="152.4" y="86.36"/>
+<pinref part="C11" gate="G$1" pin="1"/>
+<label x="132.08" y="96.52" size="1.778" layer="95"/>
+<pinref part="C13" gate="G$1" pin="1"/>
+<wire x1="129.54" y1="96.52" x2="139.7" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="96.52" x2="139.7" y2="93.98" width="0.1524" layer="91"/>
+<junction x="139.7" y="96.52"/>
+<pinref part="D1" gate="G$1" pin="C"/>
+<wire x1="139.7" y1="96.52" x2="149.86" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="149.86" y1="96.52" x2="149.86" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="149.86" y1="96.52" x2="154.94" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="154.94" y1="96.52" x2="154.94" y2="66.04" width="0.1524" layer="91"/>
+<junction x="149.86" y="96.52"/>
+<pinref part="J1" gate="J$1" pin="1"/>
+<wire x1="154.94" y1="66.04" x2="157.48" y2="66.04" width="0.1524" layer="91"/>
+<wire x1="129.54" y1="96.52" x2="127" y2="96.52" width="0.1524" layer="91"/>
+<junction x="129.54" y="96.52"/>
 <pinref part="U1" gate="A" pin="SENSE"/>
-<wire x1="142.24" y1="86.36" x2="139.7" y2="86.36" width="0.1524" layer="91"/>
-<wire x1="104.14" y1="73.66" x2="99.06" y2="73.66" width="0.1524" layer="91"/>
-<wire x1="99.06" y1="73.66" x2="99.06" y2="91.44" width="0.1524" layer="91"/>
-<wire x1="99.06" y1="91.44" x2="142.24" y2="91.44" width="0.1524" layer="91"/>
-<wire x1="142.24" y1="91.44" x2="142.24" y2="86.36" width="0.1524" layer="91"/>
-<junction x="142.24" y="86.36"/>
+<wire x1="81.28" y1="83.82" x2="76.2" y2="83.82" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="83.82" x2="76.2" y2="101.6" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="101.6" x2="127" y2="101.6" width="0.1524" layer="91"/>
+<wire x1="127" y1="101.6" x2="127" y2="96.52" width="0.1524" layer="91"/>
+<pinref part="R71" gate="G$1" pin="1"/>
+<junction x="127" y="96.52"/>
 </segment>
 <segment>
 <wire x1="261.62" y1="137.16" x2="269.24" y2="137.16" width="0.1524" layer="91"/>
 <label x="254" y="139.7" size="1.778" layer="95"/>
-<pinref part="C32" gate="G$1" pin="1"/>
-<pinref part="C52" gate="G$1" pin="1"/>
+<pinref part="C31" gate="G$1" pin="1"/>
+<pinref part="C60" gate="G$1" pin="1"/>
 <wire x1="269.24" y1="137.16" x2="276.86" y2="137.16" width="0.1524" layer="91"/>
 <wire x1="276.86" y1="137.16" x2="284.48" y2="137.16" width="0.1524" layer="91"/>
 <junction x="276.86" y="137.16"/>
-<pinref part="C53" gate="G$1" pin="1"/>
+<pinref part="C61" gate="G$1" pin="1"/>
 <junction x="269.24" y="137.16"/>
-<pinref part="C54" gate="G$1" pin="1"/>
-<pinref part="C51" gate="G$1" pin="1"/>
+<pinref part="C63" gate="G$1" pin="1"/>
+<pinref part="C65" gate="G$1" pin="1"/>
 <wire x1="261.62" y1="137.16" x2="251.46" y2="137.16" width="0.1524" layer="91"/>
 <junction x="261.62" y="137.16"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="AVDD"/>
-<wire x1="381" y1="106.68" x2="370.84" y2="106.68" width="0.1524" layer="91"/>
-<label x="365.76" y="106.68" size="1.778" layer="95"/>
-<pinref part="C31" gate="G$1" pin="1"/>
-<wire x1="370.84" y1="106.68" x2="363.22" y2="106.68" width="0.1524" layer="91"/>
-<junction x="370.84" y="106.68"/>
+<pinref part="U6" gate="A" pin="AVDD"/>
+<wire x1="365.76" y1="106.68" x2="355.6" y2="106.68" width="0.1524" layer="91"/>
+<label x="350.52" y="106.68" size="1.778" layer="95"/>
+<pinref part="C30" gate="G$1" pin="1"/>
+<wire x1="355.6" y1="106.68" x2="347.98" y2="106.68" width="0.1524" layer="91"/>
+<junction x="355.6" y="106.68"/>
 </segment>
 <segment>
 <pinref part="C42" gate="G$1" pin="1"/>
-<pinref part="U7" gate="G2" pin="P$V+"/>
-<wire x1="398.78" y1="50.8" x2="398.78" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="398.78" y1="60.96" x2="406.4" y2="60.96" width="0.1524" layer="91"/>
-<junction x="398.78" y="60.96"/>
-<label x="406.4" y="60.96" size="1.778" layer="95" rot="MR0"/>
+<pinref part="U8" gate="G2" pin="P$V+"/>
+<wire x1="383.54" y1="50.8" x2="383.54" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="383.54" y1="60.96" x2="391.16" y2="60.96" width="0.1524" layer="91"/>
+<junction x="383.54" y="60.96"/>
+<label x="391.16" y="60.96" size="1.778" layer="95" rot="MR0"/>
 </segment>
 <segment>
-<pinref part="J2" gate="1" pin="7"/>
+<pinref part="J3" gate="1" pin="7"/>
 <wire x1="218.44" y1="284.48" x2="218.44" y2="276.86" width="0.1524" layer="91"/>
 <label x="218.44" y="284.48" size="1.778" layer="95" rot="MR270"/>
 </segment>
 <segment>
-<pinref part="J3" gate="1" pin="7"/>
+<pinref part="J4" gate="1" pin="7"/>
 <wire x1="177.8" y1="284.48" x2="177.8" y2="279.4" width="0.1524" layer="91"/>
 <label x="177.8" y="279.4" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J4" gate="1" pin="7"/>
+<pinref part="J5" gate="1" pin="7"/>
 <wire x1="132.08" y1="274.32" x2="132.08" y2="284.48" width="0.1524" layer="91"/>
 <label x="132.08" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J5" gate="1" pin="7"/>
+<pinref part="J6" gate="1" pin="7"/>
 <wire x1="86.36" y1="284.48" x2="86.36" y2="276.86" width="0.1524" layer="91"/>
 <label x="86.36" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J9" gate="1" pin="7"/>
+<pinref part="J10" gate="1" pin="7"/>
 <wire x1="83.82" y1="144.78" x2="83.82" y2="152.4" width="0.1524" layer="91"/>
 <label x="83.82" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
 <wire x1="129.54" y1="144.78" x2="129.54" y2="152.4" width="0.1524" layer="91"/>
-<pinref part="J8" gate="1" pin="7"/>
+<pinref part="J9" gate="1" pin="7"/>
 <label x="129.54" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
 <wire x1="172.72" y1="144.78" x2="172.72" y2="152.4" width="0.1524" layer="91"/>
-<pinref part="J7" gate="1" pin="7"/>
+<pinref part="J8" gate="1" pin="7"/>
 <label x="172.72" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
 <wire x1="218.44" y1="144.78" x2="218.44" y2="152.4" width="0.1524" layer="91"/>
-<pinref part="J6" gate="1" pin="7"/>
+<pinref part="J7" gate="1" pin="7"/>
 <label x="218.44" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="U8" gate="G$1" pin="IN"/>
-<pinref part="C60" gate="G$1" pin="1"/>
+<pinref part="U3" gate="G$1" pin="IN"/>
+<pinref part="C23" gate="G$1" pin="1"/>
 <wire x1="299.72" y1="172.72" x2="294.64" y2="172.72" width="0.1524" layer="91"/>
 <wire x1="294.64" y1="172.72" x2="284.48" y2="172.72" width="0.1524" layer="91"/>
 <junction x="294.64" y="172.72"/>
 <label x="284.48" y="172.72" size="1.778" layer="95"/>
-<pinref part="U8" gate="G$1" pin="EN"/>
+<pinref part="U3" gate="G$1" pin="EN"/>
 <wire x1="299.72" y1="167.64" x2="299.72" y2="172.72" width="0.1524" layer="91"/>
 <junction x="299.72" y="172.72"/>
 </segment>
 <segment>
-<pinref part="U6" gate="P" pin="V+"/>
-<wire x1="238.76" y1="2.54" x2="228.6" y2="2.54" width="0.1524" layer="91"/>
-<label x="226.06" y="2.54" size="1.778" layer="95"/>
-<pinref part="C28" gate="G$1" pin="2"/>
-<wire x1="228.6" y1="2.54" x2="220.98" y2="2.54" width="0.1524" layer="91"/>
-<wire x1="228.6" y1="-2.54" x2="228.6" y2="2.54" width="0.1524" layer="91"/>
-<junction x="228.6" y="2.54"/>
+<pinref part="U7" gate="P" pin="V+"/>
+<wire x1="195.58" y1="2.54" x2="185.42" y2="2.54" width="0.1524" layer="91"/>
+<label x="182.88" y="2.54" size="1.778" layer="95"/>
+<pinref part="C26" gate="G$1" pin="2"/>
+<wire x1="185.42" y1="2.54" x2="177.8" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="185.42" y1="-2.54" x2="185.42" y2="2.54" width="0.1524" layer="91"/>
+<junction x="185.42" y="2.54"/>
 </segment>
 <segment>
-<pinref part="U4" gate="P" pin="V+"/>
+<pinref part="U5" gate="P" pin="V+"/>
 <wire x1="294.64" y1="2.54" x2="284.48" y2="2.54" width="0.1524" layer="91"/>
 <label x="281.94" y="2.54" size="1.778" layer="95"/>
 <pinref part="C40" gate="G$1" pin="2"/>
@@ -9530,63 +9795,62 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="137.16" y1="274.32" x2="137.16" y2="284.48" width="0.1524" layer="91"/>
 <label x="137.16" y="276.86" size="1.778" layer="95" rot="R90"/>
-<pinref part="J4" gate="1" pin="5"/>
+<pinref part="J5" gate="1" pin="5"/>
 </segment>
 <segment>
-<pinref part="R25" gate="G$1" pin="2"/>
-<wire x1="297.18" y1="60.96" x2="292.1" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="292.1" y1="60.96" x2="292.1" y2="50.8" width="0.1524" layer="91"/>
-<pinref part="U4" gate="C" pin="OUT"/>
-<wire x1="294.64" y1="50.8" x2="292.1" y2="50.8" width="0.1524" layer="91"/>
-<junction x="292.1" y="50.8"/>
-<wire x1="292.1" y1="50.8" x2="281.94" y2="50.8" width="0.1524" layer="91"/>
-<label x="281.94" y="50.8" size="1.778" layer="95"/>
+<pinref part="R69" gate="G$1" pin="2"/>
+<pinref part="C58" gate="G$1" pin="1"/>
+<wire x1="271.78" y1="50.8" x2="266.7" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="266.7" y1="50.8" x2="266.7" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="266.7" y1="50.8" x2="256.54" y2="50.8" width="0.1524" layer="91"/>
+<junction x="266.7" y="50.8"/>
+<label x="256.54" y="50.8" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="A0P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN0P"/>
+<pinref part="U4" gate="G$1" pin="AIN0P"/>
 <wire x1="264.16" y1="236.22" x2="266.7" y2="236.22" width="0.1524" layer="91"/>
 <wire x1="264.16" y1="236.22" x2="264.16" y2="243.84" width="0.1524" layer="91"/>
-<pinref part="R52" gate="G$1" pin="2"/>
-<pinref part="C49" gate="G$1" pin="1"/>
+<pinref part="R49" gate="G$1" pin="2"/>
+<pinref part="C44" gate="G$1" pin="1"/>
 <wire x1="264.16" y1="243.84" x2="256.54" y2="243.84" width="0.1524" layer="91"/>
 <junction x="256.54" y="243.84"/>
 </segment>
 </net>
 <net name="A0N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN0N"/>
+<pinref part="U4" gate="G$1" pin="AIN0N"/>
 <wire x1="266.7" y1="233.68" x2="261.62" y2="233.68" width="0.1524" layer="91"/>
 <wire x1="261.62" y1="233.68" x2="261.62" y2="236.22" width="0.1524" layer="91"/>
-<pinref part="R53" gate="G$1" pin="2"/>
-<pinref part="C49" gate="G$1" pin="2"/>
+<pinref part="R50" gate="G$1" pin="2"/>
+<pinref part="C44" gate="G$1" pin="2"/>
 <wire x1="261.62" y1="236.22" x2="256.54" y2="236.22" width="0.1524" layer="91"/>
 <junction x="256.54" y="236.22"/>
 </segment>
 </net>
 <net name="A1P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN1P"/>
-<wire x1="215.9" y1="231.14" x2="266.7" y2="231.14" width="0.1524" layer="91"/>
-<pinref part="R51" gate="G$1" pin="2"/>
-<pinref part="C48" gate="G$1" pin="1"/>
-<wire x1="205.74" y1="238.76" x2="208.28" y2="238.76" width="0.1524" layer="91"/>
-<wire x1="208.28" y1="238.76" x2="215.9" y2="238.76" width="0.1524" layer="91"/>
-<wire x1="215.9" y1="238.76" x2="215.9" y2="231.14" width="0.1524" layer="91"/>
-<junction x="208.28" y="238.76"/>
+<pinref part="U4" gate="G$1" pin="AIN1P"/>
+<wire x1="223.52" y1="231.14" x2="266.7" y2="231.14" width="0.1524" layer="91"/>
+<pinref part="R52" gate="G$1" pin="2"/>
+<pinref part="C45" gate="G$1" pin="1"/>
+<wire x1="213.36" y1="238.76" x2="215.9" y2="238.76" width="0.1524" layer="91"/>
+<wire x1="215.9" y1="238.76" x2="223.52" y2="238.76" width="0.1524" layer="91"/>
+<wire x1="223.52" y1="238.76" x2="223.52" y2="231.14" width="0.1524" layer="91"/>
+<junction x="215.9" y="238.76"/>
 </segment>
 </net>
 <net name="A1N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN1N"/>
-<wire x1="213.36" y1="228.6" x2="266.7" y2="228.6" width="0.1524" layer="91"/>
-<pinref part="R50" gate="G$1" pin="2"/>
-<pinref part="C48" gate="G$1" pin="2"/>
-<wire x1="205.74" y1="231.14" x2="208.28" y2="231.14" width="0.1524" layer="91"/>
-<wire x1="208.28" y1="231.14" x2="213.36" y2="231.14" width="0.1524" layer="91"/>
-<wire x1="213.36" y1="231.14" x2="213.36" y2="228.6" width="0.1524" layer="91"/>
-<junction x="208.28" y="231.14"/>
+<pinref part="U4" gate="G$1" pin="AIN1N"/>
+<wire x1="220.98" y1="228.6" x2="266.7" y2="228.6" width="0.1524" layer="91"/>
+<pinref part="R51" gate="G$1" pin="2"/>
+<pinref part="C45" gate="G$1" pin="2"/>
+<wire x1="213.36" y1="231.14" x2="215.9" y2="231.14" width="0.1524" layer="91"/>
+<wire x1="215.9" y1="231.14" x2="220.98" y2="231.14" width="0.1524" layer="91"/>
+<wire x1="220.98" y1="231.14" x2="220.98" y2="228.6" width="0.1524" layer="91"/>
+<junction x="215.9" y="231.14"/>
 </segment>
 </net>
 <net name="K1N" class="0">
@@ -9600,15 +9864,15 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="185.42" y1="279.4" x2="185.42" y2="284.48" width="0.1524" layer="91"/>
 <label x="185.42" y="279.4" size="1.778" layer="95" rot="R90"/>
-<pinref part="J3" gate="1" pin="4"/>
+<pinref part="J4" gate="1" pin="4"/>
 </segment>
 </net>
 <net name="A2P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN2P"/>
+<pinref part="U4" gate="G$1" pin="AIN2P"/>
 <wire x1="172.72" y1="226.06" x2="266.7" y2="226.06" width="0.1524" layer="91"/>
-<pinref part="R54" gate="G$1" pin="2"/>
-<pinref part="C50" gate="G$1" pin="1"/>
+<pinref part="R53" gate="G$1" pin="2"/>
+<pinref part="C46" gate="G$1" pin="1"/>
 <wire x1="160.02" y1="233.68" x2="162.56" y2="233.68" width="0.1524" layer="91"/>
 <wire x1="162.56" y1="233.68" x2="172.72" y2="233.68" width="0.1524" layer="91"/>
 <wire x1="172.72" y1="233.68" x2="172.72" y2="226.06" width="0.1524" layer="91"/>
@@ -9618,11 +9882,11 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="A2N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN2N"/>
+<pinref part="U4" gate="G$1" pin="AIN2N"/>
 <wire x1="170.18" y1="223.52" x2="266.7" y2="223.52" width="0.1524" layer="91"/>
 <wire x1="170.18" y1="223.52" x2="170.18" y2="226.06" width="0.1524" layer="91"/>
-<pinref part="R55" gate="G$1" pin="2"/>
-<pinref part="C50" gate="G$1" pin="2"/>
+<pinref part="R54" gate="G$1" pin="2"/>
+<pinref part="C46" gate="G$1" pin="2"/>
 <wire x1="160.02" y1="226.06" x2="162.56" y2="226.06" width="0.1524" layer="91"/>
 <wire x1="170.18" y1="226.06" x2="162.56" y2="226.06" width="0.1524" layer="91"/>
 <junction x="162.56" y="226.06"/>
@@ -9630,15 +9894,15 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="K2P" class="0">
 <segment>
-<pinref part="C34" gate="G$1" pin="2"/>
-<pinref part="R31" gate="G$1" pin="1"/>
+<pinref part="C33" gate="G$1" pin="2"/>
+<pinref part="R33" gate="G$1" pin="1"/>
 <wire x1="124.46" y1="259.08" x2="116.84" y2="259.08" width="0.1524" layer="91"/>
 <wire x1="139.7" y1="259.08" x2="124.46" y2="259.08" width="0.1524" layer="91"/>
 <junction x="124.46" y="259.08"/>
 <label x="134.62" y="259.08" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="J4" gate="1" pin="3"/>
+<pinref part="J5" gate="1" pin="3"/>
 <wire x1="142.24" y1="274.32" x2="142.24" y2="284.48" width="0.1524" layer="91"/>
 <label x="142.24" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -9654,77 +9918,76 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="139.7" y1="274.32" x2="139.7" y2="284.48" width="0.1524" layer="91"/>
 <label x="139.7" y="276.86" size="1.778" layer="95" rot="R90"/>
-<pinref part="J4" gate="1" pin="4"/>
+<pinref part="J5" gate="1" pin="4"/>
 </segment>
 </net>
 <net name="VS0" class="0">
 <segment>
-<pinref part="J2" gate="1" pin="5"/>
+<pinref part="J3" gate="1" pin="5"/>
 <wire x1="223.52" y1="284.48" x2="223.52" y2="276.86" width="0.1524" layer="91"/>
 <label x="223.52" y="284.48" size="1.778" layer="95" rot="MR270"/>
 </segment>
 <segment>
-<pinref part="R10" gate="G$1" pin="2"/>
-<wire x1="297.18" y1="119.38" x2="292.1" y2="119.38" width="0.1524" layer="91"/>
-<wire x1="292.1" y1="119.38" x2="292.1" y2="109.22" width="0.1524" layer="91"/>
-<pinref part="U4" gate="A" pin="OUT"/>
-<wire x1="294.64" y1="109.22" x2="292.1" y2="109.22" width="0.1524" layer="91"/>
-<junction x="292.1" y="109.22"/>
-<wire x1="284.48" y1="109.22" x2="292.1" y2="109.22" width="0.1524" layer="91"/>
-<label x="284.48" y="109.22" size="1.778" layer="95"/>
+<pinref part="R67" gate="G$1" pin="2"/>
+<pinref part="C56" gate="G$1" pin="1"/>
+<wire x1="274.32" y1="109.22" x2="269.24" y2="109.22" width="0.1524" layer="91"/>
+<wire x1="269.24" y1="109.22" x2="269.24" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="269.24" y1="109.22" x2="261.62" y2="109.22" width="0.1524" layer="91"/>
+<junction x="269.24" y="109.22"/>
+<label x="261.62" y="109.22" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="VS1" class="0">
 <segment>
-<pinref part="R22" gate="G$1" pin="2"/>
-<pinref part="U4" gate="B" pin="OUT"/>
-<wire x1="297.18" y1="91.44" x2="294.64" y2="91.44" width="0.1524" layer="91"/>
-<wire x1="294.64" y1="91.44" x2="294.64" y2="81.28" width="0.1524" layer="91"/>
-<wire x1="284.48" y1="81.28" x2="294.64" y2="81.28" width="0.1524" layer="91"/>
-<junction x="294.64" y="81.28"/>
-<label x="284.48" y="81.28" size="1.778" layer="95"/>
-</segment>
-<segment>
 <wire x1="182.88" y1="279.4" x2="182.88" y2="284.48" width="0.1524" layer="91"/>
 <label x="182.88" y="279.4" size="1.778" layer="95" rot="R90"/>
-<pinref part="J3" gate="1" pin="5"/>
+<pinref part="J4" gate="1" pin="5"/>
+</segment>
+<segment>
+<pinref part="R68" gate="G$1" pin="2"/>
+<pinref part="C57" gate="G$1" pin="1"/>
+<wire x1="274.32" y1="81.28" x2="269.24" y2="81.28" width="0.1524" layer="91"/>
+<wire x1="269.24" y1="81.28" x2="269.24" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="269.24" y1="81.28" x2="259.08" y2="81.28" width="0.1524" layer="91"/>
+<junction x="269.24" y="81.28"/>
+<label x="259.08" y="81.28" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="A3P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN3P"/>
-<wire x1="129.54" y1="220.98" x2="266.7" y2="220.98" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="220.98" x2="129.54" y2="223.52" width="0.1524" layer="91"/>
-<pinref part="R42" gate="G$1" pin="2"/>
-<pinref part="C45" gate="G$1" pin="1"/>
-<wire x1="119.38" y1="223.52" x2="121.92" y2="223.52" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="223.52" x2="121.92" y2="223.52" width="0.1524" layer="91"/>
-<junction x="121.92" y="223.52"/>
+<pinref part="U4" gate="G$1" pin="AIN3P"/>
+<wire x1="139.7" y1="220.98" x2="266.7" y2="220.98" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="220.98" x2="139.7" y2="223.52" width="0.1524" layer="91"/>
+<pinref part="R56" gate="G$1" pin="2"/>
+<pinref part="C47" gate="G$1" pin="1"/>
+<wire x1="129.54" y1="223.52" x2="132.08" y2="223.52" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="223.52" x2="132.08" y2="223.52" width="0.1524" layer="91"/>
+<junction x="132.08" y="223.52"/>
 </segment>
 </net>
 <net name="A3N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN3N"/>
-<wire x1="129.54" y1="218.44" x2="266.7" y2="218.44" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="218.44" x2="129.54" y2="215.9" width="0.1524" layer="91"/>
-<pinref part="R49" gate="G$1" pin="2"/>
-<pinref part="C45" gate="G$1" pin="2"/>
-<wire x1="119.38" y1="215.9" x2="121.92" y2="215.9" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="215.9" x2="121.92" y2="215.9" width="0.1524" layer="91"/>
-<junction x="121.92" y="215.9"/>
+<pinref part="U4" gate="G$1" pin="AIN3N"/>
+<wire x1="139.7" y1="218.44" x2="266.7" y2="218.44" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="218.44" x2="139.7" y2="215.9" width="0.1524" layer="91"/>
+<pinref part="R55" gate="G$1" pin="2"/>
+<pinref part="C47" gate="G$1" pin="2"/>
+<wire x1="129.54" y1="215.9" x2="132.08" y2="215.9" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="215.9" x2="132.08" y2="215.9" width="0.1524" layer="91"/>
+<junction x="132.08" y="215.9"/>
 </segment>
 </net>
 <net name="K3P" class="0">
 <segment>
-<pinref part="C29" gate="G$1" pin="2"/>
-<pinref part="R24" gate="G$1" pin="1"/>
+<pinref part="C28" gate="G$1" pin="2"/>
+<pinref part="R28" gate="G$1" pin="1"/>
 <wire x1="76.2" y1="261.62" x2="68.58" y2="261.62" width="0.1524" layer="91"/>
 <wire x1="91.44" y1="261.62" x2="76.2" y2="261.62" width="0.1524" layer="91"/>
 <junction x="76.2" y="261.62"/>
 <label x="86.36" y="261.62" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="J5" gate="1" pin="3"/>
+<pinref part="J6" gate="1" pin="3"/>
 <wire x1="96.52" y1="284.48" x2="96.52" y2="279.4" width="0.1524" layer="91"/>
 <label x="96.52" y="279.4" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -9740,14 +10003,14 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="93.98" y1="276.86" x2="93.98" y2="284.48" width="0.1524" layer="91"/>
 <label x="93.98" y="279.4" size="1.778" layer="95" rot="R90"/>
-<pinref part="J5" gate="1" pin="4"/>
+<pinref part="J6" gate="1" pin="4"/>
 </segment>
 </net>
 <net name="A4P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN4P"/>
-<pinref part="R43" gate="G$1" pin="2"/>
-<pinref part="C46" gate="G$1" pin="1"/>
+<pinref part="U4" gate="G$1" pin="AIN4P"/>
+<pinref part="R57" gate="G$1" pin="2"/>
+<pinref part="C48" gate="G$1" pin="1"/>
 <wire x1="246.38" y1="195.58" x2="248.92" y2="195.58" width="0.1524" layer="91"/>
 <wire x1="248.92" y1="195.58" x2="248.92" y2="215.9" width="0.1524" layer="91"/>
 <junction x="248.92" y="195.58"/>
@@ -9756,10 +10019,10 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="A4N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN4N"/>
+<pinref part="U4" gate="G$1" pin="AIN4N"/>
 <wire x1="256.54" y1="213.36" x2="266.7" y2="213.36" width="0.1524" layer="91"/>
-<pinref part="R44" gate="G$1" pin="2"/>
-<pinref part="C46" gate="G$1" pin="2"/>
+<pinref part="R58" gate="G$1" pin="2"/>
+<pinref part="C48" gate="G$1" pin="2"/>
 <wire x1="246.38" y1="187.96" x2="248.92" y2="187.96" width="0.1524" layer="91"/>
 <wire x1="248.92" y1="187.96" x2="256.54" y2="187.96" width="0.1524" layer="91"/>
 <wire x1="256.54" y1="187.96" x2="256.54" y2="213.36" width="0.1524" layer="91"/>
@@ -9768,8 +10031,8 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="K4P" class="0">
 <segment>
-<pinref part="C36" gate="G$1" pin="2"/>
-<pinref part="R35" gate="G$1" pin="1"/>
+<pinref part="C35" gate="G$1" pin="2"/>
+<pinref part="R41" gate="G$1" pin="1"/>
 <wire x1="213.36" y1="175.26" x2="205.74" y2="175.26" width="0.1524" layer="91"/>
 <wire x1="226.06" y1="175.26" x2="213.36" y2="175.26" width="0.1524" layer="91"/>
 <junction x="213.36" y="175.26"/>
@@ -9777,25 +10040,24 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </segment>
 <segment>
 <wire x1="228.6" y1="144.78" x2="228.6" y2="152.4" width="0.1524" layer="91"/>
-<pinref part="J6" gate="1" pin="3"/>
+<pinref part="J7" gate="1" pin="3"/>
 <label x="228.6" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
 <net name="VS4" class="0">
 <segment>
-<pinref part="R26" gate="G$1" pin="2"/>
-<wire x1="241.3" y1="119.38" x2="236.22" y2="119.38" width="0.1524" layer="91"/>
-<wire x1="236.22" y1="119.38" x2="236.22" y2="109.22" width="0.1524" layer="91"/>
-<pinref part="U6" gate="C" pin="OUT"/>
-<wire x1="238.76" y1="109.22" x2="236.22" y2="109.22" width="0.1524" layer="91"/>
-<junction x="236.22" y="109.22"/>
-<wire x1="215.9" y1="109.22" x2="236.22" y2="109.22" width="0.1524" layer="91"/>
-<label x="215.9" y="109.22" size="1.778" layer="95"/>
-</segment>
-<segment>
 <wire x1="223.52" y1="144.78" x2="223.52" y2="152.4" width="0.1524" layer="91"/>
 <label x="223.52" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J6" gate="1" pin="5"/>
+<pinref part="J7" gate="1" pin="5"/>
+</segment>
+<segment>
+<pinref part="R47" gate="G$1" pin="2"/>
+<pinref part="C52" gate="G$1" pin="1"/>
+<wire x1="190.5" y1="109.22" x2="185.42" y2="109.22" width="0.1524" layer="91"/>
+<wire x1="185.42" y1="109.22" x2="185.42" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="185.42" y1="109.22" x2="175.26" y2="109.22" width="0.1524" layer="91"/>
+<junction x="185.42" y="109.22"/>
+<label x="175.26" y="109.22" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="K4N" class="0">
@@ -9809,16 +10071,16 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="226.06" y1="144.78" x2="226.06" y2="152.4" width="0.1524" layer="91"/>
 <label x="226.06" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J6" gate="1" pin="4"/>
+<pinref part="J7" gate="1" pin="4"/>
 </segment>
 </net>
 <net name="A5P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN5P"/>
+<pinref part="U4" gate="G$1" pin="AIN5P"/>
 <wire x1="215.9" y1="210.82" x2="266.7" y2="210.82" width="0.1524" layer="91"/>
 <wire x1="215.9" y1="210.82" x2="215.9" y2="215.9" width="0.1524" layer="91"/>
-<pinref part="R46" gate="G$1" pin="2"/>
-<pinref part="C44" gate="G$1" pin="1"/>
+<pinref part="R60" gate="G$1" pin="2"/>
+<pinref part="C49" gate="G$1" pin="1"/>
 <wire x1="205.74" y1="215.9" x2="208.28" y2="215.9" width="0.1524" layer="91"/>
 <wire x1="215.9" y1="215.9" x2="208.28" y2="215.9" width="0.1524" layer="91"/>
 <junction x="208.28" y="215.9"/>
@@ -9826,10 +10088,10 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="A5N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN5N"/>
+<pinref part="U4" gate="G$1" pin="AIN5N"/>
 <wire x1="208.28" y1="208.28" x2="266.7" y2="208.28" width="0.1524" layer="91"/>
-<pinref part="R45" gate="G$1" pin="2"/>
-<pinref part="C44" gate="G$1" pin="2"/>
+<pinref part="R59" gate="G$1" pin="2"/>
+<pinref part="C49" gate="G$1" pin="2"/>
 <wire x1="205.74" y1="208.28" x2="208.28" y2="208.28" width="0.1524" layer="91"/>
 <junction x="208.28" y="208.28"/>
 </segment>
@@ -9845,31 +10107,31 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="180.34" y1="144.78" x2="180.34" y2="152.4" width="0.1524" layer="91"/>
 <label x="180.34" y="149.86" size="1.778" layer="95" rot="R90"/>
-<pinref part="J7" gate="1" pin="4"/>
+<pinref part="J8" gate="1" pin="4"/>
 </segment>
 </net>
 <net name="VS5" class="0">
 <segment>
-<pinref part="R9" gate="G$1" pin="2"/>
-<pinref part="U6" gate="A" pin="OUT"/>
-<wire x1="241.3" y1="91.44" x2="238.76" y2="91.44" width="0.1524" layer="91"/>
-<wire x1="238.76" y1="91.44" x2="238.76" y2="81.28" width="0.1524" layer="91"/>
-<wire x1="213.36" y1="81.28" x2="238.76" y2="81.28" width="0.1524" layer="91"/>
-<junction x="238.76" y="81.28"/>
-<label x="215.9" y="81.28" size="1.778" layer="95"/>
-</segment>
-<segment>
 <wire x1="177.8" y1="144.78" x2="177.8" y2="152.4" width="0.1524" layer="91"/>
 <label x="177.8" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J7" gate="1" pin="5"/>
+<pinref part="J8" gate="1" pin="5"/>
+</segment>
+<segment>
+<pinref part="R48" gate="G$1" pin="2"/>
+<pinref part="C53" gate="G$1" pin="1"/>
+<wire x1="187.96" y1="81.28" x2="182.88" y2="81.28" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="81.28" x2="182.88" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="81.28" x2="172.72" y2="81.28" width="0.1524" layer="91"/>
+<junction x="182.88" y="81.28"/>
+<label x="172.72" y="81.28" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="A6P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN6P"/>
+<pinref part="U4" gate="G$1" pin="AIN6P"/>
 <wire x1="172.72" y1="205.74" x2="266.7" y2="205.74" width="0.1524" layer="91"/>
-<pinref part="R40" gate="G$1" pin="2"/>
-<pinref part="C43" gate="G$1" pin="1"/>
+<pinref part="R61" gate="G$1" pin="2"/>
+<pinref part="C50" gate="G$1" pin="1"/>
 <wire x1="160.02" y1="213.36" x2="162.56" y2="213.36" width="0.1524" layer="91"/>
 <wire x1="162.56" y1="213.36" x2="172.72" y2="213.36" width="0.1524" layer="91"/>
 <wire x1="172.72" y1="213.36" x2="172.72" y2="205.74" width="0.1524" layer="91"/>
@@ -9878,10 +10140,10 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="A6N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN6N"/>
+<pinref part="U4" gate="G$1" pin="AIN6N"/>
 <wire x1="162.56" y1="203.2" x2="266.7" y2="203.2" width="0.1524" layer="91"/>
-<pinref part="R41" gate="G$1" pin="2"/>
-<pinref part="C43" gate="G$1" pin="2"/>
+<pinref part="R62" gate="G$1" pin="2"/>
+<pinref part="C50" gate="G$1" pin="2"/>
 <wire x1="160.02" y1="205.74" x2="162.56" y2="205.74" width="0.1524" layer="91"/>
 <wire x1="162.56" y1="205.74" x2="162.56" y2="203.2" width="0.1524" layer="91"/>
 <junction x="162.56" y="205.74"/>
@@ -9890,14 +10152,14 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="K6P" class="0">
 <segment>
 <pinref part="C37" gate="G$1" pin="2"/>
-<pinref part="R38" gate="G$1" pin="1"/>
+<pinref part="R44" gate="G$1" pin="1"/>
 <wire x1="121.92" y1="177.8" x2="114.3" y2="177.8" width="0.1524" layer="91"/>
 <wire x1="134.62" y1="177.8" x2="121.92" y2="177.8" width="0.1524" layer="91"/>
 <junction x="121.92" y="177.8"/>
 <label x="129.54" y="177.8" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="J8" gate="1" pin="3"/>
+<pinref part="J9" gate="1" pin="3"/>
 <wire x1="139.7" y1="144.78" x2="139.7" y2="154.94" width="0.1524" layer="91"/>
 <label x="139.7" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -9913,61 +10175,60 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="137.16" y1="144.78" x2="137.16" y2="152.4" width="0.1524" layer="91"/>
 <label x="137.16" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J8" gate="1" pin="4"/>
+<pinref part="J9" gate="1" pin="4"/>
 </segment>
 </net>
 <net name="VS6" class="0">
 <segment>
-<pinref part="R23" gate="G$1" pin="2"/>
-<wire x1="241.3" y1="60.96" x2="236.22" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="236.22" y1="60.96" x2="236.22" y2="50.8" width="0.1524" layer="91"/>
-<pinref part="U6" gate="B" pin="OUT"/>
-<wire x1="238.76" y1="50.8" x2="236.22" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="236.22" y1="50.8" x2="213.36" y2="50.8" width="0.1524" layer="91"/>
-<junction x="236.22" y="50.8"/>
-<label x="215.9" y="50.8" size="1.778" layer="95"/>
-</segment>
-<segment>
 <wire x1="134.62" y1="144.78" x2="134.62" y2="152.4" width="0.1524" layer="91"/>
 <label x="134.62" y="144.78" size="1.778" layer="95" rot="R90"/>
-<pinref part="J8" gate="1" pin="5"/>
+<pinref part="J9" gate="1" pin="5"/>
+</segment>
+<segment>
+<pinref part="R66" gate="G$1" pin="2"/>
+<pinref part="C55" gate="G$1" pin="1"/>
+<wire x1="187.96" y1="50.8" x2="182.88" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="50.8" x2="182.88" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="50.8" x2="172.72" y2="50.8" width="0.1524" layer="91"/>
+<junction x="182.88" y="50.8"/>
+<label x="172.72" y="50.8" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="A7P" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN7P"/>
-<wire x1="129.54" y1="200.66" x2="266.7" y2="200.66" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="200.66" x2="129.54" y2="203.2" width="0.1524" layer="91"/>
-<pinref part="R48" gate="G$1" pin="2"/>
-<pinref part="C47" gate="G$1" pin="1"/>
-<wire x1="116.84" y1="203.2" x2="121.92" y2="203.2" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="203.2" x2="121.92" y2="203.2" width="0.1524" layer="91"/>
-<junction x="121.92" y="203.2"/>
+<pinref part="U4" gate="G$1" pin="AIN7P"/>
+<wire x1="139.7" y1="200.66" x2="266.7" y2="200.66" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="200.66" x2="139.7" y2="203.2" width="0.1524" layer="91"/>
+<pinref part="R64" gate="G$1" pin="2"/>
+<pinref part="C51" gate="G$1" pin="1"/>
+<wire x1="127" y1="203.2" x2="132.08" y2="203.2" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="203.2" x2="132.08" y2="203.2" width="0.1524" layer="91"/>
+<junction x="132.08" y="203.2"/>
 </segment>
 </net>
 <net name="A7N" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AIN7N"/>
-<wire x1="129.54" y1="198.12" x2="266.7" y2="198.12" width="0.1524" layer="91"/>
-<wire x1="129.54" y1="198.12" x2="129.54" y2="195.58" width="0.1524" layer="91"/>
-<pinref part="C47" gate="G$1" pin="2"/>
-<wire x1="129.54" y1="195.58" x2="121.92" y2="195.58" width="0.1524" layer="91"/>
-<pinref part="R47" gate="G$1" pin="2"/>
-<wire x1="116.84" y1="195.58" x2="121.92" y2="195.58" width="0.1524" layer="91"/>
-<junction x="121.92" y="195.58"/>
+<pinref part="U4" gate="G$1" pin="AIN7N"/>
+<wire x1="139.7" y1="198.12" x2="266.7" y2="198.12" width="0.1524" layer="91"/>
+<wire x1="139.7" y1="198.12" x2="139.7" y2="195.58" width="0.1524" layer="91"/>
+<pinref part="C51" gate="G$1" pin="2"/>
+<wire x1="139.7" y1="195.58" x2="132.08" y2="195.58" width="0.1524" layer="91"/>
+<pinref part="R63" gate="G$1" pin="2"/>
+<wire x1="127" y1="195.58" x2="132.08" y2="195.58" width="0.1524" layer="91"/>
+<junction x="132.08" y="195.58"/>
 </segment>
 </net>
 <net name="K7P" class="0">
 <segment>
 <label x="86.36" y="177.8" size="1.778" layer="95"/>
-<pinref part="C39" gate="G$1" pin="2"/>
-<pinref part="R36" gate="G$1" pin="1"/>
+<pinref part="C38" gate="G$1" pin="2"/>
+<pinref part="R43" gate="G$1" pin="1"/>
 <wire x1="76.2" y1="177.8" x2="68.58" y2="177.8" width="0.1524" layer="91"/>
 <wire x1="76.2" y1="177.8" x2="91.44" y2="177.8" width="0.1524" layer="91"/>
 <junction x="76.2" y="177.8"/>
 </segment>
 <segment>
-<pinref part="J9" gate="1" pin="3"/>
+<pinref part="J10" gate="1" pin="3"/>
 <wire x1="93.98" y1="144.78" x2="93.98" y2="152.4" width="0.1524" layer="91"/>
 <label x="93.98" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -9981,104 +10242,106 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <junction x="76.2" y="172.72"/>
 </segment>
 <segment>
-<pinref part="J9" gate="1" pin="4"/>
+<pinref part="J10" gate="1" pin="4"/>
 <wire x1="91.44" y1="144.78" x2="91.44" y2="152.4" width="0.1524" layer="91"/>
 <label x="91.44" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
 <net name="VS7" class="0">
 <segment>
-<pinref part="J9" gate="1" pin="5"/>
+<pinref part="J10" gate="1" pin="5"/>
 <wire x1="88.9" y1="144.78" x2="88.9" y2="152.4" width="0.1524" layer="91"/>
 <label x="88.9" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="U6" gate="D" pin="OUT"/>
-<wire x1="238.76" y1="22.86" x2="238.76" y2="35.56" width="0.1524" layer="91"/>
-<pinref part="R8" gate="G$1" pin="2"/>
-<wire x1="238.76" y1="35.56" x2="241.3" y2="35.56" width="0.1524" layer="91"/>
-<wire x1="238.76" y1="22.86" x2="210.82" y2="22.86" width="0.1524" layer="91"/>
-<junction x="238.76" y="22.86"/>
-<label x="215.9" y="22.86" size="1.778" layer="95"/>
+<pinref part="R65" gate="G$1" pin="2"/>
+<pinref part="C54" gate="G$1" pin="1"/>
+<wire x1="185.42" y1="22.86" x2="180.34" y2="22.86" width="0.1524" layer="91"/>
+<wire x1="180.34" y1="22.86" x2="180.34" y2="20.32" width="0.1524" layer="91"/>
+<wire x1="180.34" y1="22.86" x2="170.18" y2="22.86" width="0.1524" layer="91"/>
+<junction x="180.34" y="22.86"/>
+<label x="170.18" y="22.86" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="VS3" class="0">
 <segment>
-<pinref part="U4" gate="D" pin="OUT"/>
-<wire x1="294.64" y1="22.86" x2="294.64" y2="35.56" width="0.1524" layer="91"/>
-<pinref part="R7" gate="G$1" pin="2"/>
-<wire x1="294.64" y1="35.56" x2="297.18" y2="35.56" width="0.1524" layer="91"/>
-<wire x1="294.64" y1="22.86" x2="281.94" y2="22.86" width="0.1524" layer="91"/>
-<junction x="294.64" y="22.86"/>
-<label x="281.94" y="22.86" size="1.778" layer="95"/>
-</segment>
-<segment>
 <wire x1="91.44" y1="276.86" x2="91.44" y2="284.48" width="0.1524" layer="91"/>
 <label x="91.44" y="279.4" size="1.778" layer="95" rot="R90"/>
-<pinref part="J5" gate="1" pin="5"/>
+<pinref part="J6" gate="1" pin="5"/>
+</segment>
+<segment>
+<pinref part="R70" gate="G$1" pin="2"/>
+<pinref part="C59" gate="G$1" pin="1"/>
+<wire x1="271.78" y1="22.86" x2="266.7" y2="22.86" width="0.1524" layer="91"/>
+<wire x1="266.7" y1="22.86" x2="266.7" y2="20.32" width="0.1524" layer="91"/>
+<wire x1="266.7" y1="22.86" x2="256.54" y2="22.86" width="0.1524" layer="91"/>
+<junction x="266.7" y="22.86"/>
+<label x="256.54" y="22.86" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="AIN7P" class="0">
 <segment>
-<pinref part="R48" gate="G$1" pin="1"/>
-<wire x1="106.68" y1="203.2" x2="96.52" y2="203.2" width="0.1524" layer="91"/>
-<pinref part="J9" gate="1" pin="2"/>
+<pinref part="R64" gate="G$1" pin="1"/>
+<wire x1="116.84" y1="203.2" x2="96.52" y2="203.2" width="0.1524" layer="91"/>
+<pinref part="J10" gate="1" pin="2"/>
 <wire x1="96.52" y1="203.2" x2="96.52" y2="144.78" width="0.1524" layer="91"/>
-<label x="99.06" y="203.2" size="1.778" layer="95"/>
+<label x="106.68" y="203.2" size="1.778" layer="95"/>
 <label x="96.52" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
 <net name="AIN7N" class="0">
 <segment>
-<pinref part="R47" gate="G$1" pin="1"/>
-<wire x1="106.68" y1="195.58" x2="99.06" y2="195.58" width="0.1524" layer="91"/>
-<pinref part="J9" gate="1" pin="1"/>
+<pinref part="R63" gate="G$1" pin="1"/>
+<wire x1="116.84" y1="195.58" x2="99.06" y2="195.58" width="0.1524" layer="91"/>
+<pinref part="J10" gate="1" pin="1"/>
 <wire x1="99.06" y1="195.58" x2="99.06" y2="144.78" width="0.1524" layer="91"/>
-<label x="99.06" y="195.58" size="1.778" layer="95"/>
+<label x="106.68" y="195.58" size="1.778" layer="95"/>
 <label x="99.06" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
 <net name="AIN3P" class="0">
 <segment>
-<pinref part="R42" gate="G$1" pin="1"/>
-<wire x1="109.22" y1="223.52" x2="99.06" y2="223.52" width="0.1524" layer="91"/>
-<pinref part="J5" gate="1" pin="2"/>
+<pinref part="R56" gate="G$1" pin="1"/>
+<wire x1="119.38" y1="223.52" x2="99.06" y2="223.52" width="0.1524" layer="91"/>
+<pinref part="J6" gate="1" pin="2"/>
 <wire x1="99.06" y1="284.48" x2="99.06" y2="223.52" width="0.1524" layer="91"/>
 <label x="99.06" y="276.86" size="1.778" layer="95" rot="R90"/>
+<label x="106.68" y="223.52" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="AIN3N" class="0">
 <segment>
-<pinref part="R49" gate="G$1" pin="1"/>
-<wire x1="109.22" y1="215.9" x2="101.6" y2="215.9" width="0.1524" layer="91"/>
-<pinref part="J5" gate="1" pin="1"/>
+<pinref part="R55" gate="G$1" pin="1"/>
+<wire x1="119.38" y1="215.9" x2="101.6" y2="215.9" width="0.1524" layer="91"/>
+<pinref part="J6" gate="1" pin="1"/>
 <wire x1="101.6" y1="284.48" x2="101.6" y2="215.9" width="0.1524" layer="91"/>
 <label x="101.6" y="276.86" size="1.778" layer="95" rot="R90"/>
+<label x="106.68" y="215.9" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="AIN2P" class="0">
 <segment>
-<pinref part="R54" gate="G$1" pin="1"/>
+<pinref part="R53" gate="G$1" pin="1"/>
 <wire x1="149.86" y1="233.68" x2="144.78" y2="233.68" width="0.1524" layer="91"/>
-<pinref part="J4" gate="1" pin="2"/>
+<pinref part="J5" gate="1" pin="2"/>
 <wire x1="144.78" y1="233.68" x2="144.78" y2="284.48" width="0.1524" layer="91"/>
 <label x="144.78" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
 <net name="AIN2N" class="0">
 <segment>
-<pinref part="R55" gate="G$1" pin="1"/>
+<pinref part="R54" gate="G$1" pin="1"/>
 <wire x1="149.86" y1="226.06" x2="147.32" y2="226.06" width="0.1524" layer="91"/>
-<pinref part="J4" gate="1" pin="1"/>
+<pinref part="J5" gate="1" pin="1"/>
 <wire x1="147.32" y1="284.48" x2="147.32" y2="226.06" width="0.1524" layer="91"/>
 <label x="147.32" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
 <net name="AIN6P" class="0">
 <segment>
-<pinref part="R40" gate="G$1" pin="1"/>
+<pinref part="R61" gate="G$1" pin="1"/>
 <wire x1="149.86" y1="213.36" x2="142.24" y2="213.36" width="0.1524" layer="91"/>
-<pinref part="J8" gate="1" pin="2"/>
+<pinref part="J9" gate="1" pin="2"/>
 <wire x1="142.24" y1="213.36" x2="142.24" y2="144.78" width="0.1524" layer="91"/>
 <label x="142.24" y="213.36" size="1.778" layer="95"/>
 <label x="142.24" y="147.32" size="1.778" layer="95" rot="R90"/>
@@ -10086,9 +10349,9 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="AIN6N" class="0">
 <segment>
-<pinref part="R41" gate="G$1" pin="1"/>
+<pinref part="R62" gate="G$1" pin="1"/>
 <wire x1="149.86" y1="205.74" x2="144.78" y2="205.74" width="0.1524" layer="91"/>
-<pinref part="J8" gate="1" pin="1"/>
+<pinref part="J9" gate="1" pin="1"/>
 <wire x1="144.78" y1="144.78" x2="144.78" y2="205.74" width="0.1524" layer="91"/>
 <label x="144.78" y="205.74" size="1.778" layer="95"/>
 <label x="144.78" y="147.32" size="1.778" layer="95" rot="R90"/>
@@ -10096,28 +10359,30 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="AIN1N" class="0">
 <segment>
-<pinref part="R50" gate="G$1" pin="1"/>
-<wire x1="195.58" y1="231.14" x2="193.04" y2="231.14" width="0.1524" layer="91"/>
-<pinref part="J3" gate="1" pin="1"/>
+<pinref part="R51" gate="G$1" pin="1"/>
+<wire x1="203.2" y1="231.14" x2="193.04" y2="231.14" width="0.1524" layer="91"/>
+<pinref part="J4" gate="1" pin="1"/>
 <wire x1="193.04" y1="284.48" x2="193.04" y2="231.14" width="0.1524" layer="91"/>
 <label x="193.04" y="276.86" size="1.778" layer="95" rot="R90"/>
+<label x="195.58" y="231.14" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="AIN1P" class="0">
 <segment>
 <label x="190.5" y="276.86" size="1.778" layer="95" rot="R90"/>
-<pinref part="R51" gate="G$1" pin="1"/>
-<wire x1="195.58" y1="238.76" x2="190.5" y2="238.76" width="0.1524" layer="91"/>
-<pinref part="J3" gate="1" pin="2"/>
+<pinref part="R52" gate="G$1" pin="1"/>
+<wire x1="203.2" y1="238.76" x2="190.5" y2="238.76" width="0.1524" layer="91"/>
+<pinref part="J4" gate="1" pin="2"/>
 <wire x1="190.5" y1="238.76" x2="190.5" y2="284.48" width="0.1524" layer="91"/>
+<label x="195.58" y="238.76" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="AIN5P" class="0">
 <segment>
-<pinref part="R46" gate="G$1" pin="1"/>
+<pinref part="R60" gate="G$1" pin="1"/>
 <wire x1="185.42" y1="215.9" x2="195.58" y2="215.9" width="0.1524" layer="91"/>
 <label x="187.96" y="215.9" size="1.778" layer="95"/>
-<pinref part="J7" gate="1" pin="2"/>
+<pinref part="J8" gate="1" pin="2"/>
 <wire x1="185.42" y1="144.78" x2="185.42" y2="215.9" width="0.1524" layer="91"/>
 <label x="185.42" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -10126,8 +10391,8 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="231.14" y1="243.84" x2="246.38" y2="243.84" width="0.1524" layer="91"/>
 <label x="238.76" y="243.84" size="1.778" layer="95"/>
-<pinref part="R52" gate="G$1" pin="1"/>
-<pinref part="J2" gate="1" pin="2"/>
+<pinref part="R49" gate="G$1" pin="1"/>
+<pinref part="J3" gate="1" pin="2"/>
 <wire x1="231.14" y1="284.48" x2="231.14" y2="243.84" width="0.1524" layer="91"/>
 <label x="231.14" y="279.4" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -10136,8 +10401,8 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <wire x1="246.38" y1="236.22" x2="233.68" y2="236.22" width="0.1524" layer="91"/>
 <label x="238.76" y="236.22" size="1.778" layer="95"/>
-<pinref part="R53" gate="G$1" pin="1"/>
-<pinref part="J2" gate="1" pin="1"/>
+<pinref part="R50" gate="G$1" pin="1"/>
+<pinref part="J3" gate="1" pin="1"/>
 <wire x1="233.68" y1="284.48" x2="233.68" y2="236.22" width="0.1524" layer="91"/>
 <label x="233.68" y="279.4" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -10145,8 +10410,8 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="AIN4P" class="0">
 <segment>
 <label x="231.14" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="R43" gate="G$1" pin="1"/>
-<pinref part="J6" gate="1" pin="2"/>
+<pinref part="R57" gate="G$1" pin="1"/>
+<pinref part="J7" gate="1" pin="2"/>
 <wire x1="236.22" y1="195.58" x2="231.14" y2="195.58" width="0.1524" layer="91"/>
 <wire x1="231.14" y1="195.58" x2="231.14" y2="144.78" width="0.1524" layer="91"/>
 <label x="228.6" y="195.58" size="1.778" layer="95"/>
@@ -10155,16 +10420,16 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="AIN4N" class="0">
 <segment>
 <label x="233.68" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="R44" gate="G$1" pin="1"/>
+<pinref part="R58" gate="G$1" pin="1"/>
 <wire x1="236.22" y1="187.96" x2="233.68" y2="187.96" width="0.1524" layer="91"/>
-<pinref part="J6" gate="1" pin="1"/>
+<pinref part="J7" gate="1" pin="1"/>
 <wire x1="233.68" y1="144.78" x2="233.68" y2="187.96" width="0.1524" layer="91"/>
 <label x="233.68" y="187.96" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="ADCCLK" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="XTAL1/CLKIN"/>
+<pinref part="U4" gate="G$1" pin="XTAL1/CLKIN"/>
 <wire x1="304.8" y1="215.9" x2="314.96" y2="215.9" width="0.1524" layer="91"/>
 <label x="309.88" y="215.9" size="1.778" layer="95"/>
 </segment>
@@ -10176,7 +10441,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="ADCCS" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="!CS"/>
+<pinref part="U4" gate="G$1" pin="!CS"/>
 <wire x1="304.8" y1="220.98" x2="317.5" y2="220.98" width="0.1524" layer="91"/>
 <label x="307.34" y="220.98" size="1.778" layer="95"/>
 </segment>
@@ -10188,7 +10453,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="ADCRDY" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="!DRDY"/>
+<pinref part="U4" gate="G$1" pin="!DRDY"/>
 <wire x1="304.8" y1="223.52" x2="317.5" y2="223.52" width="0.1524" layer="91"/>
 <label x="307.34" y="223.52" size="1.778" layer="95"/>
 </segment>
@@ -10200,7 +10465,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="SPIOTX" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="DIN"/>
+<pinref part="U4" gate="G$1" pin="DIN"/>
 <wire x1="304.8" y1="231.14" x2="317.5" y2="231.14" width="0.1524" layer="91"/>
 <label x="307.34" y="231.14" size="1.778" layer="95"/>
 </segment>
@@ -10210,14 +10475,14 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="335.28" y="220.98" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="DIN"/>
-<wire x1="419.1" y1="119.38" x2="431.8" y2="119.38" width="0.1524" layer="91"/>
-<label x="421.64" y="119.38" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="DIN"/>
+<wire x1="403.86" y1="119.38" x2="416.56" y2="119.38" width="0.1524" layer="91"/>
+<label x="406.4" y="119.38" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="SPIOCLK" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="SCLK"/>
+<pinref part="U4" gate="G$1" pin="SCLK"/>
 <wire x1="304.8" y1="226.06" x2="317.5" y2="226.06" width="0.1524" layer="91"/>
 <label x="307.34" y="226.06" size="1.778" layer="95"/>
 </segment>
@@ -10227,14 +10492,14 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="335.28" y="223.52" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="SCLK"/>
-<wire x1="419.1" y1="121.92" x2="431.8" y2="121.92" width="0.1524" layer="91"/>
-<label x="421.64" y="121.92" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="SCLK"/>
+<wire x1="403.86" y1="121.92" x2="416.56" y2="121.92" width="0.1524" layer="91"/>
+<label x="406.4" y="121.92" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="SPIORX" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="DOUT"/>
+<pinref part="U4" gate="G$1" pin="DOUT"/>
 <wire x1="304.8" y1="228.6" x2="317.5" y2="228.6" width="0.1524" layer="91"/>
 <label x="307.34" y="228.6" size="1.778" layer="95"/>
 </segment>
@@ -10251,9 +10516,9 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="335.28" y="205.74" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="!SYNC"/>
-<label x="421.64" y="116.84" size="1.778" layer="95"/>
-<wire x1="419.1" y1="116.84" x2="431.8" y2="116.84" width="0.1524" layer="91"/>
+<pinref part="U6" gate="A" pin="!SYNC"/>
+<label x="406.4" y="116.84" size="1.778" layer="95"/>
+<wire x1="403.86" y1="116.84" x2="416.56" y2="116.84" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="LDAC" class="0">
@@ -10263,16 +10528,16 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="335.28" y="203.2" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="!LDAC"/>
-<label x="421.64" y="114.3" size="1.778" layer="95"/>
-<wire x1="419.1" y1="114.3" x2="431.8" y2="114.3" width="0.1524" layer="91"/>
+<pinref part="U6" gate="A" pin="!LDAC"/>
+<label x="406.4" y="114.3" size="1.778" layer="95"/>
+<wire x1="403.86" y1="114.3" x2="416.56" y2="114.3" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="DACRST" class="0">
 <segment>
-<pinref part="U5" gate="A" pin="!CLR"/>
-<label x="421.64" y="111.76" size="1.778" layer="95"/>
-<wire x1="419.1" y1="111.76" x2="431.8" y2="111.76" width="0.1524" layer="91"/>
+<pinref part="U6" gate="A" pin="!CLR"/>
+<label x="406.4" y="111.76" size="1.778" layer="95"/>
+<wire x1="403.86" y1="111.76" x2="416.56" y2="111.76" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="U$1" gate="G$1" pin="GP20"/>
@@ -10320,7 +10585,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pinref part="GND16" gate="1" pin="GND"/>
 </segment>
 <segment>
-<pinref part="U3" gate="G$1" pin="DGND"/>
+<pinref part="U4" gate="G$1" pin="DGND"/>
 <wire x1="304.8" y1="236.22" x2="320.04" y2="236.22" width="0.1524" layer="91"/>
 <wire x1="320.04" y1="236.22" x2="320.04" y2="231.14" width="0.1524" layer="91"/>
 <wire x1="320.04" y1="231.14" x2="325.12" y2="231.14" width="0.1524" layer="91"/>
@@ -10335,18 +10600,19 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pinref part="GND5" gate="1" pin="GND"/>
 </segment>
 <segment>
-<wire x1="15.24" y1="58.42" x2="22.86" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="-27.94" y1="68.58" x2="-22.86" y2="68.58" width="0.1524" layer="91"/>
 <pinref part="C5" gate="G$1" pin="2"/>
-<pinref part="PS1" gate="G$1" pin="GND"/>
 <pinref part="GND8" gate="1" pin="GND"/>
-<junction x="15.24" y="58.42"/>
+<junction x="-27.94" y="68.58"/>
+<pinref part="PS1" gate="G$1" pin="-VIN"/>
+<wire x1="-5.08" y1="68.58" x2="-22.86" y2="68.58" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="R2" gate="G$1" pin="2"/>
 <pinref part="GND9" gate="1" pin="GND"/>
-<pinref part="R5" gate="G$1" pin="2"/>
-<wire x1="396.24" y1="246.38" x2="396.24" y2="238.76" width="0.1524" layer="91"/>
-<junction x="396.24" y="238.76"/>
+<pinref part="R3" gate="G$1" pin="2"/>
+<wire x1="388.62" y1="160.02" x2="388.62" y2="152.4" width="0.1524" layer="91"/>
+<junction x="388.62" y="152.4"/>
 </segment>
 <segment>
 <pinref part="EARTH-GND" gate="J1" pin="2"/>
@@ -10356,85 +10622,85 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="VIN-" class="0">
 <segment>
-<label x="88.9" y="48.26" size="1.778" layer="95"/>
-<wire x1="86.36" y1="48.26" x2="83.82" y2="48.26" width="0.1524" layer="91"/>
-<pinref part="L2" gate="G$1" pin="2"/>
+<label x="66.04" y="58.42" size="1.778" layer="95"/>
+<wire x1="63.5" y1="58.42" x2="60.96" y2="58.42" width="0.1524" layer="91"/>
+<pinref part="L3" gate="G$1" pin="2"/>
 <pinref part="C6" gate="G$1" pin="1"/>
-<wire x1="86.36" y1="48.26" x2="86.36" y2="45.72" width="0.1524" layer="91"/>
+<wire x1="63.5" y1="58.42" x2="63.5" y2="55.88" width="0.1524" layer="91"/>
 <pinref part="C8" gate="G$1" pin="1"/>
-<wire x1="86.36" y1="48.26" x2="93.98" y2="48.26" width="0.1524" layer="91"/>
-<junction x="86.36" y="48.26"/>
-<wire x1="93.98" y1="48.26" x2="101.6" y2="48.26" width="0.1524" layer="91"/>
-<junction x="93.98" y="48.26"/>
+<wire x1="63.5" y1="58.42" x2="71.12" y2="58.42" width="0.1524" layer="91"/>
+<junction x="63.5" y="58.42"/>
+<wire x1="71.12" y1="58.42" x2="78.74" y2="58.42" width="0.1524" layer="91"/>
+<junction x="71.12" y="58.42"/>
 <pinref part="U2" gate="G$1" pin="IN"/>
-<wire x1="104.14" y1="40.64" x2="101.6" y2="40.64" width="0.1524" layer="91"/>
-<wire x1="101.6" y1="40.64" x2="101.6" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="81.28" y1="50.8" x2="78.74" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="78.74" y1="50.8" x2="78.74" y2="58.42" width="0.1524" layer="91"/>
 <pinref part="U2" gate="G$1" pin="SD*"/>
-<wire x1="104.14" y1="38.1" x2="101.6" y2="38.1" width="0.1524" layer="91"/>
-<wire x1="101.6" y1="38.1" x2="101.6" y2="40.64" width="0.1524" layer="91"/>
-<junction x="101.6" y="40.64"/>
+<wire x1="81.28" y1="48.26" x2="78.74" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="78.74" y1="48.26" x2="78.74" y2="50.8" width="0.1524" layer="91"/>
+<junction x="78.74" y="50.8"/>
 </segment>
 </net>
 <net name="VIN+" class="0">
 <segment>
-<wire x1="83.82" y1="76.2" x2="86.36" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="86.36" y1="76.2" x2="93.98" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="93.98" y1="76.2" x2="93.98" y2="73.66" width="0.1524" layer="91"/>
+<wire x1="60.96" y1="86.36" x2="63.5" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="63.5" y1="86.36" x2="71.12" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="71.12" y1="86.36" x2="71.12" y2="83.82" width="0.1524" layer="91"/>
 <pinref part="C2" gate="G$1" pin="1"/>
-<label x="86.36" y="76.2" size="1.778" layer="95"/>
+<label x="63.5" y="86.36" size="1.778" layer="95"/>
 <pinref part="L1" gate="G$1" pin="2"/>
 <pinref part="C1" gate="G$1" pin="1"/>
-<wire x1="86.36" y1="76.2" x2="86.36" y2="73.66" width="0.1524" layer="91"/>
-<junction x="86.36" y="76.2"/>
-<junction x="93.98" y="76.2"/>
+<wire x1="63.5" y1="86.36" x2="63.5" y2="83.82" width="0.1524" layer="91"/>
+<junction x="63.5" y="86.36"/>
+<junction x="71.12" y="86.36"/>
 <pinref part="U1" gate="A" pin="INPUT"/>
-<wire x1="104.14" y1="76.2" x2="101.6" y2="76.2" width="0.1524" layer="91"/>
+<wire x1="81.28" y1="86.36" x2="78.74" y2="86.36" width="0.1524" layer="91"/>
 <pinref part="U1" gate="A" pin="!SHUTDOWN"/>
-<wire x1="101.6" y1="76.2" x2="93.98" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="104.14" y1="83.82" x2="101.6" y2="83.82" width="0.1524" layer="91"/>
-<wire x1="101.6" y1="83.82" x2="101.6" y2="76.2" width="0.1524" layer="91"/>
-<junction x="101.6" y="76.2"/>
+<wire x1="78.74" y1="86.36" x2="71.12" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="81.28" y1="93.98" x2="78.74" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="78.74" y1="93.98" x2="78.74" y2="86.36" width="0.1524" layer="91"/>
+<junction x="78.74" y="86.36"/>
 </segment>
 </net>
 <net name="-9V" class="0">
 <segment>
-<pinref part="L2" gate="G$1" pin="1"/>
-<wire x1="50.8" y1="58.42" x2="50.8" y2="48.26" width="0.1524" layer="91"/>
-<wire x1="50.8" y1="48.26" x2="55.88" y2="48.26" width="0.1524" layer="91"/>
-<wire x1="55.88" y1="48.26" x2="66.04" y2="48.26" width="0.1524" layer="91"/>
-<wire x1="66.04" y1="48.26" x2="68.58" y2="48.26" width="0.1524" layer="91"/>
-<wire x1="48.26" y1="58.42" x2="50.8" y2="58.42" width="0.1524" layer="91"/>
-<pinref part="PS1" gate="G$1" pin="-VO"/>
-<label x="50.8" y="48.26" size="1.778" layer="95"/>
+<pinref part="L3" gate="G$1" pin="1"/>
+<wire x1="27.94" y1="68.58" x2="27.94" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="27.94" y1="58.42" x2="33.02" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="33.02" y1="58.42" x2="43.18" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="58.42" x2="45.72" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="25.4" y1="68.58" x2="27.94" y2="68.58" width="0.1524" layer="91"/>
+<label x="27.94" y="58.42" size="1.778" layer="95"/>
 <pinref part="C9" gate="G$1" pin="2"/>
-<wire x1="66.04" y1="50.8" x2="66.04" y2="48.26" width="0.1524" layer="91"/>
-<junction x="66.04" y="48.26"/>
+<wire x1="43.18" y1="60.96" x2="43.18" y2="58.42" width="0.1524" layer="91"/>
+<junction x="43.18" y="58.42"/>
 <pinref part="C7" gate="G$1" pin="2"/>
-<wire x1="55.88" y1="50.8" x2="55.88" y2="48.26" width="0.1524" layer="91"/>
-<junction x="55.88" y="48.26"/>
+<wire x1="33.02" y1="60.96" x2="33.02" y2="58.42" width="0.1524" layer="91"/>
+<junction x="33.02" y="58.42"/>
+<pinref part="PS1" gate="G$1" pin="-VOUT"/>
 </segment>
 </net>
 <net name="+9V" class="0">
 <segment>
 <pinref part="L1" gate="G$1" pin="1"/>
-<wire x1="50.8" y1="68.58" x2="50.8" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="50.8" y1="76.2" x2="55.88" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="55.88" y1="76.2" x2="66.04" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="66.04" y1="76.2" x2="68.58" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="48.26" y1="68.58" x2="50.8" y2="68.58" width="0.1524" layer="91"/>
-<pinref part="PS1" gate="G$1" pin="+VO"/>
-<label x="50.8" y="76.2" size="1.778" layer="95"/>
+<wire x1="27.94" y1="78.74" x2="27.94" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="27.94" y1="86.36" x2="33.02" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="33.02" y1="86.36" x2="43.18" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="86.36" x2="45.72" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="25.4" y1="78.74" x2="27.94" y2="78.74" width="0.1524" layer="91"/>
+<label x="27.94" y="86.36" size="1.778" layer="95"/>
 <pinref part="C3" gate="G$1" pin="1"/>
-<wire x1="55.88" y1="76.2" x2="55.88" y2="73.66" width="0.1524" layer="91"/>
-<junction x="55.88" y="76.2"/>
+<wire x1="33.02" y1="86.36" x2="33.02" y2="83.82" width="0.1524" layer="91"/>
+<junction x="33.02" y="86.36"/>
 <pinref part="C4" gate="G$1" pin="1"/>
-<wire x1="66.04" y1="76.2" x2="66.04" y2="73.66" width="0.1524" layer="91"/>
-<junction x="66.04" y="76.2"/>
+<wire x1="43.18" y1="86.36" x2="43.18" y2="83.82" width="0.1524" layer="91"/>
+<junction x="43.18" y="86.36"/>
+<pinref part="PS1" gate="G$1" pin="+VOUT"/>
 </segment>
 </net>
 <net name="ADCSYNC" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="!SYNC!/!RESET"/>
+<pinref part="U4" gate="G$1" pin="!SYNC!/!RESET"/>
 <wire x1="304.8" y1="208.28" x2="320.04" y2="208.28" width="0.1524" layer="91"/>
 <label x="312.42" y="208.28" size="1.778" layer="95"/>
 </segment>
@@ -10447,7 +10713,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="N$2" class="0">
 <segment>
 <pinref part="C24" gate="G$1" pin="1"/>
-<pinref part="U3" gate="G$1" pin="CAP"/>
+<pinref part="U4" gate="G$1" pin="CAP"/>
 <wire x1="309.88" y1="203.2" x2="304.8" y2="203.2" width="0.1524" layer="91"/>
 </segment>
 </net>
@@ -10494,29 +10760,29 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </segment>
 <segment>
 <pinref part="R2" gate="G$1" pin="1"/>
-<wire x1="406.4" y1="238.76" x2="416.56" y2="238.76" width="0.1524" layer="91"/>
-<label x="408.94" y="238.76" size="1.778" layer="95"/>
+<wire x1="398.78" y1="152.4" x2="408.94" y2="152.4" width="0.1524" layer="91"/>
+<label x="401.32" y="152.4" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C17" gate="G$1" pin="2"/>
-<pinref part="C18" gate="G$1" pin="2"/>
+<pinref part="C15" gate="G$1" pin="2"/>
+<pinref part="C22" gate="G$1" pin="2"/>
 <wire x1="48.26" y1="170.18" x2="38.1" y2="170.18" width="0.1524" layer="91"/>
 <pinref part="C16" gate="G$1" pin="2"/>
 <wire x1="38.1" y1="170.18" x2="25.4" y2="170.18" width="0.1524" layer="91"/>
 <junction x="38.1" y="170.18"/>
-<pinref part="C22" gate="G$1" pin="2"/>
+<pinref part="C17" gate="G$1" pin="2"/>
 <wire x1="25.4" y1="170.18" x2="15.24" y2="170.18" width="0.1524" layer="91"/>
 <junction x="25.4" y="170.18"/>
 <label x="27.94" y="170.18" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C21" gate="G$1" pin="2"/>
 <pinref part="C20" gate="G$1" pin="2"/>
+<pinref part="C19" gate="G$1" pin="2"/>
 <wire x1="48.26" y1="259.08" x2="38.1" y2="259.08" width="0.1524" layer="91"/>
-<pinref part="C23" gate="G$1" pin="2"/>
+<pinref part="C21" gate="G$1" pin="2"/>
 <wire x1="38.1" y1="259.08" x2="25.4" y2="259.08" width="0.1524" layer="91"/>
 <junction x="38.1" y="259.08"/>
-<pinref part="C19" gate="G$1" pin="2"/>
+<pinref part="C18" gate="G$1" pin="2"/>
 <wire x1="25.4" y1="259.08" x2="15.24" y2="259.08" width="0.1524" layer="91"/>
 <junction x="25.4" y="259.08"/>
 <label x="27.94" y="259.08" size="1.778" layer="95"/>
@@ -10524,9 +10790,9 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="5VD" class="0">
 <segment>
-<pinref part="C39" gate="G$1" pin="1"/>
+<pinref part="C38" gate="G$1" pin="1"/>
 <wire x1="68.58" y1="185.42" x2="68.58" y2="187.96" width="0.1524" layer="91"/>
-<pinref part="R36" gate="G$1" pin="2"/>
+<pinref part="R43" gate="G$1" pin="2"/>
 <wire x1="68.58" y1="187.96" x2="76.2" y2="187.96" width="0.1524" layer="91"/>
 <wire x1="68.58" y1="187.96" x2="60.96" y2="187.96" width="0.1524" layer="91"/>
 <junction x="68.58" y="187.96"/>
@@ -10535,61 +10801,61 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <segment>
 <pinref part="C37" gate="G$1" pin="1"/>
 <wire x1="114.3" y1="185.42" x2="114.3" y2="187.96" width="0.1524" layer="91"/>
-<pinref part="R38" gate="G$1" pin="2"/>
+<pinref part="R44" gate="G$1" pin="2"/>
 <wire x1="114.3" y1="187.96" x2="121.92" y2="187.96" width="0.1524" layer="91"/>
 <wire x1="114.3" y1="187.96" x2="106.68" y2="187.96" width="0.1524" layer="91"/>
 <junction x="114.3" y="187.96"/>
 <label x="109.22" y="187.96" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C29" gate="G$1" pin="1"/>
+<pinref part="C28" gate="G$1" pin="1"/>
 <wire x1="68.58" y1="269.24" x2="68.58" y2="271.78" width="0.1524" layer="91"/>
-<pinref part="R24" gate="G$1" pin="2"/>
+<pinref part="R28" gate="G$1" pin="2"/>
 <wire x1="68.58" y1="271.78" x2="76.2" y2="271.78" width="0.1524" layer="91"/>
 <wire x1="68.58" y1="271.78" x2="60.96" y2="271.78" width="0.1524" layer="91"/>
 <junction x="68.58" y="271.78"/>
 <label x="63.5" y="271.78" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C38" gate="G$1" pin="1"/>
+<pinref part="C36" gate="G$1" pin="1"/>
 <wire x1="160.02" y1="185.42" x2="160.02" y2="187.96" width="0.1524" layer="91"/>
-<pinref part="R37" gate="G$1" pin="2"/>
+<pinref part="R42" gate="G$1" pin="2"/>
 <wire x1="160.02" y1="187.96" x2="167.64" y2="187.96" width="0.1524" layer="91"/>
 <wire x1="160.02" y1="187.96" x2="152.4" y2="187.96" width="0.1524" layer="91"/>
 <junction x="160.02" y="187.96"/>
 <label x="154.94" y="187.96" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C36" gate="G$1" pin="1"/>
+<pinref part="C35" gate="G$1" pin="1"/>
 <wire x1="205.74" y1="182.88" x2="205.74" y2="185.42" width="0.1524" layer="91"/>
-<pinref part="R35" gate="G$1" pin="2"/>
+<pinref part="R41" gate="G$1" pin="2"/>
 <wire x1="205.74" y1="185.42" x2="213.36" y2="185.42" width="0.1524" layer="91"/>
 <wire x1="205.74" y1="185.42" x2="198.12" y2="185.42" width="0.1524" layer="91"/>
 <junction x="205.74" y="185.42"/>
 <label x="200.66" y="185.42" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C35" gate="G$1" pin="1"/>
+<pinref part="C34" gate="G$1" pin="1"/>
 <wire x1="208.28" y1="269.24" x2="208.28" y2="271.78" width="0.1524" layer="91"/>
-<pinref part="R33" gate="G$1" pin="2"/>
+<pinref part="R39" gate="G$1" pin="2"/>
 <wire x1="208.28" y1="271.78" x2="215.9" y2="271.78" width="0.1524" layer="91"/>
 <wire x1="208.28" y1="271.78" x2="200.66" y2="271.78" width="0.1524" layer="91"/>
 <junction x="208.28" y="271.78"/>
 <label x="203.2" y="271.78" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C33" gate="G$1" pin="1"/>
+<pinref part="C32" gate="G$1" pin="1"/>
 <wire x1="165.1" y1="266.7" x2="165.1" y2="269.24" width="0.1524" layer="91"/>
-<pinref part="R32" gate="G$1" pin="2"/>
+<pinref part="R34" gate="G$1" pin="2"/>
 <wire x1="165.1" y1="269.24" x2="172.72" y2="269.24" width="0.1524" layer="91"/>
 <wire x1="165.1" y1="269.24" x2="157.48" y2="269.24" width="0.1524" layer="91"/>
 <junction x="165.1" y="269.24"/>
 <label x="160.02" y="269.24" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C34" gate="G$1" pin="1"/>
+<pinref part="C33" gate="G$1" pin="1"/>
 <wire x1="116.84" y1="266.7" x2="116.84" y2="269.24" width="0.1524" layer="91"/>
-<pinref part="R31" gate="G$1" pin="2"/>
+<pinref part="R33" gate="G$1" pin="2"/>
 <wire x1="116.84" y1="269.24" x2="124.46" y2="269.24" width="0.1524" layer="91"/>
 <wire x1="116.84" y1="269.24" x2="109.22" y2="269.24" width="0.1524" layer="91"/>
 <junction x="116.84" y="269.24"/>
@@ -10601,25 +10867,25 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="408.94" y="231.14" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C17" gate="G$1" pin="1"/>
-<pinref part="C18" gate="G$1" pin="1"/>
+<pinref part="C15" gate="G$1" pin="1"/>
+<pinref part="C22" gate="G$1" pin="1"/>
 <wire x1="48.26" y1="177.8" x2="38.1" y2="177.8" width="0.1524" layer="91"/>
 <pinref part="C16" gate="G$1" pin="1"/>
 <wire x1="38.1" y1="177.8" x2="25.4" y2="177.8" width="0.1524" layer="91"/>
 <junction x="38.1" y="177.8"/>
-<pinref part="C22" gate="G$1" pin="1"/>
+<pinref part="C17" gate="G$1" pin="1"/>
 <wire x1="25.4" y1="177.8" x2="15.24" y2="177.8" width="0.1524" layer="91"/>
 <junction x="25.4" y="177.8"/>
 <label x="27.94" y="177.8" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="C21" gate="G$1" pin="1"/>
 <pinref part="C20" gate="G$1" pin="1"/>
+<pinref part="C19" gate="G$1" pin="1"/>
 <wire x1="48.26" y1="266.7" x2="38.1" y2="266.7" width="0.1524" layer="91"/>
-<pinref part="C23" gate="G$1" pin="1"/>
+<pinref part="C21" gate="G$1" pin="1"/>
 <wire x1="38.1" y1="266.7" x2="25.4" y2="266.7" width="0.1524" layer="91"/>
 <junction x="38.1" y="266.7"/>
-<pinref part="C19" gate="G$1" pin="1"/>
+<pinref part="C18" gate="G$1" pin="1"/>
 <wire x1="25.4" y1="266.7" x2="15.24" y2="266.7" width="0.1524" layer="91"/>
 <junction x="25.4" y="266.7"/>
 <label x="27.94" y="266.7" size="1.778" layer="95"/>
@@ -10628,12 +10894,12 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="N$3" class="0">
 <segment>
 <pinref part="Q7" gate="G$1" pin="B"/>
-<pinref part="R29" gate="G$1" pin="1"/>
+<pinref part="R32" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="R6" class="0">
 <segment>
-<pinref part="R29" gate="G$1" pin="2"/>
+<pinref part="R32" gate="G$1" pin="2"/>
 <wire x1="106.68" y1="167.64" x2="101.6" y2="167.64" width="0.1524" layer="91"/>
 <label x="101.6" y="167.64" size="1.778" layer="95"/>
 </segment>
@@ -10645,7 +10911,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="R7" class="0">
 <segment>
-<pinref part="R27" gate="G$1" pin="2"/>
+<pinref part="R30" gate="G$1" pin="2"/>
 <label x="55.88" y="167.64" size="1.778" layer="95"/>
 <wire x1="60.96" y1="167.64" x2="53.34" y2="167.64" width="0.1524" layer="91"/>
 </segment>
@@ -10658,7 +10924,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="N$4" class="0">
 <segment>
 <pinref part="Q8" gate="G$1" pin="B"/>
-<pinref part="R27" gate="G$1" pin="1"/>
+<pinref part="R30" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="3V3D" class="0">
@@ -10668,7 +10934,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="391.16" y="220.98" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U3" gate="G$1" pin="DVDD"/>
+<pinref part="U4" gate="G$1" pin="DVDD"/>
 <wire x1="304.8" y1="238.76" x2="327.66" y2="238.76" width="0.1524" layer="91"/>
 <label x="307.34" y="238.76" size="1.778" layer="95"/>
 <pinref part="C25" gate="G$1" pin="1"/>
@@ -10676,52 +10942,52 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="2V5REF" class="0">
 <segment>
-<pinref part="U5" gate="A" pin="VREFIN/OUT"/>
-<wire x1="419.1" y1="124.46" x2="434.34" y2="124.46" width="0.1524" layer="91"/>
-<label x="421.64" y="124.46" size="1.778" layer="95"/>
-<pinref part="C30" gate="G$1" pin="1"/>
-<wire x1="434.34" y1="124.46" x2="434.34" y2="104.14" width="0.1524" layer="91"/>
-<junction x="434.34" y="124.46"/>
-<wire x1="434.34" y1="104.14" x2="416.56" y2="104.14" width="0.1524" layer="91"/>
-<pinref part="R4" gate="G$1" pin="2"/>
+<pinref part="U6" gate="A" pin="VREFIN/OUT"/>
+<wire x1="403.86" y1="124.46" x2="419.1" y2="124.46" width="0.1524" layer="91"/>
+<label x="406.4" y="124.46" size="1.778" layer="95"/>
+<pinref part="C29" gate="G$1" pin="1"/>
+<wire x1="419.1" y1="124.46" x2="419.1" y2="104.14" width="0.1524" layer="91"/>
+<junction x="419.1" y="124.46"/>
+<wire x1="419.1" y1="104.14" x2="401.32" y2="104.14" width="0.1524" layer="91"/>
+<pinref part="R46" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$5" class="0">
 <segment>
 <pinref part="Q1" gate="G$1" pin="B"/>
-<pinref part="R18" gate="G$1" pin="1"/>
+<pinref part="R23" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$6" class="0">
 <segment>
 <pinref part="Q6" gate="G$1" pin="B"/>
-<pinref part="R30" gate="G$1" pin="1"/>
+<pinref part="R31" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$7" class="0">
 <segment>
 <pinref part="Q5" gate="G$1" pin="B"/>
-<pinref part="R28" gate="G$1" pin="1"/>
+<pinref part="R29" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="K5P" class="0">
 <segment>
-<pinref part="C38" gate="G$1" pin="2"/>
-<pinref part="R37" gate="G$1" pin="1"/>
+<pinref part="C36" gate="G$1" pin="2"/>
+<pinref part="R42" gate="G$1" pin="1"/>
 <wire x1="167.64" y1="177.8" x2="160.02" y2="177.8" width="0.1524" layer="91"/>
 <wire x1="167.64" y1="177.8" x2="182.88" y2="177.8" width="0.1524" layer="91"/>
 <junction x="167.64" y="177.8"/>
 <label x="175.26" y="177.8" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="J7" gate="1" pin="3"/>
+<pinref part="J8" gate="1" pin="3"/>
 <wire x1="182.88" y1="144.78" x2="182.88" y2="154.94" width="0.1524" layer="91"/>
 <label x="182.88" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
 <net name="R5" class="0">
 <segment>
-<pinref part="R30" gate="G$1" pin="2"/>
+<pinref part="R31" gate="G$1" pin="2"/>
 <label x="147.32" y="167.64" size="1.778" layer="95"/>
 <wire x1="152.4" y1="167.64" x2="147.32" y2="167.64" width="0.1524" layer="91"/>
 </segment>
@@ -10733,7 +10999,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="R4" class="0">
 <segment>
-<pinref part="R28" gate="G$1" pin="2"/>
+<pinref part="R29" gate="G$1" pin="2"/>
 <label x="193.04" y="165.1" size="1.778" layer="95"/>
 <wire x1="198.12" y1="165.1" x2="190.5" y2="165.1" width="0.1524" layer="91"/>
 </segment>
@@ -10746,12 +11012,12 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="N$8" class="0">
 <segment>
 <pinref part="Q4" gate="G$1" pin="B"/>
-<pinref part="R15" gate="G$1" pin="1"/>
+<pinref part="R17" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="R0" class="0">
 <segment>
-<pinref part="R15" gate="G$1" pin="2"/>
+<pinref part="R17" gate="G$1" pin="2"/>
 <label x="195.58" y="251.46" size="1.778" layer="95"/>
 <wire x1="200.66" y1="251.46" x2="195.58" y2="251.46" width="0.1524" layer="91"/>
 </segment>
@@ -10764,12 +11030,12 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="N$9" class="0">
 <segment>
 <pinref part="Q2" gate="G$1" pin="B"/>
-<pinref part="R14" gate="G$1" pin="1"/>
+<pinref part="R16" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="R1" class="0">
 <segment>
-<pinref part="R14" gate="G$1" pin="2"/>
+<pinref part="R16" gate="G$1" pin="2"/>
 <label x="152.4" y="248.92" size="1.778" layer="95"/>
 <wire x1="157.48" y1="248.92" x2="149.86" y2="248.92" width="0.1524" layer="91"/>
 </segment>
@@ -10782,12 +11048,12 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="N$11" class="0">
 <segment>
 <pinref part="Q3" gate="G$1" pin="B"/>
-<pinref part="R16" gate="G$1" pin="1"/>
+<pinref part="R18" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="R2" class="0">
 <segment>
-<pinref part="R16" gate="G$1" pin="2"/>
+<pinref part="R18" gate="G$1" pin="2"/>
 <label x="104.14" y="248.92" size="1.778" layer="95"/>
 <wire x1="109.22" y1="248.92" x2="104.14" y2="248.92" width="0.1524" layer="91"/>
 </segment>
@@ -10799,7 +11065,7 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="R3" class="0">
 <segment>
-<pinref part="R18" gate="G$1" pin="2"/>
+<pinref part="R23" gate="G$1" pin="2"/>
 <label x="55.88" y="251.46" size="1.778" layer="95"/>
 <wire x1="60.96" y1="251.46" x2="53.34" y2="251.46" width="0.1524" layer="91"/>
 </segment>
@@ -10811,30 +11077,30 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="K0P" class="0">
 <segment>
-<pinref part="C35" gate="G$1" pin="2"/>
-<pinref part="R33" gate="G$1" pin="1"/>
+<pinref part="C34" gate="G$1" pin="2"/>
+<pinref part="R39" gate="G$1" pin="1"/>
 <wire x1="215.9" y1="261.62" x2="208.28" y2="261.62" width="0.1524" layer="91"/>
 <wire x1="215.9" y1="261.62" x2="226.06" y2="261.62" width="0.1524" layer="91"/>
 <junction x="215.9" y="261.62"/>
 <label x="223.52" y="261.62" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="J2" gate="1" pin="3"/>
+<pinref part="J3" gate="1" pin="3"/>
 <wire x1="228.6" y1="284.48" x2="228.6" y2="276.86" width="0.1524" layer="91"/>
 <label x="228.6" y="284.48" size="1.778" layer="95" rot="MR270"/>
 </segment>
 </net>
 <net name="K1P" class="0">
 <segment>
-<pinref part="C33" gate="G$1" pin="2"/>
-<pinref part="R32" gate="G$1" pin="1"/>
+<pinref part="C32" gate="G$1" pin="2"/>
+<pinref part="R34" gate="G$1" pin="1"/>
 <wire x1="172.72" y1="259.08" x2="165.1" y2="259.08" width="0.1524" layer="91"/>
 <wire x1="172.72" y1="259.08" x2="187.96" y2="259.08" width="0.1524" layer="91"/>
 <junction x="172.72" y="259.08"/>
 <label x="182.88" y="259.08" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="J3" gate="1" pin="3"/>
+<pinref part="J4" gate="1" pin="3"/>
 <wire x1="187.96" y1="284.48" x2="187.96" y2="279.4" width="0.1524" layer="91"/>
 <label x="187.96" y="279.4" size="1.778" layer="95" rot="R90"/>
 </segment>
@@ -10847,21 +11113,21 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <pinref part="R1" gate="G$1" pin="2"/>
 </segment>
 <segment>
-<wire x1="22.86" y1="68.58" x2="15.24" y2="68.58" width="0.1524" layer="91"/>
+<wire x1="-25.4" y1="78.74" x2="-27.94" y2="78.74" width="0.1524" layer="91"/>
 <pinref part="C5" gate="G$1" pin="1"/>
-<wire x1="15.24" y1="68.58" x2="7.62" y2="68.58" width="0.1524" layer="91"/>
-<wire x1="15.24" y1="66.04" x2="15.24" y2="68.58" width="0.1524" layer="91"/>
-<junction x="15.24" y="68.58"/>
-<pinref part="PS1" gate="G$1" pin="VIN"/>
-<label x="7.62" y="68.58" size="1.778" layer="95"/>
+<wire x1="-27.94" y1="78.74" x2="-35.56" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="-27.94" y1="76.2" x2="-27.94" y2="78.74" width="0.1524" layer="91"/>
+<junction x="-27.94" y="78.74"/>
+<label x="-35.56" y="78.74" size="1.778" layer="95"/>
+<pinref part="L2" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$12" class="0">
 <segment>
-<pinref part="R6" gate="G$1" pin="2"/>
-<pinref part="U4" gate="A" pin="-IN"/>
+<pinref part="R4" gate="G$1" pin="2"/>
+<pinref part="U5" gate="A" pin="-IN"/>
 <wire x1="317.5" y1="111.76" x2="312.42" y2="111.76" width="0.1524" layer="91"/>
-<pinref part="R10" gate="G$1" pin="1"/>
+<pinref part="R8" gate="G$1" pin="1"/>
 <wire x1="312.42" y1="111.76" x2="309.88" y2="111.76" width="0.1524" layer="91"/>
 <wire x1="307.34" y1="119.38" x2="312.42" y2="119.38" width="0.1524" layer="91"/>
 <wire x1="312.42" y1="119.38" x2="312.42" y2="111.76" width="0.1524" layer="91"/>
@@ -10870,78 +11136,83 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="VOFF" class="0">
 <segment>
-<pinref part="U6" gate="A" pin="+IN"/>
-<wire x1="254" y1="78.74" x2="261.62" y2="78.74" width="0.1524" layer="91"/>
-<label x="256.54" y="78.74" size="1.778" layer="95"/>
+<pinref part="U8" gate="G1" pin="OUT"/>
+<wire x1="368.3" y1="83.82" x2="363.22" y2="83.82" width="0.1524" layer="91"/>
+<label x="360.68" y="83.82" size="1.778" layer="95" rot="MR0"/>
+<pinref part="U8" gate="G1" pin="-IN"/>
+<wire x1="363.22" y1="83.82" x2="355.6" y2="83.82" width="0.1524" layer="91"/>
+<wire x1="383.54" y1="86.36" x2="386.08" y2="86.36" width="0.1524" layer="91"/>
+<wire x1="386.08" y1="86.36" x2="386.08" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="386.08" y1="93.98" x2="363.22" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="363.22" y1="93.98" x2="363.22" y2="83.82" width="0.1524" layer="91"/>
+<junction x="363.22" y="83.82"/>
 </segment>
 <segment>
-<pinref part="U6" gate="B" pin="+IN"/>
-<wire x1="254" y1="48.26" x2="261.62" y2="48.26" width="0.1524" layer="91"/>
-<label x="254" y="48.26" size="1.778" layer="95"/>
-</segment>
-<segment>
-<pinref part="U6" gate="D" pin="+IN"/>
-<wire x1="254" y1="20.32" x2="266.7" y2="20.32" width="0.1524" layer="91"/>
-<label x="256.54" y="22.86" size="1.778" layer="95"/>
-</segment>
-<segment>
-<pinref part="U7" gate="G1" pin="OUT"/>
-<wire x1="383.54" y1="83.82" x2="378.46" y2="83.82" width="0.1524" layer="91"/>
-<label x="375.92" y="83.82" size="1.778" layer="95" rot="MR0"/>
-<pinref part="U7" gate="G1" pin="-IN"/>
-<wire x1="378.46" y1="83.82" x2="370.84" y2="83.82" width="0.1524" layer="91"/>
-<wire x1="398.78" y1="86.36" x2="401.32" y2="86.36" width="0.1524" layer="91"/>
-<wire x1="401.32" y1="86.36" x2="401.32" y2="93.98" width="0.1524" layer="91"/>
-<wire x1="401.32" y1="93.98" x2="378.46" y2="93.98" width="0.1524" layer="91"/>
-<wire x1="378.46" y1="93.98" x2="378.46" y2="83.82" width="0.1524" layer="91"/>
-<junction x="378.46" y="83.82"/>
-</segment>
-<segment>
-<pinref part="R3" gate="G$1" pin="1"/>
+<pinref part="R12" gate="G$1" pin="1"/>
 <wire x1="320.04" y1="106.68" x2="327.66" y2="106.68" width="0.1524" layer="91"/>
-<label x="322.58" y="106.68" size="2.54" layer="95"/>
+<label x="322.58" y="106.68" size="1.778" layer="95"/>
 </segment>
 <segment>
 <wire x1="320.04" y1="78.74" x2="327.66" y2="78.74" width="0.1524" layer="91"/>
 <label x="320.04" y="78.74" size="1.778" layer="95"/>
-<pinref part="R57" gate="G$1" pin="1"/>
+<pinref part="R19" gate="G$1" pin="1"/>
 </segment>
 <segment>
 <wire x1="320.04" y1="48.26" x2="327.66" y2="48.26" width="0.1524" layer="91"/>
 <label x="320.04" y="48.26" size="1.778" layer="95"/>
-<pinref part="R58" gate="G$1" pin="1"/>
+<pinref part="R20" gate="G$1" pin="1"/>
 </segment>
 <segment>
 <wire x1="322.58" y1="20.32" x2="330.2" y2="20.32" width="0.1524" layer="91"/>
 <label x="322.58" y="20.32" size="1.778" layer="95"/>
-<pinref part="R59" gate="G$1" pin="1"/>
+<pinref part="R13" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<wire x1="241.3" y1="78.74" x2="248.92" y2="78.74" width="0.1524" layer="91"/>
+<label x="241.3" y="78.74" size="1.778" layer="95"/>
+<pinref part="R14" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<wire x1="241.3" y1="48.26" x2="248.92" y2="48.26" width="0.1524" layer="91"/>
+<label x="241.3" y="48.26" size="1.778" layer="95"/>
+<pinref part="R21" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<wire x1="241.3" y1="20.32" x2="248.92" y2="20.32" width="0.1524" layer="91"/>
+<label x="241.3" y="20.32" size="1.778" layer="95"/>
+<pinref part="R15" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<pinref part="R22" gate="G$1" pin="1"/>
+<wire x1="241.3" y1="106.68" x2="251.46" y2="106.68" width="0.1524" layer="91"/>
+<label x="243.84" y="106.68" size="1.778" layer="95"/>
 </segment>
 </net>
-<net name="0V05" class="0">
+<net name="0V417" class="0">
 <segment>
-<pinref part="R39" gate="G$1" pin="1"/>
-<pinref part="R34" gate="G$1" pin="2"/>
-<wire x1="416.56" y1="81.28" x2="398.78" y2="81.28" width="0.1524" layer="91"/>
-<junction x="416.56" y="81.28"/>
-<label x="403.86" y="81.28" size="1.778" layer="95"/>
-<pinref part="U7" gate="G1" pin="+IN"/>
+<pinref part="R45" gate="G$1" pin="1"/>
+<pinref part="R40" gate="G$1" pin="2"/>
+<wire x1="401.32" y1="81.28" x2="383.54" y2="81.28" width="0.1524" layer="91"/>
+<junction x="401.32" y="81.28"/>
+<label x="388.62" y="81.28" size="1.778" layer="95"/>
+<pinref part="U8" gate="G1" pin="+IN"/>
 </segment>
 </net>
 <net name="DAC0" class="0">
 <segment>
-<pinref part="U5" gate="A" pin="VOUTA"/>
-<wire x1="381" y1="111.76" x2="327.66" y2="111.76" width="0.1524" layer="91"/>
-<pinref part="R6" gate="G$1" pin="1"/>
-<label x="368.3" y="111.76" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="VOUTA"/>
+<wire x1="365.76" y1="111.76" x2="327.66" y2="111.76" width="0.1524" layer="91"/>
+<pinref part="R4" gate="G$1" pin="1"/>
+<label x="353.06" y="111.76" size="1.778" layer="95"/>
 <label x="330.2" y="111.76" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$13" class="0">
 <segment>
-<pinref part="R17" gate="G$1" pin="2"/>
-<pinref part="U4" gate="B" pin="-IN"/>
+<pinref part="R24" gate="G$1" pin="2"/>
+<pinref part="U5" gate="B" pin="-IN"/>
 <wire x1="320.04" y1="83.82" x2="309.88" y2="83.82" width="0.1524" layer="91"/>
-<pinref part="R22" gate="G$1" pin="1"/>
+<pinref part="R35" gate="G$1" pin="1"/>
 <wire x1="307.34" y1="91.44" x2="309.88" y2="91.44" width="0.1524" layer="91"/>
 <wire x1="309.88" y1="91.44" x2="309.88" y2="83.82" width="0.1524" layer="91"/>
 <junction x="309.88" y="83.82"/>
@@ -10949,56 +11220,56 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="DAC1" class="0">
 <segment>
-<pinref part="R17" gate="G$1" pin="1"/>
+<pinref part="R24" gate="G$1" pin="1"/>
 <wire x1="330.2" y1="83.82" x2="337.82" y2="83.82" width="0.1524" layer="91"/>
 <wire x1="337.82" y1="83.82" x2="337.82" y2="114.3" width="0.1524" layer="91"/>
-<pinref part="U5" gate="A" pin="VOUTB"/>
-<wire x1="337.82" y1="114.3" x2="381" y2="114.3" width="0.1524" layer="91"/>
-<label x="368.3" y="114.3" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="VOUTB"/>
+<wire x1="337.82" y1="114.3" x2="365.76" y2="114.3" width="0.1524" layer="91"/>
+<label x="353.06" y="114.3" size="1.778" layer="95"/>
 <label x="330.2" y="83.82" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="DAC2" class="0">
 <segment>
-<pinref part="U5" gate="A" pin="VOUTC"/>
-<wire x1="381" y1="116.84" x2="340.36" y2="116.84" width="0.1524" layer="91"/>
+<pinref part="U6" gate="A" pin="VOUTC"/>
+<wire x1="365.76" y1="116.84" x2="340.36" y2="116.84" width="0.1524" layer="91"/>
 <wire x1="340.36" y1="116.84" x2="340.36" y2="53.34" width="0.1524" layer="91"/>
-<pinref part="R21" gate="G$1" pin="1"/>
+<pinref part="R25" gate="G$1" pin="1"/>
 <wire x1="340.36" y1="53.34" x2="322.58" y2="53.34" width="0.1524" layer="91"/>
-<label x="368.3" y="116.84" size="1.778" layer="95"/>
+<label x="353.06" y="116.84" size="1.778" layer="95"/>
 <label x="327.66" y="53.34" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$20" class="0">
 <segment>
-<pinref part="R25" gate="G$1" pin="1"/>
-<pinref part="U4" gate="C" pin="-IN"/>
+<pinref part="R36" gate="G$1" pin="1"/>
+<pinref part="U5" gate="C" pin="-IN"/>
 <wire x1="307.34" y1="60.96" x2="309.88" y2="60.96" width="0.1524" layer="91"/>
 <wire x1="309.88" y1="60.96" x2="309.88" y2="53.34" width="0.1524" layer="91"/>
-<pinref part="R21" gate="G$1" pin="2"/>
+<pinref part="R25" gate="G$1" pin="2"/>
 <wire x1="309.88" y1="53.34" x2="312.42" y2="53.34" width="0.1524" layer="91"/>
 <junction x="309.88" y="53.34"/>
 </segment>
 </net>
 <net name="N$25" class="0">
 <segment>
-<pinref part="R7" gate="G$1" pin="1"/>
-<pinref part="U4" gate="D" pin="-IN"/>
+<pinref part="R5" gate="G$1" pin="1"/>
+<pinref part="U5" gate="D" pin="-IN"/>
 <wire x1="307.34" y1="35.56" x2="309.88" y2="35.56" width="0.1524" layer="91"/>
 <wire x1="309.88" y1="35.56" x2="309.88" y2="25.4" width="0.1524" layer="91"/>
-<pinref part="R11" gate="G$1" pin="2"/>
+<pinref part="R9" gate="G$1" pin="2"/>
 <wire x1="309.88" y1="25.4" x2="314.96" y2="25.4" width="0.1524" layer="91"/>
 <junction x="309.88" y="25.4"/>
 </segment>
 </net>
 <net name="DAC3" class="0">
 <segment>
-<pinref part="R11" gate="G$1" pin="1"/>
+<pinref part="R9" gate="G$1" pin="1"/>
 <wire x1="325.12" y1="25.4" x2="342.9" y2="25.4" width="0.1524" layer="91"/>
 <wire x1="342.9" y1="25.4" x2="342.9" y2="119.38" width="0.1524" layer="91"/>
-<pinref part="U5" gate="A" pin="VOUTD"/>
-<wire x1="342.9" y1="119.38" x2="381" y2="119.38" width="0.1524" layer="91"/>
-<label x="368.3" y="119.38" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="VOUTD"/>
+<wire x1="342.9" y1="119.38" x2="365.76" y2="119.38" width="0.1524" layer="91"/>
+<label x="353.06" y="119.38" size="1.778" layer="95"/>
 <label x="327.66" y="25.4" size="1.778" layer="95"/>
 </segment>
 </net>
@@ -11012,145 +11283,145 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <label x="210.82" y="256.54" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="J2" gate="1" pin="4"/>
+<pinref part="J3" gate="1" pin="4"/>
 <wire x1="226.06" y1="284.48" x2="226.06" y2="276.86" width="0.1524" layer="91"/>
 <label x="226.06" y="284.48" size="1.778" layer="95" rot="MR270"/>
 </segment>
 </net>
 <net name="N$15" class="0">
 <segment>
-<pinref part="R20" gate="G$1" pin="2"/>
-<pinref part="U6" gate="C" pin="-IN"/>
-<wire x1="261.62" y1="111.76" x2="256.54" y2="111.76" width="0.1524" layer="91"/>
-<pinref part="R26" gate="G$1" pin="1"/>
-<wire x1="256.54" y1="111.76" x2="254" y2="111.76" width="0.1524" layer="91"/>
-<wire x1="251.46" y1="119.38" x2="256.54" y2="119.38" width="0.1524" layer="91"/>
-<wire x1="256.54" y1="119.38" x2="256.54" y2="111.76" width="0.1524" layer="91"/>
-<junction x="256.54" y="111.76"/>
+<pinref part="R27" gate="G$1" pin="2"/>
+<pinref part="U7" gate="C" pin="-IN"/>
+<wire x1="238.76" y1="111.76" x2="233.68" y2="111.76" width="0.1524" layer="91"/>
+<pinref part="R38" gate="G$1" pin="1"/>
+<wire x1="233.68" y1="111.76" x2="231.14" y2="111.76" width="0.1524" layer="91"/>
+<wire x1="228.6" y1="119.38" x2="233.68" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="233.68" y1="119.38" x2="233.68" y2="111.76" width="0.1524" layer="91"/>
+<junction x="233.68" y="111.76"/>
 </segment>
 </net>
 <net name="DAC4" class="0">
 <segment>
-<pinref part="R20" gate="G$1" pin="1"/>
-<wire x1="276.86" y1="111.76" x2="271.78" y2="111.76" width="0.1524" layer="91"/>
-<label x="271.78" y="111.76" size="1.778" layer="95"/>
+<pinref part="R27" gate="G$1" pin="1"/>
+<wire x1="254" y1="111.76" x2="248.92" y2="111.76" width="0.1524" layer="91"/>
+<label x="248.92" y="111.76" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="VOUTE"/>
-<wire x1="381" y1="121.92" x2="365.76" y2="121.92" width="0.1524" layer="91"/>
-<label x="368.3" y="121.92" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="VOUTE"/>
+<wire x1="365.76" y1="121.92" x2="350.52" y2="121.92" width="0.1524" layer="91"/>
+<label x="353.06" y="121.92" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$19" class="0">
 <segment>
-<pinref part="R13" gate="G$1" pin="2"/>
-<pinref part="U6" gate="A" pin="-IN"/>
-<wire x1="259.08" y1="83.82" x2="254" y2="83.82" width="0.1524" layer="91"/>
-<pinref part="R9" gate="G$1" pin="1"/>
-<wire x1="251.46" y1="91.44" x2="254" y2="91.44" width="0.1524" layer="91"/>
-<wire x1="254" y1="91.44" x2="254" y2="83.82" width="0.1524" layer="91"/>
-<junction x="254" y="83.82"/>
+<pinref part="R10" gate="G$1" pin="2"/>
+<pinref part="U7" gate="A" pin="-IN"/>
+<wire x1="236.22" y1="83.82" x2="231.14" y2="83.82" width="0.1524" layer="91"/>
+<pinref part="R6" gate="G$1" pin="1"/>
+<wire x1="228.6" y1="91.44" x2="231.14" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="231.14" y1="91.44" x2="231.14" y2="83.82" width="0.1524" layer="91"/>
+<junction x="231.14" y="83.82"/>
 </segment>
 </net>
 <net name="DAC5" class="0">
 <segment>
-<pinref part="R13" gate="G$1" pin="1"/>
-<wire x1="269.24" y1="83.82" x2="276.86" y2="83.82" width="0.1524" layer="91"/>
-<label x="269.24" y="83.82" size="1.778" layer="95"/>
+<pinref part="R10" gate="G$1" pin="1"/>
+<wire x1="246.38" y1="83.82" x2="254" y2="83.82" width="0.1524" layer="91"/>
+<label x="246.38" y="83.82" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="VOUTF"/>
-<wire x1="365.76" y1="124.46" x2="381" y2="124.46" width="0.1524" layer="91"/>
-<label x="368.3" y="124.46" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="VOUTF"/>
+<wire x1="350.52" y1="124.46" x2="365.76" y2="124.46" width="0.1524" layer="91"/>
+<label x="353.06" y="124.46" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="DAC6" class="0">
 <segment>
-<pinref part="R19" gate="G$1" pin="1"/>
-<wire x1="274.32" y1="53.34" x2="266.7" y2="53.34" width="0.1524" layer="91"/>
-<label x="266.7" y="53.34" size="1.778" layer="95"/>
+<pinref part="R26" gate="G$1" pin="1"/>
+<wire x1="251.46" y1="53.34" x2="243.84" y2="53.34" width="0.1524" layer="91"/>
+<label x="243.84" y="53.34" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="VOUTG"/>
-<wire x1="365.76" y1="127" x2="381" y2="127" width="0.1524" layer="91"/>
-<label x="368.3" y="127" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="VOUTG"/>
+<wire x1="350.52" y1="127" x2="365.76" y2="127" width="0.1524" layer="91"/>
+<label x="353.06" y="127" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="N$22" class="0">
 <segment>
-<pinref part="R23" gate="G$1" pin="1"/>
-<pinref part="U6" gate="B" pin="-IN"/>
-<wire x1="251.46" y1="60.96" x2="254" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="254" y1="60.96" x2="254" y2="53.34" width="0.1524" layer="91"/>
-<pinref part="R19" gate="G$1" pin="2"/>
-<wire x1="254" y1="53.34" x2="256.54" y2="53.34" width="0.1524" layer="91"/>
-<junction x="254" y="53.34"/>
+<pinref part="R37" gate="G$1" pin="1"/>
+<pinref part="U7" gate="B" pin="-IN"/>
+<wire x1="228.6" y1="60.96" x2="231.14" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="231.14" y1="60.96" x2="231.14" y2="53.34" width="0.1524" layer="91"/>
+<pinref part="R26" gate="G$1" pin="2"/>
+<wire x1="231.14" y1="53.34" x2="233.68" y2="53.34" width="0.1524" layer="91"/>
+<junction x="231.14" y="53.34"/>
 </segment>
 </net>
 <net name="N$24" class="0">
 <segment>
-<pinref part="R8" gate="G$1" pin="1"/>
-<pinref part="U6" gate="D" pin="-IN"/>
-<wire x1="251.46" y1="35.56" x2="254" y2="35.56" width="0.1524" layer="91"/>
-<wire x1="254" y1="35.56" x2="254" y2="25.4" width="0.1524" layer="91"/>
-<pinref part="R12" gate="G$1" pin="2"/>
-<wire x1="254" y1="25.4" x2="259.08" y2="25.4" width="0.1524" layer="91"/>
-<junction x="254" y="25.4"/>
+<pinref part="R7" gate="G$1" pin="1"/>
+<pinref part="U7" gate="D" pin="-IN"/>
+<wire x1="228.6" y1="35.56" x2="231.14" y2="35.56" width="0.1524" layer="91"/>
+<wire x1="231.14" y1="35.56" x2="231.14" y2="25.4" width="0.1524" layer="91"/>
+<pinref part="R11" gate="G$1" pin="2"/>
+<wire x1="231.14" y1="25.4" x2="236.22" y2="25.4" width="0.1524" layer="91"/>
+<junction x="231.14" y="25.4"/>
 </segment>
 </net>
 <net name="DAC7" class="0">
 <segment>
-<pinref part="R12" gate="G$1" pin="1"/>
-<wire x1="269.24" y1="25.4" x2="274.32" y2="25.4" width="0.1524" layer="91"/>
-<label x="269.24" y="25.4" size="1.778" layer="95"/>
+<pinref part="R11" gate="G$1" pin="1"/>
+<wire x1="246.38" y1="25.4" x2="251.46" y2="25.4" width="0.1524" layer="91"/>
+<label x="246.38" y="25.4" size="1.778" layer="95"/>
 </segment>
 <segment>
-<pinref part="U5" gate="A" pin="VOUTH"/>
-<wire x1="365.76" y1="129.54" x2="381" y2="129.54" width="0.1524" layer="91"/>
-<label x="368.3" y="129.54" size="1.778" layer="95"/>
+<pinref part="U6" gate="A" pin="VOUTH"/>
+<wire x1="350.52" y1="129.54" x2="365.76" y2="129.54" width="0.1524" layer="91"/>
+<label x="353.06" y="129.54" size="1.778" layer="95"/>
 </segment>
 </net>
 <net name="EARTH" class="0">
 <segment>
-<pinref part="J5" gate="1" pin="SHELL"/>
+<pinref part="J6" gate="1" pin="SHELL"/>
 <wire x1="78.74" y1="284.48" x2="78.74" y2="276.86" width="0.1524" layer="91"/>
 <label x="78.74" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J4" gate="1" pin="SHELL"/>
+<pinref part="J5" gate="1" pin="SHELL"/>
 <wire x1="124.46" y1="284.48" x2="124.46" y2="276.86" width="0.1524" layer="91"/>
 <label x="124.46" y="279.4" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J3" gate="1" pin="SHELL"/>
+<pinref part="J4" gate="1" pin="SHELL"/>
 <wire x1="170.18" y1="284.48" x2="170.18" y2="276.86" width="0.1524" layer="91"/>
 <label x="170.18" y="276.86" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J2" gate="1" pin="SHELL"/>
+<pinref part="J3" gate="1" pin="SHELL"/>
 <wire x1="210.82" y1="284.48" x2="210.82" y2="279.4" width="0.1524" layer="91"/>
 <label x="210.82" y="284.48" size="1.778" layer="95" rot="MR270"/>
 </segment>
 <segment>
-<pinref part="J6" gate="1" pin="SHELL"/>
+<pinref part="J7" gate="1" pin="SHELL"/>
 <wire x1="210.82" y1="144.78" x2="210.82" y2="152.4" width="0.1524" layer="91"/>
 <label x="210.82" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J7" gate="1" pin="SHELL"/>
+<pinref part="J8" gate="1" pin="SHELL"/>
 <wire x1="165.1" y1="144.78" x2="165.1" y2="154.94" width="0.1524" layer="91"/>
 <label x="165.1" y="147.32" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J8" gate="1" pin="SHELL"/>
+<pinref part="J9" gate="1" pin="SHELL"/>
 <wire x1="121.92" y1="144.78" x2="121.92" y2="152.4" width="0.1524" layer="91"/>
 <label x="121.92" y="144.78" size="1.778" layer="95" rot="R90"/>
 </segment>
 <segment>
-<pinref part="J9" gate="1" pin="SHELL"/>
+<pinref part="J10" gate="1" pin="SHELL"/>
 <wire x1="76.2" y1="144.78" x2="76.2" y2="147.32" width="0.1524" layer="91"/>
 <label x="76.2" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J1" gate="G$1" pin="1"/>
+<pinref part="J2" gate="G$1" pin="1"/>
 <wire x1="76.2" y1="147.32" x2="76.2" y2="149.86" width="0.1524" layer="91"/>
 <junction x="76.2" y="147.32"/>
 <pinref part="EARTH-GND" gate="J1" pin="1"/>
@@ -11161,21 +11432,21 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 </net>
 <net name="AIN5N" class="0">
 <segment>
-<pinref part="R45" gate="G$1" pin="1"/>
+<pinref part="R59" gate="G$1" pin="1"/>
 <wire x1="187.96" y1="208.28" x2="195.58" y2="208.28" width="0.1524" layer="91"/>
 <label x="187.96" y="208.28" size="1.778" layer="95"/>
 <label x="187.96" y="147.32" size="1.778" layer="95" rot="R90"/>
-<pinref part="J7" gate="1" pin="1"/>
+<pinref part="J8" gate="1" pin="1"/>
 <wire x1="187.96" y1="208.28" x2="187.96" y2="144.78" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="3V3A" class="0">
 <segment>
-<pinref part="U3" gate="G$1" pin="AVDD"/>
+<pinref part="U4" gate="G$1" pin="AVDD"/>
 <label x="309.88" y="198.12" size="1.778" layer="95"/>
-<pinref part="C26" gate="G$1" pin="1"/>
+<pinref part="C27" gate="G$1" pin="1"/>
 <wire x1="304.8" y1="198.12" x2="317.5" y2="198.12" width="0.1524" layer="91"/>
-<pinref part="U8" gate="G$1" pin="OUT"/>
+<pinref part="U3" gate="G$1" pin="OUT"/>
 <wire x1="317.5" y1="172.72" x2="325.12" y2="172.72" width="0.1524" layer="91"/>
 <wire x1="325.12" y1="172.72" x2="325.12" y2="198.12" width="0.1524" layer="91"/>
 <wire x1="325.12" y1="198.12" x2="317.5" y2="198.12" width="0.1524" layer="91"/>
@@ -11185,46 +11456,176 @@ Standard 3.3V and 5V 500mA LDO voltage regulator in SOT-23 layout. Micrel part M
 <net name="N$10" class="0">
 <segment>
 <pinref part="U1" gate="A" pin="BYPASS"/>
-<pinref part="C11" gate="G$1" pin="1"/>
-<wire x1="104.14" y1="81.28" x2="96.52" y2="81.28" width="0.1524" layer="91"/>
+<pinref part="C10" gate="G$1" pin="1"/>
+<wire x1="81.28" y1="91.44" x2="73.66" y2="91.44" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$1" class="0">
 <segment>
-<pinref part="U4" gate="A" pin="+IN"/>
-<pinref part="R3" gate="G$1" pin="2"/>
+<pinref part="U5" gate="A" pin="+IN"/>
+<pinref part="R12" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$14" class="0">
 <segment>
-<pinref part="R39" gate="G$1" pin="2"/>
-<pinref part="R4" gate="G$1" pin="1"/>
-<wire x1="416.56" y1="93.98" x2="416.56" y2="91.44" width="0.1524" layer="91"/>
+<pinref part="R45" gate="G$1" pin="2"/>
+<pinref part="R46" gate="G$1" pin="1"/>
+<wire x1="401.32" y1="93.98" x2="401.32" y2="91.44" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$16" class="0">
 <segment>
-<pinref part="U6" gate="C" pin="+IN"/>
-<pinref part="R56" gate="G$1" pin="2"/>
+<pinref part="U7" gate="C" pin="+IN"/>
+<pinref part="R22" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$17" class="0">
 <segment>
-<pinref part="U4" gate="B" pin="+IN"/>
-<pinref part="R57" gate="G$1" pin="2"/>
+<pinref part="U5" gate="B" pin="+IN"/>
+<pinref part="R19" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$18" class="0">
 <segment>
-<pinref part="U4" gate="C" pin="+IN"/>
-<pinref part="R58" gate="G$1" pin="2"/>
+<pinref part="U5" gate="C" pin="+IN"/>
+<pinref part="R20" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$23" class="0">
 <segment>
-<pinref part="U4" gate="D" pin="+IN"/>
-<pinref part="R59" gate="G$1" pin="2"/>
+<pinref part="U5" gate="D" pin="+IN"/>
+<pinref part="R13" gate="G$1" pin="2"/>
 <wire x1="312.42" y1="20.32" x2="309.88" y2="20.32" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="VS0U" class="0">
+<segment>
+<pinref part="R8" gate="G$1" pin="2"/>
+<wire x1="297.18" y1="119.38" x2="292.1" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="292.1" y1="119.38" x2="292.1" y2="109.22" width="0.1524" layer="91"/>
+<pinref part="U5" gate="A" pin="OUT"/>
+<wire x1="294.64" y1="109.22" x2="292.1" y2="109.22" width="0.1524" layer="91"/>
+<junction x="292.1" y="109.22"/>
+<wire x1="284.48" y1="109.22" x2="292.1" y2="109.22" width="0.1524" layer="91"/>
+<label x="284.48" y="109.22" size="1.778" layer="95"/>
+<pinref part="R67" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="VS1U" class="0">
+<segment>
+<pinref part="R35" gate="G$1" pin="2"/>
+<pinref part="U5" gate="B" pin="OUT"/>
+<wire x1="297.18" y1="91.44" x2="294.64" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="294.64" y1="91.44" x2="294.64" y2="81.28" width="0.1524" layer="91"/>
+<wire x1="284.48" y1="81.28" x2="294.64" y2="81.28" width="0.1524" layer="91"/>
+<junction x="294.64" y="81.28"/>
+<label x="284.48" y="81.28" size="1.778" layer="95"/>
+<pinref part="R68" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="VS2U" class="0">
+<segment>
+<pinref part="R36" gate="G$1" pin="2"/>
+<wire x1="297.18" y1="60.96" x2="292.1" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="292.1" y1="60.96" x2="292.1" y2="50.8" width="0.1524" layer="91"/>
+<pinref part="U5" gate="C" pin="OUT"/>
+<wire x1="294.64" y1="50.8" x2="292.1" y2="50.8" width="0.1524" layer="91"/>
+<junction x="292.1" y="50.8"/>
+<wire x1="292.1" y1="50.8" x2="281.94" y2="50.8" width="0.1524" layer="91"/>
+<label x="281.94" y="50.8" size="1.778" layer="95"/>
+<pinref part="R69" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="VS3U" class="0">
+<segment>
+<pinref part="U5" gate="D" pin="OUT"/>
+<wire x1="294.64" y1="22.86" x2="294.64" y2="35.56" width="0.1524" layer="91"/>
+<pinref part="R5" gate="G$1" pin="2"/>
+<wire x1="294.64" y1="35.56" x2="297.18" y2="35.56" width="0.1524" layer="91"/>
+<wire x1="294.64" y1="22.86" x2="281.94" y2="22.86" width="0.1524" layer="91"/>
+<junction x="294.64" y="22.86"/>
+<label x="281.94" y="22.86" size="1.778" layer="95"/>
+<pinref part="R70" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="VS4U" class="0">
+<segment>
+<pinref part="R38" gate="G$1" pin="2"/>
+<wire x1="218.44" y1="119.38" x2="213.36" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="213.36" y1="119.38" x2="213.36" y2="109.22" width="0.1524" layer="91"/>
+<pinref part="U7" gate="C" pin="OUT"/>
+<wire x1="215.9" y1="109.22" x2="213.36" y2="109.22" width="0.1524" layer="91"/>
+<junction x="213.36" y="109.22"/>
+<wire x1="200.66" y1="109.22" x2="213.36" y2="109.22" width="0.1524" layer="91"/>
+<label x="200.66" y="109.22" size="1.778" layer="95"/>
+<pinref part="R47" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="VS5U" class="0">
+<segment>
+<pinref part="R6" gate="G$1" pin="2"/>
+<pinref part="U7" gate="A" pin="OUT"/>
+<wire x1="218.44" y1="91.44" x2="215.9" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="215.9" y1="91.44" x2="215.9" y2="81.28" width="0.1524" layer="91"/>
+<wire x1="198.12" y1="81.28" x2="215.9" y2="81.28" width="0.1524" layer="91"/>
+<junction x="215.9" y="81.28"/>
+<label x="200.66" y="81.28" size="1.778" layer="95"/>
+<pinref part="R48" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="VS6U" class="0">
+<segment>
+<pinref part="R37" gate="G$1" pin="2"/>
+<wire x1="218.44" y1="60.96" x2="213.36" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="213.36" y1="60.96" x2="213.36" y2="50.8" width="0.1524" layer="91"/>
+<pinref part="U7" gate="B" pin="OUT"/>
+<wire x1="215.9" y1="50.8" x2="213.36" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="213.36" y1="50.8" x2="198.12" y2="50.8" width="0.1524" layer="91"/>
+<junction x="213.36" y="50.8"/>
+<label x="200.66" y="50.8" size="1.778" layer="95"/>
+<pinref part="R66" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="VS7U" class="0">
+<segment>
+<pinref part="U7" gate="D" pin="OUT"/>
+<wire x1="215.9" y1="22.86" x2="215.9" y2="35.56" width="0.1524" layer="91"/>
+<pinref part="R7" gate="G$1" pin="2"/>
+<wire x1="215.9" y1="35.56" x2="218.44" y2="35.56" width="0.1524" layer="91"/>
+<wire x1="215.9" y1="22.86" x2="195.58" y2="22.86" width="0.1524" layer="91"/>
+<junction x="215.9" y="22.86"/>
+<label x="200.66" y="22.86" size="1.778" layer="95"/>
+<pinref part="R65" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="N$26" class="0">
+<segment>
+<pinref part="PS1" gate="G$1" pin="+VIN"/>
+<pinref part="L2" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$27" class="0">
+<segment>
+<pinref part="U7" gate="A" pin="+IN"/>
+<pinref part="R14" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$28" class="0">
+<segment>
+<pinref part="U7" gate="B" pin="+IN"/>
+<pinref part="R21" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$29" class="0">
+<segment>
+<pinref part="U7" gate="D" pin="+IN"/>
+<pinref part="R15" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$30" class="0">
+<segment>
+<pinref part="U1" gate="A" pin="OUTPUT"/>
+<pinref part="R71" gate="G$1" pin="2"/>
 </segment>
 </net>
 </nets>
