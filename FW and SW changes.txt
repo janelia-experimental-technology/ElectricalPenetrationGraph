@@ -1,0 +1,11 @@
+Firmware changes (design log D20, RP2040 v0.2)
+•	The skeleton became full firmware that compiles for the Pico. It includes interrupt-driven ADC acquisition into a ring buffer, ADC and DAC drivers, the Vs servo, the −50 mV cal pulse, clip events, and a built-in simulator for when no ADC is attached.
+•	It also fixed several bugs from the earlier skeleton: a stack overflow in the frame encoder, a TX buffer that was too small, incorrect SPI pins, and unfinished DAC and ADC setup.
+•	New emulator tests run the actual firmware image against the Python host code, and they passed.
+
+Software changes (same log entry)
+•	serial_device.py is new. It provides a pyserial transport for communicating with the physical device, including Pico auto-detection and error handling.
+•	scripts/record_device.py is new and handles recording from the physical device.
+•	summary.py and test_serial_device.py are new.
+•	gui.py, run_gui.py, and the README were updated, and run_gui.py now accepts a --port option so the existing GUI can drive the physical device.
+•	The core files (protocol.py, recorder.py, reader.py, dsp.py, and mock_device.py) still carry their original August dates, so they appear to be unchanged.
